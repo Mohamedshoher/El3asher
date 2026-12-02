@@ -64,11 +64,37 @@
   const elQuizBody = document.getElementById("quiz-body");
   const elQuickNavModal = document.getElementById("quick-nav-modal");
   const elQuickNavTitle = document.getElementById("quick-nav-title");
-  const elQuickNavTabs = document.getElementById("quick-nav-tabs");
   const elQuickNavBody = document.getElementById("quick-nav-body");
   const elToast = document.getElementById("toast-msg");
 
   let toastTimer = null;
+  let ignorePopStateCount = 0;
+
+  function hasAnyOverlayOpen() {
+    return (
+      !elWordModal.classList.contains("hidden") ||
+      !elIndexModal.classList.contains("hidden") ||
+      !elQuizModal.classList.contains("hidden") ||
+      (elQuickNavModal && !elQuickNavModal.classList.contains("hidden")) ||
+      elSideDrawer.classList.contains("is-open")
+    );
+  }
+
+  function pushOverlayHistory() {
+    if (window.history && window.history.pushState) {
+      if (!window.history.state || !window.history.state.mushafOverlay) {
+        const targetUrl = window.location.hash || `#page=${state.currentPageNum}`;
+        window.history.pushState({ mushafOverlay: true }, "", targetUrl);
+      }
+    }
+  }
+
+  function popOverlayHistoryIfIdle() {
+    if (!hasAnyOverlayOpen() && window.history && window.history.state && window.history.state.mushafOverlay) {
+      ignorePopStateCount += 1;
+      window.history.back();
+    }
+  }
 
   function escapeHtml(str) {
     return String(str)
@@ -92,13 +118,16 @@
     elSideDrawer.classList.add("is-open");
     elSideDrawer.setAttribute("aria-hidden", "false");
     elOpenDrawerBtn.setAttribute("aria-expanded", "true");
+    pushOverlayHistory();
   }
 
-  function closeDrawer() {
+  function closeDrawer(fromPopState = false) {
+    if (!elSideDrawer.classList.contains("is-open")) return;
     elSideDrawer.classList.remove("is-open");
     elDrawerBackdrop.classList.add("hidden");
     elSideDrawer.setAttribute("aria-hidden", "true");
     elOpenDrawerBtn.setAttribute("aria-expanded", "false");
+    if (!fromPopState) popOverlayHistoryIfIdle();
   }
 
   function getQariName(qariId) {
@@ -546,16 +575,19 @@
     if (!tokenMap.has(tokenId)) return;
     state.selectedTokenId = tokenId;
     elIndexModal.classList.add("hidden");
-    closeDrawer();
+    closeDrawer(true);
     renderWordModal(tokenId);
     elWordModal.classList.remove("hidden");
+    pushOverlayHistory();
     renderMushaf();
   }
 
-  function closeWordModal() {
+  function closeWordModal(fromPopState = false) {
+    if (elWordModal.classList.contains("hidden")) return;
     elWordModal.classList.add("hidden");
     state.selectedTokenId = null;
     renderMushaf();
+    if (!fromPopState) popOverlayHistoryIfIdle();
   }
 
   function stepWordModal(direction) {
@@ -732,12 +764,12 @@
       elIndexModal.classList.add("hidden");
       elQuizModal.classList.add("hidden");
       if (elQuickNavModal) elQuickNavModal.classList.add("hidden");
-      closeDrawer();
+      closeDrawer(true);
 
       try {
         localStorage.setItem("mushaf_last_page", String(pageNum));
       } catch (_) {}
-      window.history.replaceState(null, "", `#page=${pageNum}`);
+      window.history.replaceState({ mushafOverlay: false }, "", `#page=${pageNum}`);
 
       rebuildTokenIndex(pageData);
       renderNavigation();
@@ -766,8 +798,8 @@
 
   // مستمعو القائمة الجانبية والتنقل
   elOpenDrawerBtn.addEventListener("click", openDrawer);
-  elCloseDrawerBtn.addEventListener("click", closeDrawer);
-  elDrawerBackdrop.addEventListener("click", closeDrawer);
+  elCloseDrawerBtn.addEventListener("click", () => closeDrawer(false));
+  elDrawerBackdrop.addEventListener("click", () => closeDrawer(false));
 
   document.addEventListener("click", (e) => {
     const goBtn = e.target.closest("[data-go-page]");
@@ -897,18 +929,23 @@
   }
 
   // نافذة فهرس الأصول والفرش والشواهد
+  function closeIndexModal(fromPopState = false) {
+    if (elIndexModal.classList.contains("hidden")) return;
+    elIndexModal.classList.add("hidden");
+    if (!fromPopState) popOverlayHistoryIfIdle();
+  }
+
   document.getElementById("btn-open-index").addEventListener("click", () => {
-    closeDrawer();
+    closeDrawer(true);
     elIndexModal.classList.remove("hidden");
+    pushOverlayHistory();
   });
 
-  document.getElementById("btn-close-index").addEventListener("click", () => {
-    elIndexModal.classList.add("hidden");
-  });
+  document.getElementById("btn-close-index").addEventListener("click", () => closeIndexModal(false));
 
   elIndexModal.addEventListener("click", (e) => {
     if (e.target === elIndexModal) {
-      elIndexModal.classList.add("hidden");
+      closeIndexModal(false);
       return;
     }
 
@@ -932,20 +969,25 @@
   });
 
   // نافذة الاختبار
+  function closeQuizModal(fromPopState = false) {
+    if (elQuizModal.classList.contains("hidden")) return;
+    elQuizModal.classList.add("hidden");
+    if (!fromPopState) popOverlayHistoryIfIdle();
+  }
+
   document.getElementById("btn-open-quiz").addEventListener("click", () => {
-    closeDrawer();
+    closeDrawer(true);
     state.quiz = { index: 0, score: 0, answered: false };
     renderQuiz();
     elQuizModal.classList.remove("hidden");
+    pushOverlayHistory();
   });
 
-  document.getElementById("btn-close-quiz").addEventListener("click", () => {
-    elQuizModal.classList.add("hidden");
-  });
+  document.getElementById("btn-close-quiz").addEventListener("click", () => closeQuizModal(false));
 
   elQuizModal.addEventListener("click", (e) => {
     if (e.target === elQuizModal) {
-      elQuizModal.classList.add("hidden");
+      closeQuizModal(false);
       return;
     }
 
@@ -996,41 +1038,65 @@
   // إغلاق النوافذ والقائمة بزر Esc
   document.addEventListener("keydown", (e) => {
     if (e.key !== "Escape") return;
-    if (!elWordModal.classList.contains("hidden")) closeWordModal();
-    if (!elIndexModal.classList.contains("hidden")) elIndexModal.classList.add("hidden");
-    if (!elQuizModal.classList.contains("hidden")) elQuizModal.classList.add("hidden");
-    if (elQuickNavModal && !elQuickNavModal.classList.contains("hidden")) {
-      elQuickNavModal.classList.add("hidden");
-    }
-    if (elSideDrawer.classList.contains("is-open")) closeDrawer();
+    if (!elWordModal.classList.contains("hidden")) closeWordModal(false);
+    if (!elIndexModal.classList.contains("hidden")) closeIndexModal(false);
+    if (!elQuizModal.classList.contains("hidden")) closeQuizModal(false);
+    if (elQuickNavModal && !elQuickNavModal.classList.contains("hidden")) closeQuickNav(false);
+    if (elSideDrawer.classList.contains("is-open")) closeDrawer(false);
   });
 
-  // نافذة التنقل السريع بين السور والأجزاء والصفحات من شريط المصحف
+  // زر الرجوع في المتصفح والموبايل يغلق النافذة المنبثقة أو القائمة الجانبية أولاً
+  window.addEventListener("popstate", () => {
+    if (ignorePopStateCount > 0) {
+      ignorePopStateCount -= 1;
+      return;
+    }
+    if (!elWordModal.classList.contains("hidden")) {
+      closeWordModal(true);
+    } else if (elQuickNavModal && !elQuickNavModal.classList.contains("hidden")) {
+      closeQuickNav(true);
+    } else if (!elIndexModal.classList.contains("hidden")) {
+      closeIndexModal(true);
+    } else if (!elQuizModal.classList.contains("hidden")) {
+      closeQuizModal(true);
+    } else if (elSideDrawer.classList.contains("is-open")) {
+      closeDrawer(true);
+    }
+  });
+
+  function normalizeArabicNumberInput(str) {
+    return String(str || "")
+      .replace(/[٠-٩]/g, (d) => String(d.charCodeAt(0) - 0x0660))
+      .replace(/[۰-۹]/g, (d) => String(d.charCodeAt(0) - 0x06f0))
+      .replace(/[^\d]/g, "");
+  }
+
+  // نافذة التنقل السريع (فهرس السور فقط / الأجزاء فقط / كتابة رقم الصفحة)
+  function closeQuickNav(fromPopState = false) {
+    if (!elQuickNavModal || elQuickNavModal.classList.contains("hidden")) return;
+    elQuickNavModal.classList.add("hidden");
+    if (!fromPopState) popOverlayHistoryIfIdle();
+  }
+
   function openQuickNav(mode) {
     if (!elQuickNavModal) return;
     renderQuickNav(mode);
     elQuickNavModal.classList.remove("hidden");
+    pushOverlayHistory();
     if (mode === "page") {
-      const activeTile = elQuickNavBody.querySelector(".quick-page-tile.active");
-      if (activeTile && activeTile.scrollIntoView) {
-        activeTile.scrollIntoView({ block: "center" });
+      const inp = document.getElementById("page-jump-input");
+      if (inp && inp.focus) {
+        setTimeout(() => inp.focus(), 40);
       }
     }
   }
 
   function renderQuickNav(mode) {
-    const titles = {
-      surah: "اختيار السورة",
-      juz: "اختيار الجزء",
-      page: `اختيار الصفحة (١ – ${CATALOG.pagesMeta[AVAILABLE[AVAILABLE.length - 1]]?.pageNumber || AVAILABLE.length})`
-    };
-    elQuickNavTitle.textContent = titles[mode] || "التنقل السريع";
-
-    elQuickNavTabs.querySelectorAll("[data-quick-mode]").forEach((btn) => {
-      btn.classList.toggle("active", btn.dataset.quickMode === mode);
-    });
+    const maxPage = AVAILABLE[AVAILABLE.length - 1];
+    const maxPageAr = CATALOG.pagesMeta[maxPage]?.pageNumber || String(maxPage);
 
     if (mode === "surah") {
+      elQuickNavTitle.textContent = "فهرس السور";
       const surahList = CATALOG.surahsDirectory || CATALOG.surahs;
       elQuickNavBody.innerHTML = `
         <div class="quick-nav-list">
@@ -1051,6 +1117,7 @@
     }
 
     if (mode === "juz") {
+      elQuickNavTitle.textContent = "فهرس الأجزاء";
       const juzList = CATALOG.juzs || [];
       elQuickNavBody.innerHTML = `
         <div class="quick-nav-list">
@@ -1070,7 +1137,22 @@
       return;
     }
 
+    elQuickNavTitle.textContent = "الانتقال إلى صفحة";
     elQuickNavBody.innerHTML = `
+      <form id="page-jump-form" class="page-jump-form" novalidate>
+        <input
+          id="page-jump-input"
+          class="page-jump-input"
+          type="text"
+          inputmode="numeric"
+          placeholder="اكتب رقم الصفحة (١ – ${escapeHtml(maxPageAr)})"
+          aria-label="رقم الصفحة المطلوبة"
+          autocomplete="off"
+        />
+        <button type="submit" class="page-jump-btn">انتقال</button>
+      </form>
+      <p id="page-jump-error" class="page-jump-error hidden"></p>
+      <p class="page-jump-hint">اكتب رقم الصفحة بالأرقام العربية أو الإنجليزية (المتاح الآن: ١ – ${escapeHtml(maxPageAr)})</p>
       <div class="quick-nav-pages-grid">
         ${AVAILABLE.map((p) => {
           const meta = CATALOG.pagesMeta[p] || { pageNumber: String(p), surah: "" };
@@ -1084,6 +1166,25 @@
         }).join("")}
       </div>
     `;
+
+    const form = document.getElementById("page-jump-form");
+    const inp = document.getElementById("page-jump-input");
+    const errEl = document.getElementById("page-jump-error");
+    if (form && inp) {
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const cleaned = normalizeArabicNumberInput(inp.value);
+        const num = Number(cleaned);
+        if (!cleaned || !AVAILABLE.includes(num)) {
+          if (errEl) {
+            errEl.textContent = `أدخل رقم صفحة صحيحاً من ١ إلى ${maxPage}`;
+            errEl.classList.remove("hidden");
+          }
+          return;
+        }
+        goToPage(num);
+      });
+    }
   }
 
   elBannerSurah.addEventListener("click", () => openQuickNav("surah"));
@@ -1091,18 +1192,11 @@
   elPageBadge.addEventListener("click", () => openQuickNav("page"));
 
   if (elQuickNavModal) {
-    document.getElementById("btn-close-quick-nav").addEventListener("click", () => {
-      elQuickNavModal.classList.add("hidden");
-    });
+    document.getElementById("btn-close-quick-nav").addEventListener("click", () => closeQuickNav(false));
 
     elQuickNavModal.addEventListener("click", (e) => {
       if (e.target === elQuickNavModal) {
-        elQuickNavModal.classList.add("hidden");
-        return;
-      }
-      const modeBtn = e.target.closest("[data-quick-mode]");
-      if (modeBtn) {
-        renderQuickNav(modeBtn.dataset.quickMode);
+        closeQuickNav(false);
       }
     });
   }
@@ -1151,7 +1245,7 @@
 
     // إذا كانت القائمة الجانبية مفتوحة: السحب يمينًا يغلقها
     if (elSideDrawer.classList.contains("is-open")) {
-      if (dx > 40) closeDrawer();
+      if (dx > 40) closeDrawer(false);
       return;
     }
 
