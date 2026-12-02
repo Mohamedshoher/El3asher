@@ -11,6 +11,7 @@
     studyMode: false,
     selectedTokenId: null,
     fontScale: 1.65,
+    mobileCustomZoom: false,
     quiz: {
       index: 0,
       score: 0,
@@ -34,6 +35,7 @@
   const elBasmalahBanner = document.getElementById("basmalah-banner");
   const elSideHizb = document.getElementById("mushaf-side-hizb");
   const elHizbPill = document.getElementById("hizb-pill");
+  const elMobileHizbTag = document.getElementById("mobile-hizb-tag");
 
   const elSideDrawer = document.getElementById("side-drawer");
   const elDrawerBackdrop = document.getElementById("drawer-backdrop");
@@ -281,9 +283,69 @@
     if (meta.hizbMarker) {
       elHizbPill.textContent = meta.hizbMarker;
       elSideHizb.classList.remove("hidden");
+      if (elMobileHizbTag) {
+        elMobileHizbTag.textContent = meta.hizbMarker;
+        elMobileHizbTag.classList.remove("hidden");
+      }
     } else {
       elSideHizb.classList.add("hidden");
+      if (elMobileHizbTag) {
+        elMobileHizbTag.classList.add("hidden");
+      }
     }
+  }
+
+  function fitMobileMushaf() {
+    if (window.innerWidth > 720) {
+      elLines.style.fontSize = "";
+      elLines.style.lineHeight = "";
+      elLines.classList.remove("is-mobile-zoomed");
+      return;
+    }
+
+    if (state.mobileCustomZoom) {
+      elLines.style.fontSize = "";
+      elLines.style.lineHeight = "";
+      elLines.classList.add("is-mobile-zoomed");
+      return;
+    }
+
+    elLines.classList.remove("is-mobile-zoomed");
+    const lineEls = elLines.querySelectorAll(".mushaf-line");
+    if (!lineEls.length) return;
+
+    const availW = elLines.clientWidth;
+    const availH = elLines.clientHeight;
+    if (!availW || !availH) return;
+
+    const perLineH = availH / lineEls.length;
+    elLines.style.lineHeight = "1.55";
+
+    let lo = 9.0;
+    let hi = Math.min(22.0, Math.max(11.0, perLineH * 0.56));
+    let best = lo;
+
+    for (let i = 0; i < 10; i++) {
+      const mid = (lo + hi) / 2;
+      elLines.style.fontSize = `${mid.toFixed(2)}px`;
+      let fits = elLines.scrollHeight <= availH + 2;
+      if (fits) {
+        for (let j = 0; j < lineEls.length; j++) {
+          if (lineEls[j].scrollWidth > availW + 1) {
+            fits = false;
+            break;
+          }
+        }
+      }
+      if (fits) {
+        best = mid;
+        lo = mid;
+      } else {
+        hi = mid;
+      }
+    }
+
+    elLines.style.fontSize = `${best.toFixed(2)}px`;
   }
 
   function renderMushaf() {
@@ -358,6 +420,8 @@
         return `<div class="mushaf-line">${tokensHtml}</div>`;
       })
       .join("");
+
+    window.requestAnimationFrame(fitMobileMushaf);
   }
 
   function renderWordModal(tokenId) {
@@ -787,14 +851,39 @@
   });
 
   document.getElementById("btn-font-inc").addEventListener("click", () => {
-    state.fontScale = Math.min(2.3, +(state.fontScale + 0.1).toFixed(2));
+    if (window.innerWidth <= 720 && !state.mobileCustomZoom) {
+      state.mobileCustomZoom = true;
+      state.fontScale = 1.35;
+    } else {
+      state.fontScale = Math.min(2.3, +(state.fontScale + 0.1).toFixed(2));
+    }
     document.documentElement.style.setProperty("--mushaf-font-size", `${state.fontScale}rem`);
+    fitMobileMushaf();
   });
 
   document.getElementById("btn-font-dec").addEventListener("click", () => {
+    if (window.innerWidth <= 720 && state.mobileCustomZoom && state.fontScale <= 1.25) {
+      state.mobileCustomZoom = false;
+      showToast("تمت إعادة ملاءمة الصفحة لمقاس الشاشة");
+      fitMobileMushaf();
+      return;
+    }
     state.fontScale = Math.max(1.15, +(state.fontScale - 0.1).toFixed(2));
     document.documentElement.style.setProperty("--mushaf-font-size", `${state.fontScale}rem`);
+    fitMobileMushaf();
   });
+
+  let resizeTimer = null;
+  window.addEventListener("resize", () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(fitMobileMushaf, 80);
+  });
+
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(() => {
+      fitMobileMushaf();
+    });
+  }
 
   // نافذة فهرس الأصول والفرش والشواهد
   document.getElementById("btn-open-index").addEventListener("click", () => {

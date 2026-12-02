@@ -691,6 +691,25 @@ body {
   place-items: center;
 }
 
+.bottom-center-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mobile-hizb-tag {
+  display: none;
+  font-family: 'Amiri', serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--maroon);
+  background: #faf0d7;
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+  padding: 1px 8px;
+  white-space: nowrap;
+}
+
 .notes-list {
   display: grid;
   gap: 12px;
@@ -1279,26 +1298,262 @@ body {
 }
 
 @media (max-width: 720px) {
+  body {
+    min-height: 100dvh;
+    overflow: hidden;
+  }
+
+  /* وضع زر القائمة في منتصف الترويسة العلوية ليطابق إطار المصحف الشاشة تمامًا */
+  .floating-controls {
+    top: max(12px, calc(env(safe-area-inset-top) + 8px));
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    pointer-events: none;
+    max-width: 92vw;
+  }
+
+  .floating-menu-btn,
+  .active-filter-chip {
+    pointer-events: auto;
+  }
+
+  .floating-menu-btn {
+    font-size: 0.76rem;
+    padding: 4px 11px;
+    gap: 5px;
+    box-shadow: 0 3px 10px rgba(45, 20, 10, 0.2);
+  }
+
+  .hamburger-icon {
+    font-size: 0.9rem;
+  }
+
+  .active-filter-chip {
+    font-size: 0.72rem;
+    padding: 3px 9px;
+  }
+
   .mushaf-stage {
-    padding: 56px 8px 18px;
-    align-items: flex-start;
+    height: 100dvh;
+    min-height: 100svh;
+    padding: max(4px, env(safe-area-inset-top)) 4px max(4px, env(safe-area-inset-bottom));
+    align-items: stretch;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .mushaf-frame {
+    width: 100%;
+    height: 100%;
+    padding: 5px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .mushaf-frame-inner {
+    flex: 1;
+    min-height: 0;
+    padding: 6px 8px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .mushaf-top-banner {
+    gap: 6px;
+    margin-bottom: 4px;
+    padding-bottom: 4px;
+    min-height: 28px;
+    flex-shrink: 0;
+  }
+
+  .banner-ornament {
+    display: none;
+  }
+
+  .banner-box {
+    font-size: 0.86rem;
+    padding: 1px 8px;
+    border-radius: 6px;
+    max-width: calc(50% - 44px);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .surah-opening {
+    margin-bottom: 4px;
+    flex-shrink: 0;
+  }
+
+  .surah-headpiece {
+    font-size: 1.08rem;
+    padding: 3px 10px;
+    margin-bottom: 4px;
+    border-radius: 8px;
+  }
+
+  .basmalah-banner {
+    font-size: 1.12rem;
+    padding: 2px 0 4px;
+  }
+
+  .mushaf-body-wrap {
+    flex: 1;
+    min-height: 0;
+    gap: 0;
   }
 
   .mushaf-side-hizb {
     display: none;
   }
 
-  .mushaf-frame {
-    padding: 8px;
+  .mobile-hizb-tag {
+    display: inline-block;
   }
 
-  .mushaf-frame-inner {
-    padding: 12px;
+  .mushaf-lines {
+    flex: 1;
+    min-height: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    line-height: 1.55;
+    overflow: hidden;
+  }
+
+  .mushaf-lines.is-opening-layout {
+    justify-content: space-evenly;
   }
 
   .mushaf-line {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1px;
+    padding: 0 1px;
+    white-space: nowrap;
+  }
+
+  .mushaf-lines.is-opening-layout .mushaf-line {
+    flex: 0 1 auto;
+    justify-content: center;
+    gap: 4px 8px;
+  }
+
+  .mushaf-lines.is-mobile-zoomed {
+    overflow: auto;
+    display: block;
+  }
+
+  .mushaf-lines.is-mobile-zoomed .mushaf-line {
+    flex-wrap: wrap;
     justify-content: flex-start;
-    gap: 5px 8px;
+    white-space: normal;
+    gap: 4px 6px;
+    padding: 2px 0;
+  }
+
+  .q-token {
+    padding: 0 1.5px;
+    border-radius: 3px;
+  }
+
+  .q-token.type-farsh,
+  .q-token.type-usul,
+  .q-token.type-multi {
+    border-bottom-width: 1.5px;
+  }
+
+  .word-badge {
+    font-size: 0.44rem;
+    padding: 1px 3px;
+    margin-right: 1px;
+  }
+
+  .ayah-end,
+  .stop-mark,
+  .hizb-mark {
+    padding: 0 1px;
+  }
+
+  .mushaf-bottom-banner {
+    margin-top: 4px;
+    padding-top: 5px;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+
+  .page-flip-btn {
+    font-size: 0.76rem;
+    padding: 4px 10px;
+  }
+
+  .page-num-badge {
+    width: 30px;
+    height: 30px;
+    font-size: 0.96rem;
+  }
+
+  /* النوافذ المنبثقة والفهرس على الشاشات الصغيرة */
+  .modal-backdrop {
+    padding: 8px;
+  }
+
+  .modal-box {
+    width: 100%;
+    max-height: 92dvh;
+    border-radius: 12px;
+  }
+
+  .word-modal-top,
+  .modal-header {
+    padding: 10px 12px;
+    gap: 8px;
+  }
+
+  .word-modal-arabic {
+    font-size: 1.45rem;
+  }
+
+  .modal-body {
+    padding: 12px;
+  }
+
+  .index-tabs {
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    padding-bottom: 8px;
+    gap: 6px;
+  }
+
+  .index-tab {
+    white-space: nowrap;
+    flex-shrink: 0;
+    font-size: 0.82rem;
+    padding: 6px 10px;
+  }
+
+  .farsh-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .usul-table {
+    font-size: 0.84rem;
+  }
+
+  .usul-table th,
+  .usul-table td {
+    padding: 7px 8px;
   }
 
   .usul-table td:first-child {
