@@ -68,6 +68,57 @@ window.MUSHAF_CATALOG = {
     }
   ],
 
+  surahsDirectory: [
+    {
+      id: 1,
+      name: "سُورَةُ الْفَاتِحَةِ",
+      type: "مكية",
+      ayahCount: "٧ آيات",
+      startPage: 1,
+      endPage: 1
+    },
+    {
+      id: 2,
+      name: "سُورَةُ الْبَقَرَةِ",
+      type: "مدنية",
+      ayahCount: "٢٨٦ آية (ص ٢ – ٤٩)",
+      startPage: 2,
+      endPage: 49
+    },
+    {
+      id: 3,
+      name: "سُورَةُ آلِ عِمْرَانَ",
+      type: "مدنية",
+      ayahCount: "١ – ٩١ (ص ٥٠ – ٦١)",
+      startPage: 50,
+      endPage: 61
+    }
+  ],
+
+  juzs: [
+    {
+      id: 1,
+      name: "الْجُزْءُ الْأَوَّلُ",
+      label: "الفاتحة – البقرة ١٤١ (ص ١ – ٢١)",
+      startPage: 1,
+      endPage: 21
+    },
+    {
+      id: 2,
+      name: "الْجُزْءُ الثَّانِى",
+      label: "البقرة ١٤٢ – ٢٥٢ (ص ٢٢ – ٤١)",
+      startPage: 22,
+      endPage: 41
+    },
+    {
+      id: 3,
+      name: "الْجُزْءُ الثَّالِثُ",
+      label: "البقرة ٢٥٣ – آل عمران ٩١ (ص ٤٢ – ٦١)",
+      startPage: 42,
+      endPage: 61
+    }
+  ],
+
   pagesMeta: {
     1: { pageNumber: "١", surah: "سُورَةُ الْفَاتِحَةِ", label: "الفاتحة (١–٧)" },
     2: { pageNumber: "٢", surah: "سُورَةُ الْبَقَرَةِ", label: "البقرة (١–٥)" },

@@ -104,9 +104,9 @@
     <div class="mushaf-frame">
       <div class="mushaf-frame-inner">
         <div class="mushaf-top-banner">
-          <div id="banner-surah" class="banner-box">سُورَةُ الْفَاتِحَةِ</div>
+          <button id="banner-surah" class="banner-box banner-picker-btn" type="button" title="اضغط للتنقل بين السور" aria-haspopup="dialog">سُورَةُ الْفَاتِحَةِ</button>
           <div class="banner-ornament" aria-hidden="true">❖ ۞ ❖</div>
-          <div id="banner-juz" class="banner-box">الْجُزْءُ الْأَوَّلُ</div>
+          <button id="banner-juz" class="banner-box banner-picker-btn" type="button" title="اضغط للتنقل بين الأجزاء" aria-haspopup="dialog">الْجُزْءُ الْأَوَّلُ</button>
         </div>
 
         <div id="surah-opening" class="surah-opening hidden">
@@ -125,7 +125,7 @@
         <div class="mushaf-bottom-banner">
           <button id="btn-prev-page" class="page-flip-btn" type="button" title="الصفحة السابقة">→ السابقة</button>
           <div class="bottom-center-meta">
-            <span id="page-num-badge" class="page-num-badge" title="رقم الصفحة">١</span>
+            <button id="page-num-badge" class="page-num-badge page-picker-btn" type="button" title="اضغط لاختيار الصفحة" aria-haspopup="dialog">١</button>
             <span id="mobile-hizb-tag" class="mobile-hizb-tag hidden"></span>
           </div>
           <button id="btn-next-page" class="page-flip-btn" type="button" title="الصفحة التالية">التالية ←</button>
@@ -185,6 +185,22 @@
           <div id="extra-notes-list" class="notes-list"></div>
         </div>
       </div>
+    </div>
+  </div>
+
+  <!-- نافذة التنقل السريع (السور / الأجزاء / الصفحات) -->
+  <div id="quick-nav-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="quick-nav-title">
+    <div class="modal-box quick-nav-box">
+      <div class="modal-header">
+        <h2 id="quick-nav-title">التنقل السريع</h2>
+        <button id="btn-close-quick-nav" class="close-btn" type="button" aria-label="إغلاق">✕</button>
+      </div>
+      <div id="quick-nav-tabs" class="quick-nav-tabs" role="tablist">
+        <button type="button" class="index-tab active" data-quick-mode="surah">السور</button>
+        <button type="button" class="index-tab" data-quick-mode="juz">الأجزاء</button>
+        <button type="button" class="index-tab" data-quick-mode="page">الصفحات</button>
+      </div>
+      <div id="quick-nav-body" class="modal-body quick-nav-body"></div>
     </div>
   </div>
 

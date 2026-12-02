@@ -62,6 +62,10 @@
   const elQuizModal = document.getElementById("quiz-modal");
   const elQuizTitle = document.getElementById("quiz-title");
   const elQuizBody = document.getElementById("quiz-body");
+  const elQuickNavModal = document.getElementById("quick-nav-modal");
+  const elQuickNavTitle = document.getElementById("quick-nav-title");
+  const elQuickNavTabs = document.getElementById("quick-nav-tabs");
+  const elQuickNavBody = document.getElementById("quick-nav-body");
   const elToast = document.getElementById("toast-msg");
 
   let toastTimer = null;
@@ -727,6 +731,7 @@
       elWordModal.classList.add("hidden");
       elIndexModal.classList.add("hidden");
       elQuizModal.classList.add("hidden");
+      if (elQuickNavModal) elQuickNavModal.classList.add("hidden");
       closeDrawer();
 
       try {
@@ -994,8 +999,113 @@
     if (!elWordModal.classList.contains("hidden")) closeWordModal();
     if (!elIndexModal.classList.contains("hidden")) elIndexModal.classList.add("hidden");
     if (!elQuizModal.classList.contains("hidden")) elQuizModal.classList.add("hidden");
+    if (elQuickNavModal && !elQuickNavModal.classList.contains("hidden")) {
+      elQuickNavModal.classList.add("hidden");
+    }
     if (elSideDrawer.classList.contains("is-open")) closeDrawer();
   });
+
+  // نافذة التنقل السريع بين السور والأجزاء والصفحات من شريط المصحف
+  function openQuickNav(mode) {
+    if (!elQuickNavModal) return;
+    renderQuickNav(mode);
+    elQuickNavModal.classList.remove("hidden");
+    if (mode === "page") {
+      const activeTile = elQuickNavBody.querySelector(".quick-page-tile.active");
+      if (activeTile && activeTile.scrollIntoView) {
+        activeTile.scrollIntoView({ block: "center" });
+      }
+    }
+  }
+
+  function renderQuickNav(mode) {
+    const titles = {
+      surah: "اختيار السورة",
+      juz: "اختيار الجزء",
+      page: `اختيار الصفحة (١ – ${CATALOG.pagesMeta[AVAILABLE[AVAILABLE.length - 1]]?.pageNumber || AVAILABLE.length})`
+    };
+    elQuickNavTitle.textContent = titles[mode] || "التنقل السريع";
+
+    elQuickNavTabs.querySelectorAll("[data-quick-mode]").forEach((btn) => {
+      btn.classList.toggle("active", btn.dataset.quickMode === mode);
+    });
+
+    if (mode === "surah") {
+      const surahList = CATALOG.surahsDirectory || CATALOG.surahs;
+      elQuickNavBody.innerHTML = `
+        <div class="quick-nav-list">
+          ${surahList
+            .map((s) => {
+              const isCurrent = state.currentPageNum >= s.startPage && state.currentPageNum <= s.endPage;
+              return `
+                <button type="button" class="quick-nav-item ${isCurrent ? "active" : ""}" data-go-page="${s.startPage}">
+                  <span class="quick-nav-item-main">${escapeHtml(s.name)}</span>
+                  <span class="quick-nav-item-meta">${escapeHtml(s.type)} • ${escapeHtml(s.ayahCount)}</span>
+                </button>
+              `;
+            })
+            .join("")}
+        </div>
+      `;
+      return;
+    }
+
+    if (mode === "juz") {
+      const juzList = CATALOG.juzs || [];
+      elQuickNavBody.innerHTML = `
+        <div class="quick-nav-list">
+          ${juzList
+            .map((j) => {
+              const isCurrent = state.currentPageNum >= j.startPage && state.currentPageNum <= j.endPage;
+              return `
+                <button type="button" class="quick-nav-item ${isCurrent ? "active" : ""}" data-go-page="${j.startPage}">
+                  <span class="quick-nav-item-main">${escapeHtml(j.name)}</span>
+                  <span class="quick-nav-item-meta">${escapeHtml(j.label)}</span>
+                </button>
+              `;
+            })
+            .join("")}
+        </div>
+      `;
+      return;
+    }
+
+    elQuickNavBody.innerHTML = `
+      <div class="quick-nav-pages-grid">
+        ${AVAILABLE.map((p) => {
+          const meta = CATALOG.pagesMeta[p] || { pageNumber: String(p), surah: "" };
+          const isCurrent = p === state.currentPageNum;
+          return `
+            <button type="button" class="quick-page-tile ${isCurrent ? "active" : ""}" data-go-page="${p}" title="${escapeHtml(meta.label || "")}">
+              <span class="quick-page-num">${escapeHtml(meta.pageNumber)}</span>
+              <span class="quick-page-surah">${escapeHtml(meta.surah.replace("سُورَةُ ", ""))}</span>
+            </button>
+          `;
+        }).join("")}
+      </div>
+    `;
+  }
+
+  elBannerSurah.addEventListener("click", () => openQuickNav("surah"));
+  elBannerJuz.addEventListener("click", () => openQuickNav("juz"));
+  elPageBadge.addEventListener("click", () => openQuickNav("page"));
+
+  if (elQuickNavModal) {
+    document.getElementById("btn-close-quick-nav").addEventListener("click", () => {
+      elQuickNavModal.classList.add("hidden");
+    });
+
+    elQuickNavModal.addEventListener("click", (e) => {
+      if (e.target === elQuickNavModal) {
+        elQuickNavModal.classList.add("hidden");
+        return;
+      }
+      const modeBtn = e.target.closest("[data-quick-mode]");
+      if (modeBtn) {
+        renderQuickNav(modeBtn.dataset.quickMode);
+      }
+    });
+  }
 
   // تحديد الصفحة الابتدائية من الرابط أو الذاكرة
   function resolveInitialPage() {
@@ -1021,7 +1131,53 @@
     }
   });
 
-  // دعم السحب على الموبايل: من حافة اليمين لفتح القائمة الجانبية، وبالسحب يمينًا وشمالًا للتنقل بين الصفحات
+  // دعم السحب (باللمس أو المؤشر): من يمين الشاشة لفتح القائمة الجانبية، وبالسحب يمينًا أو شمالًا للتنقل بين الصفحات
+  function handleSwipeGesture(startX, startY, endX, endY, dt, fromPointer) {
+    if (startX === null || dt > 900) return;
+
+    const dx = endX - startX;
+    const dy = endY - startY;
+    const absX = Math.abs(dx);
+    const absY = Math.abs(dy);
+    if (absX < 36 || absX < absY * 1.25) return;
+
+    // تجاهل الإيماءات عند فتح النوافذ المنبثقة
+    const modalOpen =
+      !elWordModal.classList.contains("hidden") ||
+      !elIndexModal.classList.contains("hidden") ||
+      !elQuizModal.classList.contains("hidden") ||
+      (elQuickNavModal && !elQuickNavModal.classList.contains("hidden"));
+    if (modalOpen) return;
+
+    // إذا كانت القائمة الجانبية مفتوحة: السحب يمينًا يغلقها
+    if (elSideDrawer.classList.contains("is-open")) {
+      if (dx > 40) closeDrawer();
+      return;
+    }
+
+    // السحب من الحافة اليمنى يسارًا يفتح القائمة الجانبية
+    const rightEdgeZone = window.innerWidth - 56;
+    if (startX >= rightEdgeZone && dx < -32) {
+      openDrawer();
+      return;
+    }
+
+    // في سحب الفأرة على الحاسوب نكتفي بالسحب السريع دون تحديد نص حتى لا نعطل النسخ
+    if (fromPointer) {
+      const sel = window.getSelection ? String(window.getSelection()) : "";
+      if (sel.length > 0 || dt > 500) return;
+    }
+
+    // إذا كان المستخدم في وضع التكبير الأفقي اليدوي لا نعترض التمرير
+    if (elLines.classList.contains("is-mobile-zoomed")) return;
+
+    // السحب على الصفحة: يمينًا (تقليب كالمصحف) -> الصفحة التالية، يسارًا -> الصفحة السابقة
+    if (absX >= 50) {
+      if (dx > 0) stepPage(1);
+      else stepPage(-1);
+    }
+  }
+
   let touchStartX = null;
   let touchStartY = null;
   let touchStartTime = 0;
@@ -1055,47 +1211,50 @@
     (e) => {
       if (touchStartX === null || e.changedTouches.length !== 1) return;
       const t = e.changedTouches[0];
-      const dx = t.clientX - touchStartX;
-      const dy = t.clientY - touchStartY;
+      const sx = touchStartX;
+      const sy = touchStartY;
       const dt = Date.now() - touchStartTime;
-      const startX = touchStartX;
       touchStartX = null;
       touchStartY = null;
+      handleSwipeGesture(sx, sy, t.clientX, t.clientY, dt, false);
+    },
+    { passive: true }
+  );
 
-      if (dt > 850) return;
+  let ptrStartX = null;
+  let ptrStartY = null;
+  let ptrStartTime = 0;
 
-      const absX = Math.abs(dx);
-      const absY = Math.abs(dy);
-      if (absX < 40 || absX < absY * 1.25) return;
+  document.addEventListener(
+    "pointerdown",
+    (e) => {
+      if (e.pointerType === "touch" || e.button !== 0) return;
+      ptrStartX = e.clientX;
+      ptrStartY = e.clientY;
+      ptrStartTime = Date.now();
+    },
+    { passive: true }
+  );
 
-      // تجاهل الإيماءات عند فتح النوافذ المنبثقة
-      const modalOpen =
-        !elWordModal.classList.contains("hidden") ||
-        !elIndexModal.classList.contains("hidden") ||
-        !elQuizModal.classList.contains("hidden");
-      if (modalOpen) return;
+  document.addEventListener(
+    "pointercancel",
+    () => {
+      ptrStartX = null;
+      ptrStartY = null;
+    },
+    { passive: true }
+  );
 
-      // إذا كانت القائمة الجانبية مفتوحة: السحب يمينًا يغلقها
-      if (elSideDrawer.classList.contains("is-open")) {
-        if (dx > 45) closeDrawer();
-        return;
-      }
-
-      // السحب من الحافة اليمنى يسارًا يفتح القائمة الجانبية (مع هامش مريح لتفادي إيماءة الرجوع في النظام)
-      const rightEdgeZone = window.innerWidth - 48;
-      if (startX >= rightEdgeZone && dx < -40) {
-        openDrawer();
-        return;
-      }
-
-      // إذا كان المستخدم في وضع التكبير الأفقي اليدوي لا نعترض التمرير
-      if (elLines.classList.contains("is-mobile-zoomed")) return;
-
-      // السحب على الصفحة: يمينًا (تقليب كالمصحف) -> الصفحة التالية، يسارًا -> الصفحة السابقة
-      if (absX >= 55) {
-        if (dx > 0) stepPage(1);
-        else stepPage(-1);
-      }
+  document.addEventListener(
+    "pointerup",
+    (e) => {
+      if (e.pointerType === "touch" || ptrStartX === null) return;
+      const sx = ptrStartX;
+      const sy = ptrStartY;
+      const dt = Date.now() - ptrStartTime;
+      ptrStartX = null;
+      ptrStartY = null;
+      handleSwipeGesture(sx, sy, e.clientX, e.clientY, dt, true);
     },
     { passive: true }
   );
