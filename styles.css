@@ -1353,6 +1353,25 @@ body {
     border-radius: 12px;
     display: flex;
     flex-direction: column;
+    touch-action: pan-y;
+  }
+
+  @keyframes pageFlipSlideNext {
+    from { opacity: 0.72; transform: translateX(-18px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+
+  @keyframes pageFlipSlidePrev {
+    from { opacity: 0.72; transform: translateX(18px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+
+  .mushaf-frame-inner.anim-next {
+    animation: pageFlipSlideNext 0.22s ease-out;
+  }
+
+  .mushaf-frame-inner.anim-prev {
+    animation: pageFlipSlidePrev 0.22s ease-out;
   }
 
   .mushaf-frame-inner {

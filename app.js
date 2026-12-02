@@ -749,6 +749,12 @@
     const idx = AVAILABLE.indexOf(state.currentPageNum);
     const nextIdx = idx + delta;
     if (nextIdx >= 0 && nextIdx < AVAILABLE.length) {
+      const inner = document.querySelector(".mushaf-frame-inner");
+      if (inner) {
+        inner.classList.remove("anim-next", "anim-prev");
+        void inner.offsetWidth;
+        inner.classList.add(delta > 0 ? "anim-next" : "anim-prev");
+      }
       goToPage(AVAILABLE[nextIdx]);
     }
   }
@@ -1014,6 +1020,116 @@
       }
     }
   });
+
+  // دعم السحب على الموبايل: من حافة اليمين لفتح القائمة الجانبية، وبالسحب يمينًا وشمالًا للتنقل بين الصفحات
+  let touchStartX = null;
+  let touchStartY = null;
+  let touchStartTime = 0;
+
+  document.addEventListener(
+    "touchstart",
+    (e) => {
+      if (e.touches.length !== 1) {
+        touchStartX = null;
+        return;
+      }
+      const t = e.touches[0];
+      touchStartX = t.clientX;
+      touchStartY = t.clientY;
+      touchStartTime = Date.now();
+    },
+    { passive: true }
+  );
+
+  document.addEventListener(
+    "touchcancel",
+    () => {
+      touchStartX = null;
+      touchStartY = null;
+    },
+    { passive: true }
+  );
+
+  document.addEventListener(
+    "touchend",
+    (e) => {
+      if (touchStartX === null || e.changedTouches.length !== 1) return;
+      const t = e.changedTouches[0];
+      const dx = t.clientX - touchStartX;
+      const dy = t.clientY - touchStartY;
+      const dt = Date.now() - touchStartTime;
+      const startX = touchStartX;
+      touchStartX = null;
+      touchStartY = null;
+
+      if (dt > 850) return;
+
+      const absX = Math.abs(dx);
+      const absY = Math.abs(dy);
+      if (absX < 40 || absX < absY * 1.25) return;
+
+      // تجاهل الإيماءات عند فتح النوافذ المنبثقة
+      const modalOpen =
+        !elWordModal.classList.contains("hidden") ||
+        !elIndexModal.classList.contains("hidden") ||
+        !elQuizModal.classList.contains("hidden");
+      if (modalOpen) return;
+
+      // إذا كانت القائمة الجانبية مفتوحة: السحب يمينًا يغلقها
+      if (elSideDrawer.classList.contains("is-open")) {
+        if (dx > 45) closeDrawer();
+        return;
+      }
+
+      // السحب من الحافة اليمنى يسارًا يفتح القائمة الجانبية (مع هامش مريح لتفادي إيماءة الرجوع في النظام)
+      const rightEdgeZone = window.innerWidth - 48;
+      if (startX >= rightEdgeZone && dx < -40) {
+        openDrawer();
+        return;
+      }
+
+      // إذا كان المستخدم في وضع التكبير الأفقي اليدوي لا نعترض التمرير
+      if (elLines.classList.contains("is-mobile-zoomed")) return;
+
+      // السحب على الصفحة: يمينًا (تقليب كالمصحف) -> الصفحة التالية، يسارًا -> الصفحة السابقة
+      if (absX >= 55) {
+        if (dx > 0) stepPage(1);
+        else stepPage(-1);
+      }
+    },
+    { passive: true }
+  );
+
+  // تسجيل تطبيق الويب التفاعلي (PWA) وزر التثبيت على الجوال
+  let deferredInstallPrompt = null;
+  const elInstallBtn = document.getElementById("btn-install-pwa");
+
+  window.addEventListener("beforeinstallprompt", (e) => {
+    e.preventDefault();
+    deferredInstallPrompt = e;
+    if (elInstallBtn) elInstallBtn.classList.remove("hidden");
+  });
+
+  if (elInstallBtn) {
+    elInstallBtn.addEventListener("click", async () => {
+      if (!deferredInstallPrompt) return;
+      deferredInstallPrompt.prompt();
+      const choice = await deferredInstallPrompt.userChoice;
+      if (choice && choice.outcome === "accepted") {
+        elInstallBtn.classList.add("hidden");
+      }
+      deferredInstallPrompt = null;
+    });
+  }
+
+  window.addEventListener("appinstalled", () => {
+    if (elInstallBtn) elInstallBtn.classList.add("hidden");
+    showToast("تم تثبيت المصحف التفاعلي كتطبيق على جهازك");
+  });
+
+  if ("serviceWorker" in navigator && (window.location.protocol === "https:" || window.location.protocol === "http:")) {
+    navigator.serviceWorker.register("sw.js").catch(() => {});
+  }
 
   renderQariPills();
   renderActiveFilterChip();
