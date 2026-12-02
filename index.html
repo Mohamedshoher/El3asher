@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المصحف التفاعلي للقراءات العشر</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- زر عائم لفتح القائمة الجانبية حتى تبقى الشاشة كلها للمصحف -->
+  <div class="floating-controls">
+    <button id="btn-open-drawer" class="floating-menu-btn" type="button" aria-label="فتح القائمة الجانبية" aria-controls="side-drawer" aria-expanded="false">
+      <span class="hamburger-icon" aria-hidden="true">☰</span>
+      <span>القائمة</span>
+    </button>
+    <button id="active-filter-chip" class="active-filter-chip hidden" type="button" title="اضغط لإلغاء التصفية"></button>
+  </div>
+
+  <!-- القائمة الجانبية المنزلقة -->
+  <div id="drawer-backdrop" class="drawer-backdrop hidden"></div>
+  <aside id="side-drawer" class="side-drawer" aria-label="القائمة الجانبية وأدوات المصحف" aria-hidden="true">
+    <div class="drawer-header">
+      <div class="drawer-brand">
+        <span class="brand-emblem" aria-hidden="true">۞</span>
+        <div>
+          <h2>مصحف القراءات العشر</h2>
+          <p id="drawer-subtitle">صفحة ١ • سورة الفاتحة</p>
+        </div>
+      </div>
+      <button id="btn-close-drawer" class="close-btn" type="button" aria-label="إغلاق القائمة">✕</button>
+    </div>
+
+    <div class="drawer-body">
+      <div class="drawer-section">
+        <h3>فهرس السور والصفحات (١ – ٦١)</h3>
+        <div id="surah-nav-list" class="surah-nav-list"></div>
+        <div id="page-pills" class="page-pills" aria-label="الانتقال السريع بين الصفحات"></div>
+      </div>
+
+      <div class="drawer-section">
+        <h3>نوع الحكم</h3>
+        <div class="segmented" role="tablist" aria-label="تصفية نوع الحكم">
+          <button class="seg-btn active" data-type-filter="all" type="button">الكل</button>
+          <button class="seg-btn" data-type-filter="farsh" type="button">الفرش</button>
+          <button class="seg-btn" data-type-filter="usul" type="button">الأصول</button>
+        </div>
+      </div>
+
+      <div class="drawer-section">
+        <h3>اختيار القارئ</h3>
+        <div id="qari-pills" class="qari-pills"></div>
+      </div>
+
+      <div class="drawer-section">
+        <h3>القراءة والخط</h3>
+        <div class="drawer-btn-row">
+          <button id="btn-font-dec" class="drawer-btn" type="button">تصغير الخط (أ-)</button>
+          <button id="btn-font-inc" class="drawer-btn" type="button">تكبير الخط (أ+)</button>
+        </div>
+        <button id="btn-study-mode" class="drawer-btn drawer-btn-full" type="button" aria-pressed="false">
+          قراءة صافية (إخفاء التلوين)
+        </button>
+      </div>
+
+      <div class="drawer-section">
+        <h3>المراجع والاختبار</h3>
+        <div class="drawer-stack">
+          <button id="btn-open-index" class="drawer-btn drawer-btn-full" type="button">
+            جدول الأصول والفرش والشواهد
+          </button>
+          <button id="btn-open-quiz" class="drawer-btn drawer-btn-primary drawer-btn-full" type="button">
+            اختبر نفسك في الصفحة
+          </button>
+        </div>
+      </div>
+
+      <div class="drawer-section drawer-legend">
+        <h3>دليل الألوان</h3>
+        <div class="legend-col">
+          <span class="legend-item"><i class="swatch swatch-farsh"></i> فرش الحروف</span>
+          <span class="legend-item"><i class="swatch swatch-usul"></i> أصول القراءات</span>
+          <span class="legend-item"><i class="swatch swatch-multi"></i> متعدد الأحكام (فرش + أصل / أصلان)</span>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- صفحة المصحف بكامل الشاشة -->
+  <main class="mushaf-stage">
+    <div class="mushaf-frame">
+      <div class="mushaf-frame-inner">
+        <div class="mushaf-top-banner">
+          <div id="banner-surah" class="banner-box">سُورَةُ الْفَاتِحَةِ</div>
+          <div class="banner-ornament" aria-hidden="true">❖ ۞ ❖</div>
+          <div id="banner-juz" class="banner-box">الْجُزْءُ الْأَوَّلُ</div>
+        </div>
+
+        <div id="surah-opening" class="surah-opening hidden">
+          <div id="surah-headpiece" class="surah-headpiece"></div>
+          <div id="basmalah-banner" class="basmalah-banner hidden"></div>
+        </div>
+
+        <div class="mushaf-body-wrap">
+          <aside id="mushaf-side-hizb" class="mushaf-side-hizb hidden" aria-label="علامة الربع">
+            <div id="hizb-pill" class="hizb-pill"></div>
+          </aside>
+
+          <div id="mushaf-lines" class="mushaf-lines" role="region" aria-label="آيات الصفحة"></div>
+        </div>
+
+        <div class="mushaf-bottom-banner">
+          <button id="btn-prev-page" class="page-flip-btn" type="button" title="الصفحة السابقة">→ الصفحة السابقة</button>
+          <span id="page-num-badge" class="page-num-badge" title="رقم الصفحة">١</span>
+          <button id="btn-next-page" class="page-flip-btn" type="button" title="الصفحة التالية">الصفحة التالية ←</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- النافذة المنبثقة لتفاصيل الكلمة (أصول / فرش) -->
+  <div id="word-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="word-modal-title">
+    <div class="modal-box word-modal-box">
+      <div id="word-modal-content"></div>
+    </div>
+  </div>
+
+  <!-- نافذة فهرس الصفحة (الفرش + جدول الأصول + الشواهد + الفوائد) -->
+  <div id="index-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="index-modal-title">
+    <div class="modal-box modal-box-wide">
+      <div class="modal-header">
+        <h2 id="index-modal-title">فرش الحروف وجدول الأصول والشواهد</h2>
+        <button id="btn-close-index" class="close-btn" type="button" aria-label="إغلاق">✕</button>
+      </div>
+      <div class="modal-body index-modal-body">
+        <div class="index-tabs" role="tablist">
+          <button type="button" class="index-tab active" data-index-tab="usul">جدول الأصول</button>
+          <button type="button" class="index-tab" data-index-tab="farsh">فرش الحروف</button>
+          <button type="button" class="index-tab" data-index-tab="shawahid">الشواهد</button>
+          <button type="button" class="index-tab hidden" id="tab-btn-notes" data-index-tab="notes">فوائد أصولية</button>
+        </div>
+
+        <div id="tab-panel-usul" class="index-panel">
+          <p class="ref-hint">اضغط على أي كلمة في الجدول لفتح نافذة بيانها وتحديدها في المصحف.</p>
+          <div class="usul-table-wrap">
+            <table class="usul-table">
+              <thead>
+                <tr>
+                  <th>الباب الأصولي</th>
+                  <th>المواضع والأحكام</th>
+                </tr>
+              </thead>
+              <tbody id="usul-table-body"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div id="tab-panel-farsh" class="index-panel hidden">
+          <p class="ref-hint">اضغط على أي موضع فرش لفتح نافذته وتحديده في المصحف.</p>
+          <div id="farsh-list" class="farsh-grid"></div>
+        </div>
+
+        <div id="tab-panel-shawahid" class="index-panel hidden">
+          <p class="ref-hint">الرموز الملونة بالأحمر تدل على القراء في الشاطبية والدرة.</p>
+          <div id="shawahid-list" class="shawahid-list"></div>
+        </div>
+
+        <div id="tab-panel-notes" class="index-panel hidden">
+          <div id="extra-notes-list" class="notes-list"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- نافذة الاختبار التفاعلي -->
+  <div id="quiz-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="quiz-title">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h2 id="quiz-title">اختبر نفسك في الصفحة</h2>
+        <button id="btn-close-quiz" class="close-btn" type="button" aria-label="إغلاق">✕</button>
+      </div>
+      <div id="quiz-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- تنبيه لطيف -->
+  <div id="toast-msg" class="toast-msg hidden" role="status" aria-live="polite"></div>
+
+  <script src="catalog.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

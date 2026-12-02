@@ -1,0 +1,6 @@
+# استبعاد ملف الـ PDF المرجعي الكبير وملفات النظام المؤقتة
+920_Mshafqrat_text.pdf
+__pycache__/
+.DS_Store
+Thumbs.db
+*.tmp

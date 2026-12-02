@@ -1,0 +1,932 @@
+(function () {
+  const CATALOG = window.MUSHAF_CATALOG;
+  const PAGES = window.MUSHAF_PAGES;
+  const AVAILABLE = CATALOG.availablePages;
+
+  const state = {
+    currentPageNum: 1,
+    currentData: null,
+    typeFilter: "all", // 'all' | 'farsh' | 'usul'
+    qariFilter: "all",
+    studyMode: false,
+    selectedTokenId: null,
+    fontScale: 1.65,
+    quiz: {
+      index: 0,
+      score: 0,
+      answered: false
+    }
+  };
+
+  let tokenMap = new Map();
+  let orderedInteractiveTokens = [];
+
+  // عناصر الواجهة
+  const elLines = document.getElementById("mushaf-lines");
+  const elBannerSurah = document.getElementById("banner-surah");
+  const elBannerJuz = document.getElementById("banner-juz");
+  const elPageBadge = document.getElementById("page-num-badge");
+  const elPrevPageBtn = document.getElementById("btn-prev-page");
+  const elNextPageBtn = document.getElementById("btn-next-page");
+
+  const elSurahOpening = document.getElementById("surah-opening");
+  const elSurahHeadpiece = document.getElementById("surah-headpiece");
+  const elBasmalahBanner = document.getElementById("basmalah-banner");
+  const elSideHizb = document.getElementById("mushaf-side-hizb");
+  const elHizbPill = document.getElementById("hizb-pill");
+
+  const elSideDrawer = document.getElementById("side-drawer");
+  const elDrawerBackdrop = document.getElementById("drawer-backdrop");
+  const elOpenDrawerBtn = document.getElementById("btn-open-drawer");
+  const elCloseDrawerBtn = document.getElementById("btn-close-drawer");
+  const elDrawerSubtitle = document.getElementById("drawer-subtitle");
+  const elSurahNavList = document.getElementById("surah-nav-list");
+  const elPagePills = document.getElementById("page-pills");
+  const elActiveChip = document.getElementById("active-filter-chip");
+  const elQariPills = document.getElementById("qari-pills");
+  const elStudyBtn = document.getElementById("btn-study-mode");
+
+  const elWordModal = document.getElementById("word-modal");
+  const elWordModalContent = document.getElementById("word-modal-content");
+
+  const elIndexModal = document.getElementById("index-modal");
+  const elIndexTitle = document.getElementById("index-modal-title");
+  const elFarshList = document.getElementById("farsh-list");
+  const elUsulTableBody = document.getElementById("usul-table-body");
+  const elShawahidList = document.getElementById("shawahid-list");
+  const elTabBtnNotes = document.getElementById("tab-btn-notes");
+  const elExtraNotesList = document.getElementById("extra-notes-list");
+
+  const elQuizModal = document.getElementById("quiz-modal");
+  const elQuizTitle = document.getElementById("quiz-title");
+  const elQuizBody = document.getElementById("quiz-body");
+  const elToast = document.getElementById("toast-msg");
+
+  let toastTimer = null;
+
+  function escapeHtml(str) {
+    return String(str)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function showToast(message) {
+    elToast.textContent = message;
+    elToast.classList.remove("hidden");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => {
+      elToast.classList.add("hidden");
+    }, 2200);
+  }
+
+  function openDrawer() {
+    elDrawerBackdrop.classList.remove("hidden");
+    elSideDrawer.classList.add("is-open");
+    elSideDrawer.setAttribute("aria-hidden", "false");
+    elOpenDrawerBtn.setAttribute("aria-expanded", "true");
+  }
+
+  function closeDrawer() {
+    elSideDrawer.classList.remove("is-open");
+    elDrawerBackdrop.classList.add("hidden");
+    elSideDrawer.setAttribute("aria-hidden", "true");
+    elOpenDrawerBtn.setAttribute("aria-expanded", "false");
+  }
+
+  function getQariName(qariId) {
+    const q = CATALOG.qaris.find((item) => item.id === qariId);
+    return q ? q.name : "";
+  }
+
+  function getFilteredRulesForToken(token) {
+    const DATA = state.currentData;
+    if (!DATA || !token || !token.ruleIds) return [];
+    return token.ruleIds
+      .map((id) => DATA.rules[id])
+      .filter((rule) => {
+        if (!rule) return false;
+        if (state.typeFilter !== "all" && rule.type !== state.typeFilter) {
+          return false;
+        }
+        if (state.qariFilter !== "all") {
+          return Array.isArray(rule.qariIds) && rule.qariIds.includes(state.qariFilter);
+        }
+        return true;
+      });
+  }
+
+  function getTokenVisualCategory(rules) {
+    const hasFarsh = rules.some((r) => r.type === "farsh");
+    const hasUsul = rules.some((r) => r.type === "usul");
+    if (hasFarsh && hasUsul) return "multi";
+    if (rules.length > 1) return "multi";
+    if (hasFarsh) return "farsh";
+    if (hasUsul) return "usul";
+    return null;
+  }
+
+  function renderShahidParts(parts) {
+    return parts
+      .map((part) => {
+        if (part.ramz) {
+          return `<span class="ramz-char" title="${escapeHtml(part.ramz)}">${escapeHtml(part.text)}</span>`;
+        }
+        return escapeHtml(part.text);
+      })
+      .join("");
+  }
+
+  function collectShahidRumuz(shahid) {
+    const items = [];
+    shahid.lines.forEach((line) => {
+      line.parts.forEach((p) => {
+        if (p.ramz && !items.includes(p.ramz)) {
+          items.push(p.ramz);
+        }
+      });
+    });
+    return items;
+  }
+
+  function loadPageScript(pageNum) {
+    return new Promise((resolve, reject) => {
+      if (PAGES[pageNum]) {
+        resolve(PAGES[pageNum]);
+        return;
+      }
+      const script = document.createElement("script");
+      script.src = `pages/page-${pageNum}.js`;
+      script.onload = () => {
+        if (PAGES[pageNum]) resolve(PAGES[pageNum]);
+        else reject(new Error(`Missing page data for ${pageNum}`));
+      };
+      script.onerror = () => reject(new Error(`Failed to load page-${pageNum}.js`));
+      document.body.appendChild(script);
+    });
+  }
+
+  function rebuildTokenIndex(pageData) {
+    tokenMap = new Map();
+    orderedInteractiveTokens = [];
+    pageData.lines.forEach((line, lineIdx) => {
+      line.forEach((token) => {
+        if (token.id && token.ruleIds && token.ruleIds.length > 0) {
+          const enriched = { ...token, lineNumber: lineIdx + 1 };
+          tokenMap.set(token.id, enriched);
+          orderedInteractiveTokens.push(enriched);
+        }
+      });
+    });
+  }
+
+  function renderNavigation() {
+    elSurahNavList.innerHTML = CATALOG.surahs
+      .map((s) => {
+        const isActive =
+          state.currentPageNum >= s.startPage && state.currentPageNum <= s.endPage;
+        const rangeLabel =
+          s.startPage === s.endPage
+            ? `ص ${CATALOG.pagesMeta[s.startPage].pageNumber}`
+            : `ص ${CATALOG.pagesMeta[s.startPage].pageNumber}–${CATALOG.pagesMeta[s.endPage].pageNumber}`;
+        return `
+          <button type="button" class="surah-nav-btn ${isActive ? "active" : ""}" data-go-page="${s.startPage}">
+            <span>${escapeHtml(s.name)}</span>
+            <span class="surah-nav-meta">${escapeHtml(s.type)} • ${escapeHtml(rangeLabel)}</span>
+          </button>
+        `;
+      })
+      .join("");
+
+    elPagePills.innerHTML = AVAILABLE.map((num) => {
+      const meta = CATALOG.pagesMeta[num];
+      return `
+        <button
+          type="button"
+          class="page-pill ${state.currentPageNum === num ? "active" : ""}"
+          data-go-page="${num}"
+          title="${escapeHtml(meta.label)}">
+          ${escapeHtml(meta.pageNumber)}
+        </button>
+      `;
+    }).join("");
+
+    const idx = AVAILABLE.indexOf(state.currentPageNum);
+    elPrevPageBtn.disabled = idx <= 0;
+    elNextPageBtn.disabled = idx === -1 || idx >= AVAILABLE.length - 1;
+  }
+
+  function renderQariPills() {
+    elQariPills.innerHTML = CATALOG.qaris
+      .map(
+        (q) => `
+        <button
+          type="button"
+          class="qari-pill ${state.qariFilter === q.id ? "active" : ""}"
+          data-qari-id="${q.id}">
+          ${escapeHtml(q.name)}
+        </button>
+      `
+      )
+      .join("");
+  }
+
+  function renderActiveFilterChip() {
+    const parts = [];
+    if (state.typeFilter === "farsh") parts.push("الفرش");
+    else if (state.typeFilter === "usul") parts.push("الأصول");
+
+    if (state.qariFilter !== "all") {
+      parts.push(`القارئ: ${getQariName(state.qariFilter)}`);
+    }
+
+    if (parts.length === 0) {
+      elActiveChip.classList.add("hidden");
+      elActiveChip.textContent = "";
+    } else {
+      elActiveChip.textContent = `${parts.join(" • ")} ✕`;
+      elActiveChip.classList.remove("hidden");
+    }
+  }
+
+  function renderMushafChrome() {
+    const meta = state.currentData.meta;
+    elBannerSurah.textContent = meta.surah;
+    elBannerJuz.textContent = meta.juz;
+    elPageBadge.textContent = meta.pageNumber;
+    elDrawerSubtitle.textContent = `صفحة ${meta.pageNumber} • ${meta.surah} (${meta.ayahRange})`;
+    document.title = `المصحف التفاعلي — صفحة ${meta.pageNumber} (${meta.surah})`;
+
+    if (meta.surahHeadpiece) {
+      elSurahHeadpiece.textContent = meta.surahHeadpiece;
+      elSurahOpening.classList.remove("hidden");
+      if (meta.basmalah) {
+        elBasmalahBanner.textContent = meta.basmalah;
+        elBasmalahBanner.classList.remove("hidden");
+      } else {
+        elBasmalahBanner.classList.add("hidden");
+      }
+    } else {
+      elSurahOpening.classList.add("hidden");
+      elBasmalahBanner.classList.add("hidden");
+    }
+
+    if (meta.isFatihahLayout) {
+      elLines.classList.add("is-opening-layout");
+    } else {
+      elLines.classList.remove("is-opening-layout");
+    }
+
+    if (meta.hizbMarker) {
+      elHizbPill.textContent = meta.hizbMarker;
+      elSideHizb.classList.remove("hidden");
+    } else {
+      elSideHizb.classList.add("hidden");
+    }
+  }
+
+  function renderMushaf() {
+    const DATA = state.currentData;
+    if (!DATA) return;
+
+    const selectedToken = state.selectedTokenId ? tokenMap.get(state.selectedTokenId) : null;
+    const pairId = selectedToken ? selectedToken.pairWith : null;
+
+    elLines.innerHTML = DATA.lines
+      .map((line) => {
+        const tokensHtml = line
+          .map((token) => {
+            if (token.isAyahEnd) {
+              return `<span class="ayah-end">${escapeHtml(token.text)}</span>`;
+            }
+            if (token.isStopMark) {
+              return `<span class="stop-mark">${escapeHtml(token.text)}</span>`;
+            }
+            if (token.isHizbMark) {
+              return `<span class="hizb-mark" title="علامة الربع">${escapeHtml(token.text)}</span>`;
+            }
+
+            if (!token.id || !token.ruleIds) {
+              return `<span class="q-token is-plain">${escapeHtml(token.text)}</span>`;
+            }
+
+            const activeRules = getFilteredRulesForToken(token);
+            const allRules = token.ruleIds.map((id) => DATA.rules[id]).filter(Boolean);
+            const isNonMatch = activeRules.length === 0;
+            const visualCat = getTokenVisualCategory(isNonMatch ? allRules : activeRules);
+            const isSelected =
+              !elWordModal.classList.contains("hidden") &&
+              (state.selectedTokenId === token.id || (pairId && pairId === token.id));
+
+            const classes = ["q-token"];
+            if (!isNonMatch) {
+              classes.push("is-interactive");
+              if (visualCat) classes.push(`type-${visualCat}`);
+            } else {
+              classes.push("is-nonmatch");
+            }
+            if (state.studyMode) classes.push("study-hidden");
+            if (isSelected) classes.push("is-selected");
+
+            let badgeHtml = "";
+            if (!isNonMatch) {
+              if (token.farshBadge && (state.typeFilter === "all" || state.typeFilter === "farsh")) {
+                badgeHtml = `<span class="word-badge">${escapeHtml(token.farshBadge)}</span>`;
+              } else if (activeRules.length > 1) {
+                badgeHtml = `<span class="word-badge">${activeRules.length}</span>`;
+              }
+            }
+
+            const titleHint = !isNonMatch
+              ? activeRules.map((r) => r.title).join(" • ")
+              : "";
+
+            return `
+              <span
+                class="${classes.join(" ")}"
+                data-token-id="${token.id}"
+                role="button"
+                tabindex="${isNonMatch ? -1 : 0}"
+                ${titleHint ? `title="${escapeHtml(titleHint)}"` : ""}
+                aria-label="${escapeHtml(token.text + (titleHint ? " - " + titleHint : ""))}"
+              >${escapeHtml(token.text)}${badgeHtml}</span>
+            `;
+          })
+          .join("");
+
+        return `<div class="mushaf-line">${tokensHtml}</div>`;
+      })
+      .join("");
+  }
+
+  function renderWordModal(tokenId) {
+    const DATA = state.currentData;
+    const token = tokenMap.get(tokenId);
+    if (!DATA || !token) return;
+
+    const filteredRules = getFilteredRulesForToken(token);
+    const rulesToShow =
+      filteredRules.length > 0
+        ? filteredRules
+        : token.ruleIds.map((id) => DATA.rules[id]).filter(Boolean);
+
+    const hasFarsh = rulesToShow.some((r) => r.type === "farsh");
+    const hasUsul = rulesToShow.some((r) => r.type === "usul");
+    const primaryAyah = rulesToShow[0] ? rulesToShow[0].ayah : "";
+
+    let headerWord = token.text;
+    if (token.pairWith && tokenMap.has(token.pairWith)) {
+      const firstRule = rulesToShow[0];
+      if (firstRule && ((firstRule.usulGroupId || "").includes("ghunnah") || firstRule.type === "farsh")) {
+        headerWord = firstRule.wordDisplay.replace(/\s*\(.*?\)\s*$/, "");
+      }
+    }
+
+    const blocksHtml = rulesToShow
+      .map((rule) => {
+        if (rule.type === "farsh") {
+          const readingsHtml = rule.readings
+            .map((rd) => {
+              const isMatch =
+                state.qariFilter !== "all" && rd.qariIds.includes(state.qariFilter);
+              return `
+                <div class="reading-row ${isMatch ? "qari-match" : ""}">
+                  <div>
+                    <span class="reading-word ${rd.colorClass}">${rd.num}- ${escapeHtml(rd.text)}</span>
+                    <span class="reading-readers">: ${escapeHtml(rd.readers)}</span>
+                  </div>
+                  <div class="reading-note">${escapeHtml(rd.note)}</div>
+                </div>
+              `;
+            })
+            .join("");
+
+          const shawahidHtml = (rule.shawahidIds || [])
+            .map((sid) => DATA.shawahid.find((s) => s.id === sid))
+            .filter(Boolean)
+            .map((s) => {
+              const rumuz = collectShahidRumuz(s);
+              return `
+                <div class="mini-shahid">
+                  <div style="font-size:0.8rem;font-family:'Tajawal',sans-serif;font-weight:700;color:var(--maroon);margin-bottom:4px;">
+                    الشاهد ${escapeHtml(s.num)}:
+                  </div>
+                  ${s.lines
+                    .map(
+                      (ln) =>
+                        `<div><strong>${escapeHtml(ln.source)}</strong> ${renderShahidParts(ln.parts)}</div>`
+                    )
+                    .join("")}
+                  <div class="ramz-legend">
+                    ${rumuz.map((rz) => `<span class="ramz-chip">${escapeHtml(rz)}</span>`).join("")}
+                  </div>
+                </div>
+              `;
+            })
+            .join("");
+
+          return `
+            <div class="rule-block block-farsh">
+              <div class="rule-block-title">
+                <span>${escapeHtml(rule.title)}</span>
+                <span class="pill-tag pill-farsh">${escapeHtml(rule.readingsCount)}</span>
+              </div>
+              ${readingsHtml}
+              <p class="explanation-text">${escapeHtml(rule.explanation)}</p>
+              ${shawahidHtml}
+            </div>
+          `;
+        }
+
+        return `
+          <div class="rule-block block-usul">
+            <div class="rule-block-title">
+              <span>${escapeHtml(rule.title)}</span>
+              <span class="reader-tag">${escapeHtml(rule.readerBadge)}</span>
+            </div>
+            <div class="ruling-highlight">${escapeHtml(rule.ruling)}</div>
+            <p class="explanation-text">${escapeHtml(rule.explanation)}</p>
+          </div>
+        `;
+      })
+      .join("");
+
+    elWordModalContent.innerHTML = `
+      <div class="word-modal-top">
+        <div class="word-modal-title-wrap">
+          <h2 id="word-modal-title" class="word-modal-arabic">${escapeHtml(headerWord)}</h2>
+        </div>
+        <div class="word-modal-top-actions">
+          <button type="button" class="modal-nav-btn" id="btn-prev-word">السابق</button>
+          <button type="button" class="modal-nav-btn" id="btn-next-word">التالي</button>
+          <button type="button" class="close-btn" id="btn-close-word" aria-label="إغلاق">✕</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="word-modal-meta">
+          ${hasFarsh ? '<span class="pill-tag pill-farsh">فرش الحروف</span>' : ""}
+          ${hasUsul ? '<span class="pill-tag pill-usul">أصول القراءات</span>' : ""}
+          <span class="pill-tag pill-ayah">الآية ${escapeHtml(primaryAyah)} • السطر ${token.lineNumber}</span>
+        </div>
+        ${blocksHtml}
+      </div>
+    `;
+  }
+
+  function openWordModal(tokenId) {
+    if (!tokenMap.has(tokenId)) return;
+    state.selectedTokenId = tokenId;
+    elIndexModal.classList.add("hidden");
+    closeDrawer();
+    renderWordModal(tokenId);
+    elWordModal.classList.remove("hidden");
+    renderMushaf();
+  }
+
+  function closeWordModal() {
+    elWordModal.classList.add("hidden");
+    state.selectedTokenId = null;
+    renderMushaf();
+  }
+
+  function stepWordModal(direction) {
+    const pool = orderedInteractiveTokens.filter(
+      (t) => getFilteredRulesForToken(t).length > 0
+    );
+    if (pool.length === 0) return;
+
+    const currentIdx = pool.findIndex((t) => t.id === state.selectedTokenId);
+    const nextIdx =
+      currentIdx === -1
+        ? 0
+        : (currentIdx + direction + pool.length) % pool.length;
+    openWordModal(pool[nextIdx].id);
+  }
+
+  function renderIndexContent() {
+    const DATA = state.currentData;
+    elIndexTitle.textContent = `فرش الحروف وجدول الأصول والشواهد — صفحة ${DATA.meta.pageNumber}`;
+
+    elFarshList.innerHTML = DATA.farshItems
+      .map((item) => {
+        const rule = DATA.rules[item.ruleId];
+        return `
+          <div class="farsh-card" data-jump-token="${item.targetTokenId}">
+            <div class="farsh-card-head">
+              <span class="farsh-num-octagon">${escapeHtml(item.number)}</span>
+              <span class="farsh-card-word">﴿ ${escapeHtml(item.word)} ﴾</span>
+              <span class="pill-tag pill-ayah">الشاهد (${escapeHtml(item.shahidRef)})</span>
+            </div>
+            ${rule.readings
+              .map(
+                (rd) => `
+              <div style="font-size:0.9rem;margin-top:4px;">
+                <strong class="${rd.colorClass}">${rd.num}- ${escapeHtml(rd.text)}</strong> : ${escapeHtml(rd.readers)}.
+              </div>
+            `
+              )
+              .join("")}
+          </div>
+        `;
+      })
+      .join("");
+
+    elUsulTableBody.innerHTML = DATA.usulTable
+      .map((row) => {
+        const entriesHtml = row.entries
+          .map(
+            (e) =>
+              `<button type="button" class="table-word-btn" data-jump-token="${e.targetTokenId}">﴿ ${escapeHtml(e.label)} ﴾</button>${e.suffix}`
+          )
+          .join("");
+        return `
+          <tr>
+            <td>${escapeHtml(row.category)}</td>
+            <td>${entriesHtml}</td>
+          </tr>
+        `;
+      })
+      .join("");
+
+    elShawahidList.innerHTML = DATA.shawahid
+      .map((s) => {
+        const rumuz = collectShahidRumuz(s);
+        const matchingFarsh = DATA.farshItems.find((f) => f.ruleId === s.relatedRuleId);
+        const jumpId = matchingFarsh ? matchingFarsh.targetTokenId : "";
+        return `
+          <div class="shahid-card">
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;">
+              <strong style="color:var(--maroon);">الشاهد ${escapeHtml(s.num)}</strong>
+              ${
+                jumpId
+                  ? `<button type="button" class="icon-btn" data-jump-token="${jumpId}">عرض الكلمة</button>`
+                  : ""
+              }
+            </div>
+            ${s.lines
+              .map(
+                (ln) => `
+              <div class="shahid-line">
+                <span class="shahid-source" title="${escapeHtml(ln.sourceName)}">${escapeHtml(ln.source)}</span>
+                <span>${renderShahidParts(ln.parts)}</span>
+              </div>
+            `
+              )
+              .join("")}
+            <div class="ramz-legend">
+              ${rumuz.map((rz) => `<span class="ramz-chip">${escapeHtml(rz)}</span>`).join("")}
+            </div>
+          </div>
+        `;
+      })
+      .join("");
+
+    if (Array.isArray(DATA.extraNotes) && DATA.extraNotes.length > 0) {
+      elTabBtnNotes.classList.remove("hidden");
+      elExtraNotesList.innerHTML = DATA.extraNotes
+        .map(
+          (note) => `
+          <div class="note-box">
+            <h3>${escapeHtml(note.title)}</h3>
+            <ul>
+              ${note.items.map((it) => `<li>${escapeHtml(it)}</li>`).join("")}
+            </ul>
+          </div>
+        `
+        )
+        .join("");
+    } else {
+      elTabBtnNotes.classList.add("hidden");
+      elExtraNotesList.innerHTML = "";
+    }
+
+    // إعادة ضبط التبويب الأول عند فتح الفهرس
+    elIndexModal.querySelectorAll("[data-index-tab]").forEach((t) => {
+      t.classList.toggle("active", t.dataset.indexTab === "usul");
+    });
+    elIndexModal.querySelectorAll(".index-panel").forEach((p) => {
+      p.classList.toggle("hidden", p.id !== "tab-panel-usul");
+    });
+  }
+
+  function renderQuiz() {
+    const DATA = state.currentData;
+    const questions = DATA.quizQuestions || [];
+    elQuizTitle.textContent = `اختبر نفسك — صفحة ${DATA.meta.pageNumber}`;
+
+    if (questions.length === 0) {
+      elQuizBody.innerHTML = "<p>لا توجد أسئلة مضافة لهذه الصفحة بعد.</p>";
+      return;
+    }
+
+    if (state.quiz.index >= questions.length) {
+      elQuizBody.innerHTML = `
+        <div style="text-align:center;padding:14px 6px;">
+          <div style="font-size:2.4rem;color:var(--gold);">۞</div>
+          <h3>أحسنت! انتهى الاختبار</h3>
+          <p style="font-size:1.1rem;font-weight:700;color:var(--maroon);">
+            نتيجتك: ${state.quiz.score} من ${questions.length}
+          </p>
+          <button type="button" class="tool-btn-primary" id="btn-restart-quiz">إعادة الاختبار</button>
+        </div>
+      `;
+      return;
+    }
+
+    const q = questions[state.quiz.index];
+    elQuizBody.innerHTML = `
+      <div class="quiz-progress">السؤال ${state.quiz.index + 1} من ${questions.length} • النقاط: ${state.quiz.score}</div>
+      <p class="quiz-q">${escapeHtml(q.question)}</p>
+      <div class="quiz-options">
+        ${q.options
+          .map(
+            (opt, i) => `
+          <button type="button" class="quiz-opt" data-opt-index="${i}">
+            ${escapeHtml(opt)}
+          </button>
+        `
+          )
+          .join("")}
+      </div>
+      <div id="quiz-feedback-area"></div>
+    `;
+  }
+
+  async function goToPage(pageNum) {
+    if (!AVAILABLE.includes(pageNum)) return;
+    try {
+      const pageData = await loadPageScript(pageNum);
+      state.currentPageNum = pageNum;
+      state.currentData = pageData;
+      state.selectedTokenId = null;
+      elWordModal.classList.add("hidden");
+      elIndexModal.classList.add("hidden");
+      elQuizModal.classList.add("hidden");
+      closeDrawer();
+
+      try {
+        localStorage.setItem("mushaf_last_page", String(pageNum));
+      } catch (_) {}
+      window.history.replaceState(null, "", `#page=${pageNum}`);
+
+      rebuildTokenIndex(pageData);
+      renderNavigation();
+      renderMushafChrome();
+      renderMushaf();
+      renderIndexContent();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    } catch (err) {
+      showToast("تعذّر تحميل الصفحة المطلوبة");
+    }
+  }
+
+  function stepPage(delta) {
+    const idx = AVAILABLE.indexOf(state.currentPageNum);
+    const nextIdx = idx + delta;
+    if (nextIdx >= 0 && nextIdx < AVAILABLE.length) {
+      goToPage(AVAILABLE[nextIdx]);
+    }
+  }
+
+  // مستمعو القائمة الجانبية والتنقل
+  elOpenDrawerBtn.addEventListener("click", openDrawer);
+  elCloseDrawerBtn.addEventListener("click", closeDrawer);
+  elDrawerBackdrop.addEventListener("click", closeDrawer);
+
+  document.addEventListener("click", (e) => {
+    const goBtn = e.target.closest("[data-go-page]");
+    if (goBtn) {
+      goToPage(Number(goBtn.dataset.goPage));
+    }
+  });
+
+  elPrevPageBtn.addEventListener("click", () => stepPage(-1));
+  elNextPageBtn.addEventListener("click", () => stepPage(1));
+
+  elActiveChip.addEventListener("click", () => {
+    state.typeFilter = "all";
+    state.qariFilter = "all";
+    document.querySelectorAll("[data-type-filter]").forEach((b) => {
+      b.classList.toggle("active", b.dataset.typeFilter === "all");
+    });
+    renderQariPills();
+    renderActiveFilterChip();
+    renderMushaf();
+  });
+
+  // مستمعو أحداث كلمات المصحف
+  elLines.addEventListener("click", (e) => {
+    const tokenEl = e.target.closest(".q-token");
+    if (!tokenEl) return;
+
+    if (tokenEl.dataset.tokenId) {
+      if (tokenEl.classList.contains("is-nonmatch")) {
+        if (state.qariFilter !== "all") {
+          showToast(`هذه الكلمة لا تنفرد بحكم لـ ${getQariName(state.qariFilter)} في التصفية الحالية`);
+        } else {
+          showToast("هذه الكلمة لا تطابق نوع الحكم المختار حاليًا");
+        }
+        return;
+      }
+      openWordModal(tokenEl.dataset.tokenId);
+    } else if (tokenEl.classList.contains("is-plain")) {
+      showToast("كلمة متفق عليها (لا يوجد بها فرش أو أصل في جدول الصفحة)");
+    }
+  });
+
+  elLines.addEventListener("keydown", (e) => {
+    if (e.key !== "Enter" && e.key !== " ") return;
+    const tokenEl = e.target.closest("[data-token-id]");
+    if (!tokenEl || tokenEl.classList.contains("is-nonmatch")) return;
+    e.preventDefault();
+    openWordModal(tokenEl.dataset.tokenId);
+  });
+
+  // أحداث النافذة المنبثقة للكلمة
+  elWordModal.addEventListener("click", (e) => {
+    if (e.target === elWordModal || e.target.id === "btn-close-word") {
+      closeWordModal();
+    } else if (e.target.id === "btn-prev-word") {
+      stepWordModal(-1);
+    } else if (e.target.id === "btn-next-word") {
+      stepWordModal(1);
+    }
+  });
+
+  // تصفية نوع الحكم
+  document.querySelectorAll("[data-type-filter]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document
+        .querySelectorAll("[data-type-filter]")
+        .forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      state.typeFilter = btn.dataset.typeFilter;
+      renderActiveFilterChip();
+      renderMushaf();
+    });
+  });
+
+  // تصفية القارئ
+  elQariPills.addEventListener("click", (e) => {
+    const pill = e.target.closest("[data-qari-id]");
+    if (!pill) return;
+    state.qariFilter = pill.dataset.qariId;
+    renderQariPills();
+    renderActiveFilterChip();
+    renderMushaf();
+  });
+
+  elStudyBtn.addEventListener("click", () => {
+    state.studyMode = !state.studyMode;
+    elStudyBtn.setAttribute("aria-pressed", String(state.studyMode));
+    elStudyBtn.textContent = state.studyMode
+      ? "إظهار التلوين في المصحف"
+      : "قراءة صافية (إخفاء التلوين)";
+    renderMushaf();
+  });
+
+  document.getElementById("btn-font-inc").addEventListener("click", () => {
+    state.fontScale = Math.min(2.3, +(state.fontScale + 0.1).toFixed(2));
+    document.documentElement.style.setProperty("--mushaf-font-size", `${state.fontScale}rem`);
+  });
+
+  document.getElementById("btn-font-dec").addEventListener("click", () => {
+    state.fontScale = Math.max(1.15, +(state.fontScale - 0.1).toFixed(2));
+    document.documentElement.style.setProperty("--mushaf-font-size", `${state.fontScale}rem`);
+  });
+
+  // نافذة فهرس الأصول والفرش والشواهد
+  document.getElementById("btn-open-index").addEventListener("click", () => {
+    closeDrawer();
+    elIndexModal.classList.remove("hidden");
+  });
+
+  document.getElementById("btn-close-index").addEventListener("click", () => {
+    elIndexModal.classList.add("hidden");
+  });
+
+  elIndexModal.addEventListener("click", (e) => {
+    if (e.target === elIndexModal) {
+      elIndexModal.classList.add("hidden");
+      return;
+    }
+
+    const tabBtn = e.target.closest("[data-index-tab]");
+    if (tabBtn) {
+      const targetTab = tabBtn.dataset.indexTab;
+      elIndexModal.querySelectorAll("[data-index-tab]").forEach((t) => t.classList.remove("active"));
+      tabBtn.classList.add("active");
+      elIndexModal.querySelectorAll(".index-panel").forEach((p) => p.classList.add("hidden"));
+      document.getElementById(`tab-panel-${targetTab}`).classList.remove("hidden");
+      return;
+    }
+
+    const jumpBtn = e.target.closest("[data-jump-token]");
+    if (jumpBtn) {
+      const targetId = jumpBtn.dataset.jumpToken;
+      openWordModal(targetId);
+      const tokenEl = elLines.querySelector(`[data-token-id="${targetId}"]`);
+      if (tokenEl) tokenEl.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+  });
+
+  // نافذة الاختبار
+  document.getElementById("btn-open-quiz").addEventListener("click", () => {
+    closeDrawer();
+    state.quiz = { index: 0, score: 0, answered: false };
+    renderQuiz();
+    elQuizModal.classList.remove("hidden");
+  });
+
+  document.getElementById("btn-close-quiz").addEventListener("click", () => {
+    elQuizModal.classList.add("hidden");
+  });
+
+  elQuizModal.addEventListener("click", (e) => {
+    if (e.target === elQuizModal) {
+      elQuizModal.classList.add("hidden");
+      return;
+    }
+
+    if (e.target.id === "btn-restart-quiz") {
+      state.quiz = { index: 0, score: 0, answered: false };
+      renderQuiz();
+      return;
+    }
+
+    if (e.target.id === "btn-quiz-next") {
+      state.quiz.index += 1;
+      state.quiz.answered = false;
+      renderQuiz();
+      return;
+    }
+
+    const optBtn = e.target.closest("[data-opt-index]");
+    if (optBtn && !state.quiz.answered) {
+      state.quiz.answered = true;
+      const chosen = Number(optBtn.dataset.optIndex);
+      const q = state.currentData.quizQuestions[state.quiz.index];
+      const allOpts = elQuizBody.querySelectorAll(".quiz-opt");
+      allOpts.forEach((b, idx) => {
+        b.disabled = true;
+        if (idx === q.correctIndex) b.classList.add("is-correct");
+        else if (idx === chosen) b.classList.add("is-wrong");
+      });
+
+      if (chosen === q.correctIndex) {
+        state.quiz.score += 1;
+      }
+
+      const feedbackEl = document.getElementById("quiz-feedback-area");
+      feedbackEl.innerHTML = `
+        <div class="quiz-feedback">
+          <strong>${chosen === q.correctIndex ? "إجابة صحيحة!" : "إجابة غير صحيحة."}</strong>
+          <div>${escapeHtml(q.explanation)}</div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="tool-btn-primary" id="btn-quiz-next">
+            ${state.quiz.index + 1 < state.currentData.quizQuestions.length ? "السؤال التالي" : "عرض النتيجة"}
+          </button>
+        </div>
+      `;
+    }
+  });
+
+  // إغلاق النوافذ والقائمة بزر Esc
+  document.addEventListener("keydown", (e) => {
+    if (e.key !== "Escape") return;
+    if (!elWordModal.classList.contains("hidden")) closeWordModal();
+    if (!elIndexModal.classList.contains("hidden")) elIndexModal.classList.add("hidden");
+    if (!elQuizModal.classList.contains("hidden")) elQuizModal.classList.add("hidden");
+    if (elSideDrawer.classList.contains("is-open")) closeDrawer();
+  });
+
+  // تحديد الصفحة الابتدائية من الرابط أو الذاكرة
+  function resolveInitialPage() {
+    const hashMatch = window.location.hash.match(/page=(\d+)/);
+    if (hashMatch) {
+      const n = Number(hashMatch[1]);
+      if (AVAILABLE.includes(n)) return n;
+    }
+    try {
+      const saved = Number(localStorage.getItem("mushaf_last_page"));
+      if (AVAILABLE.includes(saved)) return saved;
+    } catch (_) {}
+    return 1;
+  }
+
+  window.addEventListener("hashchange", () => {
+    const m = window.location.hash.match(/page=(\d+)/);
+    if (m) {
+      const n = Number(m[1]);
+      if (AVAILABLE.includes(n) && n !== state.currentPageNum) {
+        goToPage(n);
+      }
+    }
+  });
+
+  renderQariPills();
+  renderActiveFilterChip();
+  goToPage(resolveInitialPage());
+})();
