@@ -854,16 +854,24 @@
     if (Array.isArray(DATA.extraNotes) && DATA.extraNotes.length > 0) {
       elTabBtnNotes.classList.remove("hidden");
       elExtraNotesList.innerHTML = DATA.extraNotes
-        .map(
-          (note) => `
+        .map((note) => {
+          const noteTitle =
+            note.title ||
+            `تنبيه في (${note.word || "الصفحة"})${note.ayah ? ` — الآية ${note.ayah}` : ""}`;
+          const noteItems = Array.isArray(note.items)
+            ? note.items
+            : note.ruleText
+            ? [`(${note.word || ""}): ${note.ruleText}`]
+            : [];
+          return `
           <div class="note-box">
-            <h3>${escapeHtml(note.title)}</h3>
+            <h3>${escapeHtml(noteTitle)}</h3>
             <ul>
-              ${note.items.map((it) => `<li>${escapeHtml(it)}</li>`).join("")}
+              ${noteItems.map((it) => `<li>${escapeHtml(it)}</li>`).join("")}
             </ul>
           </div>
-        `
-        )
+        `;
+        })
         .join("");
     } else {
       elTabBtnNotes.classList.add("hidden");
