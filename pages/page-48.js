@@ -203,15 +203,15 @@ window.MUSHAF_PAGES[48] = {
       "id": "p48_tijaratan_hadiratan",
       "type": "farsh",
       "farshNumber": "٢٨٢",
-      "wordDisplay": "تِجَـٰرَةً حَاضِرَةًۭ",
+      "wordDisplay": "تِجَـٰرَةً حَاضِرَةً",
       "ayah": "٢٨٢",
       "categoryLabel": "فرش الحروف",
-      "title": "تِجَـٰرَةً حَاضِرَةًۭ (فرش ٢٨٢)",
+      "title": "تِجَـٰرَةً حَاضِرَةً (فرش ٢٨٢)",
       "readingsCount": "فيها قراءتان",
       "readings": [
         {
           "num": "١",
-          "text": "تِجَـٰرَةً حَاضِرَةًۭ",
+          "text": "تِجَـٰرَةً حَاضِرَةً",
           "colorClass": "reading-green",
           "readers": "عاصم",
           "qariIds": [
@@ -257,7 +257,7 @@ window.MUSHAF_PAGES[48] = {
         "warsh",
         "yaqub"
       ],
-      "explanation": "نصب عاصم (تِجَـٰرَةً حَاضِرَةًۭ)، ورفعهما الباقون."
+      "explanation": "نصب عاصم (تِجَـٰرَةً حَاضِرَةً)، ورفعهما الباقون."
     },
     "p48_wala_yudarra": {
       "id": "p48_wala_yudarra",
@@ -413,10 +413,10 @@ window.MUSHAF_PAGES[48] = {
       "id": "p48_u_2_4",
       "type": "usul",
       "usulGroupId": "p48_row_2",
-      "wordDisplay": "حَاضِرَةًۭ",
+      "wordDisplay": "حَاضِرَةً",
       "ayah": "٢٨٢",
       "categoryLabel": "ترقيق الراءات (لورش)",
-      "title": "ترقيق الراءات (لورش) — حَاضِرَةًۭ",
+      "title": "ترقيق الراءات (لورش) — حَاضِرَةً",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -488,10 +488,10 @@ window.MUSHAF_PAGES[48] = {
       "id": "p48_u_5_1",
       "type": "usul",
       "usulGroupId": "p48_row_5",
-      "wordDisplay": "مُّسَمًّۭى",
+      "wordDisplay": "مُّسَمًّى",
       "ayah": "٢٨٢",
       "categoryLabel": "الممال والمقلل",
-      "title": "الممال والمقلل — مُّسَمًّۭى",
+      "title": "الممال والمقلل — مُّسَمًّى",
       "readerBadge": "حمزة، الكسائي، خلف، ورش",
       "qariIds": [
         "hamza",
@@ -653,10 +653,10 @@ window.MUSHAF_PAGES[48] = {
       "id": "p48_u_8_3",
       "type": "usul",
       "usulGroupId": "p48_row_8",
-      "wordDisplay": "فَرَجُلٌۭ وَٱمْرَأَتَانِ",
+      "wordDisplay": "فَرَجُلٌ وَٱمْرَأَتَانِ",
       "ayah": "٢٨٢",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — فَرَجُلٌۭ وَٱمْرَأَتَانِ",
+      "title": "ترك الغنة (لخلف) — فَرَجُلٌ وَٱمْرَأَتَانِ",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -668,10 +668,10 @@ window.MUSHAF_PAGES[48] = {
       "id": "p48_u_8_4",
       "type": "usul",
       "usulGroupId": "p48_row_8",
-      "wordDisplay": "كَاتِبٌۭ وَلَا",
+      "wordDisplay": "كَاتِبٌ وَلَا",
       "ayah": "٢٨٢",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — كَاتِبٌۭ وَلَا",
+      "title": "ترك الغنة (لخلف) — كَاتِبٌ وَلَا",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -683,10 +683,10 @@ window.MUSHAF_PAGES[48] = {
       "id": "p48_u_8_5",
       "type": "usul",
       "usulGroupId": "p48_row_8",
-      "wordDisplay": "شَهِيدٌۭ وَإِن",
+      "wordDisplay": "شَهِيدٌ وَإِن",
       "ayah": "٢٨٢",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — شَهِيدٌۭ وَإِن",
+      "title": "ترك الغنة (لخلف) — شَهِيدٌ وَإِن",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -752,7 +752,7 @@ window.MUSHAF_PAGES[48] = {
     {
       "ruleId": "p48_tijaratan_hadiratan",
       "number": "٢٨٢",
-      "word": "تِجَـٰرَةً حَاضِرَةًۭ",
+      "word": "تِجَـٰرَةً حَاضِرَةً",
       "shahidRef": "4",
       "targetTokenId": "p48_w7"
     },
@@ -812,7 +812,7 @@ window.MUSHAF_PAGES[48] = {
           "suffix": " ، "
         },
         {
-          "label": "حَاضِرَةًۭ",
+          "label": "حَاضِرَةً",
           "ruleId": "p48_u_2_4",
           "targetTokenId": "p48_w8",
           "suffix": " ، "
@@ -860,7 +860,7 @@ window.MUSHAF_PAGES[48] = {
       "category": "الممال والمقلل",
       "entries": [
         {
-          "label": "مُّسَمًّۭى",
+          "label": "مُّسَمًّى",
           "ruleId": "p48_u_5_1",
           "targetTokenId": "p48_w20",
           "suffix": " (وقفًا) ، "
@@ -932,19 +932,19 @@ window.MUSHAF_PAGES[48] = {
           "suffix": " ، "
         },
         {
-          "label": "فَرَجُلٌۭ وَٱمْرَأَتَانِ",
+          "label": "فَرَجُلٌ وَٱمْرَأَتَانِ",
           "ruleId": "p48_u_8_3",
           "targetTokenId": "p48_w32",
           "suffix": " ، "
         },
         {
-          "label": "كَاتِبٌۭ وَلَا",
+          "label": "كَاتِبٌ وَلَا",
           "ruleId": "p48_u_8_4",
           "targetTokenId": "p48_w34",
           "suffix": " ، "
         },
         {
-          "label": "شَهِيدٌۭ وَإِن",
+          "label": "شَهِيدٌ وَإِن",
           "ruleId": "p48_u_8_5",
           "targetTokenId": "p48_w36",
           "suffix": "."
@@ -1090,10 +1090,10 @@ window.MUSHAF_PAGES[48] = {
         "text": "إِلَىٰٓ"
       },
       {
-        "text": "أَجَلٍۢ"
+        "text": "أَجَلٍ"
       },
       {
-        "text": "مُّسَمًّۭى",
+        "text": "مُّسَمًّى",
         "id": "p48_w20",
         "ruleIds": [
           "p48_u_5_1"
@@ -1212,7 +1212,7 @@ window.MUSHAF_PAGES[48] = {
         ]
       },
       {
-        "text": "شَيْـًۭٔا",
+        "text": "شَيْـًٔا",
         "id": "p48_w18",
         "ruleIds": [
           "p48_u_4_1",
@@ -1332,7 +1332,7 @@ window.MUSHAF_PAGES[48] = {
         "text": "رَجُلَيْنِ"
       },
       {
-        "text": "فَرَجُلٌۭ",
+        "text": "فَرَجُلٌ",
         "id": "p48_w32",
         "ruleIds": [
           "p48_u_8_3"
@@ -1560,7 +1560,7 @@ window.MUSHAF_PAGES[48] = {
         "pairWith": "p48_w8"
       },
       {
-        "text": "حَاضِرَةًۭ",
+        "text": "حَاضِرَةً",
         "id": "p48_w8",
         "ruleIds": [
           "p48_tijaratan_hadiratan",
@@ -1632,7 +1632,7 @@ window.MUSHAF_PAGES[48] = {
         "pairWith": "p48_w9"
       },
       {
-        "text": "كَاتِبٌۭ",
+        "text": "كَاتِبٌ",
         "id": "p48_w34",
         "ruleIds": [
           "p48_u_8_4"
@@ -1650,7 +1650,7 @@ window.MUSHAF_PAGES[48] = {
         "pairWith": "p48_w34"
       },
       {
-        "text": "شَهِيدٌۭ",
+        "text": "شَهِيدٌ",
         "id": "p48_w36",
         "ruleIds": [
           "p48_u_8_5"
@@ -1723,7 +1723,7 @@ window.MUSHAF_PAGES[48] = {
         ]
       },
       {
-        "text": "عَلِيمٌۭ"
+        "text": "عَلِيمٌ"
       },
       {
         "text": "۝٢٨٢",
@@ -1733,7 +1733,7 @@ window.MUSHAF_PAGES[48] = {
   ],
   "quizQuestions": [
     {
-      "question": "كيف يقرأ عاصم (تِجَـٰرَةً حَاضِرَةًۭ) في آية الدَّين ٢٨٢؟",
+      "question": "كيف يقرأ عاصم (تِجَـٰرَةً حَاضِرَةً) في آية الدَّين ٢٨٢؟",
       "options": [
         "بنصبهما",
         "برفعهما",
@@ -1741,7 +1741,7 @@ window.MUSHAF_PAGES[48] = {
         "برفع الأولى ونصب الثانية"
       ],
       "correctIndex": 0,
-      "explanation": "انفرد عاصم بنصب الكلمتين (تِجَـٰرَةً حَاضِرَةًۭ)، ورفعهما الباقون."
+      "explanation": "انفرد عاصم بنصب الكلمتين (تِجَـٰرَةً حَاضِرَةً)، ورفعهما الباقون."
     }
   ]
 };

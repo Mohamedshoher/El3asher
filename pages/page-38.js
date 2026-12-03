@@ -724,7 +724,7 @@ window.MUSHAF_PAGES[38] = {
         "text": "وَيَذَرُونَ"
       },
       {
-        "text": "أَزْوَٰجًۭا",
+        "text": "أَزْوَٰجًا",
         "id": "p38_w23",
         "ruleIds": [
           "p38_u_8_1"
@@ -748,7 +748,7 @@ window.MUSHAF_PAGES[38] = {
         "text": "أَرْبَعَةَ"
       },
       {
-        "text": "أَشْهُرٍۢ",
+        "text": "أَشْهُرٍ",
         "id": "p38_w25",
         "ruleIds": [
           "p38_u_8_2"
@@ -756,7 +756,7 @@ window.MUSHAF_PAGES[38] = {
         "pairWith": "p38_w26"
       },
       {
-        "text": "وَعَشْرًۭا",
+        "text": "وَعَشْرًا",
         "id": "p38_w26",
         "ruleIds": [
           "p38_u_8_2"
@@ -816,7 +816,7 @@ window.MUSHAF_PAGES[38] = {
         "text": "تَعْمَلُونَ"
       },
       {
-        "text": "خَبِيرٌۭ",
+        "text": "خَبِيرٌ",
         "id": "p38_w9",
         "ruleIds": [
           "p38_u_3_1"
@@ -933,7 +933,7 @@ window.MUSHAF_PAGES[38] = {
         "text": "تَقُولُوا۟"
       },
       {
-        "text": "قَوْلًۭا",
+        "text": "قَوْلًا",
         "id": "p38_w6",
         "ruleIds": [
           "p38_u_1_1"
@@ -941,7 +941,7 @@ window.MUSHAF_PAGES[38] = {
         "pairWith": "p38_w7"
       },
       {
-        "text": "مَّعْرُوفًۭا",
+        "text": "مَّعْرُوفًا",
         "id": "p38_w7",
         "ruleIds": [
           "p38_u_1_1",
@@ -1056,7 +1056,7 @@ window.MUSHAF_PAGES[38] = {
         "text": "غَفُورٌ"
       },
       {
-        "text": "حَلِيمٌۭ"
+        "text": "حَلِيمٌ"
       },
       {
         "text": "۝٢٣٥",
@@ -1110,7 +1110,7 @@ window.MUSHAF_PAGES[38] = {
         "text": "لَهُنَّ"
       },
       {
-        "text": "فَرِيضَةًۭ",
+        "text": "فَرِيضَةً",
         "id": "p38_w14",
         "ruleIds": [
           "p38_u_5_1"
@@ -1217,7 +1217,7 @@ window.MUSHAF_PAGES[38] = {
         "text": "لَهُنَّ"
       },
       {
-        "text": "فَرِيضَةًۭ",
+        "text": "فَرِيضَةً",
         "id": "p38_w15",
         "ruleIds": [
           "p38_u_5_1"

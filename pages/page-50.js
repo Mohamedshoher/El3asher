@@ -216,10 +216,10 @@ window.MUSHAF_PAGES[50] = {
       "id": "p50_u_4_1",
       "type": "usul",
       "usulGroupId": "p50_row_4",
-      "wordDisplay": "ءَايَـٰتٌۭ",
+      "wordDisplay": "ءَايَـٰتٌ",
       "ayah": "٧",
       "categoryLabel": "مدّ البدل (لورش)",
-      "title": "مدّ البدل (لورش) — ءَايَـٰتٌۭ",
+      "title": "مدّ البدل (لورش) — ءَايَـٰتٌ",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -261,10 +261,10 @@ window.MUSHAF_PAGES[50] = {
       "id": "p50_u_5_1",
       "type": "usul",
       "usulGroupId": "p50_row_5",
-      "wordDisplay": "شَىْءٌۭ",
+      "wordDisplay": "شَىْءٌ",
       "ayah": "٥",
       "categoryLabel": "مد اللين المهموز (لورش)",
-      "title": "مد اللين المهموز (لورش) — شَىْءٌۭ",
+      "title": "مد اللين المهموز (لورش) — شَىْءٌ",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -298,10 +298,10 @@ window.MUSHAF_PAGES[50] = {
       "id": "p50_u_6_2",
       "type": "usul",
       "usulGroupId": "p50_row_6",
-      "wordDisplay": "هُدًۭى",
+      "wordDisplay": "هُدًى",
       "ayah": "٤",
       "categoryLabel": "الممال والمقلل",
-      "title": "الممال والمقلل — هُدًۭى",
+      "title": "الممال والمقلل — هُدًى",
       "readerBadge": "حمزة، الكسائي، خلف، ورش",
       "qariIds": [
         "hamza",
@@ -398,10 +398,10 @@ window.MUSHAF_PAGES[50] = {
       "id": "p50_u_9_1",
       "type": "usul",
       "usulGroupId": "p50_row_9",
-      "wordDisplay": "شَدِيدٌۭ وَٱللَّهُ",
+      "wordDisplay": "شَدِيدٌ وَٱللَّهُ",
       "ayah": "٤",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — شَدِيدٌۭ وَٱللَّهُ",
+      "title": "ترك الغنة (لخلف) — شَدِيدٌ وَٱللَّهُ",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -589,7 +589,7 @@ window.MUSHAF_PAGES[50] = {
       "category": "مدّ البدل (لورش)",
       "entries": [
         {
-          "label": "ءَايَـٰتٌۭ",
+          "label": "ءَايَـٰتٌ",
           "ruleId": "p50_u_4_1",
           "targetTokenId": "p50_w12",
           "suffix": " ، "
@@ -613,7 +613,7 @@ window.MUSHAF_PAGES[50] = {
       "category": "مد اللين المهموز (لورش)",
       "entries": [
         {
-          "label": "شَىْءٌۭ",
+          "label": "شَىْءٌ",
           "ruleId": "p50_u_5_1",
           "targetTokenId": "p50_w15",
           "suffix": "."
@@ -631,7 +631,7 @@ window.MUSHAF_PAGES[50] = {
           "suffix": " / "
         },
         {
-          "label": "هُدًۭى",
+          "label": "هُدًى",
           "ruleId": "p50_u_6_2",
           "targetTokenId": "p50_w16",
           "suffix": " (وقفًا) ، "
@@ -685,7 +685,7 @@ window.MUSHAF_PAGES[50] = {
       "category": "ترك الغنة (لخلف)",
       "entries": [
         {
-          "label": "شَدِيدٌۭ وَٱللَّهُ",
+          "label": "شَدِيدٌ وَٱللَّهُ",
           "ruleId": "p50_u_9_1",
           "targetTokenId": "p50_w25",
           "suffix": "."
@@ -826,7 +826,7 @@ window.MUSHAF_PAGES[50] = {
         "pairWith": "p50_w21"
       },
       {
-        "text": "مُصَدِّقًۭا"
+        "text": "مُصَدِّقًا"
       },
       {
         "text": "لِّمَا"
@@ -874,7 +874,7 @@ window.MUSHAF_PAGES[50] = {
         "text": "قَبْلُ"
       },
       {
-        "text": "هُدًۭى",
+        "text": "هُدًى",
         "id": "p50_w16",
         "ruleIds": [
           "p50_u_6_2"
@@ -932,10 +932,10 @@ window.MUSHAF_PAGES[50] = {
     ],
     [
       {
-        "text": "عَذَابٌۭ"
+        "text": "عَذَابٌ"
       },
       {
-        "text": "شَدِيدٌۭ",
+        "text": "شَدِيدٌ",
         "id": "p50_w25",
         "ruleIds": [
           "p50_u_9_1"
@@ -955,7 +955,7 @@ window.MUSHAF_PAGES[50] = {
         "pairWith": "p50_w25"
       },
       {
-        "text": "عَزِيزٌۭ"
+        "text": "عَزِيزٌ"
       },
       {
         "text": "ذُو"
@@ -999,7 +999,7 @@ window.MUSHAF_PAGES[50] = {
     ],
     [
       {
-        "text": "شَىْءٌۭ",
+        "text": "شَىْءٌ",
         "id": "p50_w15",
         "ruleIds": [
           "p50_u_5_1"
@@ -1118,7 +1118,7 @@ window.MUSHAF_PAGES[50] = {
         ]
       },
       {
-        "text": "ءَايَـٰتٌۭ",
+        "text": "ءَايَـٰتٌ",
         "id": "p50_w12",
         "ruleIds": [
           "p50_u_4_1"
@@ -1142,7 +1142,7 @@ window.MUSHAF_PAGES[50] = {
         "text": "وَأُخَرُ"
       },
       {
-        "text": "مُتَشَـٰبِهَـٰتٌۭ"
+        "text": "مُتَشَـٰبِهَـٰتٌ"
       },
       {
         "text": "ۖ",
@@ -1161,7 +1161,7 @@ window.MUSHAF_PAGES[50] = {
         "text": "قُلُوبِهِمْ"
       },
       {
-        "text": "زَيْغٌۭ"
+        "text": "زَيْغٌ"
       },
       {
         "text": "فَيَتَّبِعُونَ"
@@ -1255,7 +1255,7 @@ window.MUSHAF_PAGES[50] = {
         ]
       },
       {
-        "text": "كُلٌّۭ"
+        "text": "كُلٌّ"
       },
       {
         "text": "مِّنْ"
@@ -1369,7 +1369,7 @@ window.MUSHAF_PAGES[50] = {
         "text": "ٱلنَّاسِ"
       },
       {
-        "text": "لِيَوْمٍۢ"
+        "text": "لِيَوْمٍ"
       },
       {
         "text": "لَّا"

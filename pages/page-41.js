@@ -14,15 +14,15 @@ window.MUSHAF_PAGES[41] = {
       "id": "p41_ghurfatan",
       "type": "farsh",
       "farshNumber": "٢٤٩",
-      "wordDisplay": "غُرْفَةًۢ",
+      "wordDisplay": "غُرْفَةً",
       "ayah": "٢٤٩",
       "categoryLabel": "فرش الحروف",
-      "title": "غُرْفَةًۢ (فرش ٢٤٩)",
+      "title": "غُرْفَةً (فرش ٢٤٩)",
       "readingsCount": "فيها قراءتان",
       "readings": [
         {
           "num": "١",
-          "text": "غُرْفَةًۢ",
+          "text": "غُرْفَةً",
           "colorClass": "reading-green",
           "readers": "ابن عامر ، عاصم ، حمزة ، الكسائي ، يعقوب ، خلف",
           "qariIds": [
@@ -38,7 +38,7 @@ window.MUSHAF_PAGES[41] = {
         },
         {
           "num": "٢",
-          "text": "غَرْفَةًۢ",
+          "text": "غَرْفَةً",
           "colorClass": "reading-blue",
           "readers": "نافع ، ابن كثير ، أبو عمرو ، أبو جعفر",
           "qariIds": [
@@ -224,10 +224,10 @@ window.MUSHAF_PAGES[41] = {
       "id": "p41_u_2_1",
       "type": "usul",
       "usulGroupId": "p41_row_2",
-      "wordDisplay": "كَثِيرَةًۢ",
+      "wordDisplay": "كَثِيرَةً",
       "ayah": "٢٤٩",
       "categoryLabel": "ترقيق الراءات (لورش)",
-      "title": "ترقيق الراءات (لورش) — كَثِيرَةًۢ",
+      "title": "ترقيق الراءات (لورش) — كَثِيرَةً",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -381,10 +381,10 @@ window.MUSHAF_PAGES[41] = {
       "id": "p41_u_7_1",
       "type": "usul",
       "usulGroupId": "p41_row_7",
-      "wordDisplay": "فِئَةٍۢ",
+      "wordDisplay": "فِئَةٍ",
       "ayah": "٢٤٩",
       "categoryLabel": "تغيير الهمز",
-      "title": "تغيير الهمز — فِئَةٍۢ",
+      "title": "تغيير الهمز — فِئَةٍ",
       "readerBadge": "أبو جعفر",
       "qariIds": [
         "abu_jafar"
@@ -477,7 +477,7 @@ window.MUSHAF_PAGES[41] = {
     {
       "ruleId": "p41_ghurfatan",
       "number": "٢٤٩",
-      "word": "غُرْفَةًۢ",
+      "word": "غُرْفَةً",
       "shahidRef": "1",
       "targetTokenId": "p41_w1"
     },
@@ -520,7 +520,7 @@ window.MUSHAF_PAGES[41] = {
       "category": "ترقيق الراءات (لورش)",
       "entries": [
         {
-          "label": "كَثِيرَةًۢ",
+          "label": "كَثِيرَةً",
           "ruleId": "p41_u_2_1",
           "targetTokenId": "p41_w7",
           "suffix": "."
@@ -610,7 +610,7 @@ window.MUSHAF_PAGES[41] = {
       "category": "تغيير الهمز",
       "entries": [
         {
-          "label": "فِئَةٍۢ",
+          "label": "فِئَةٍ",
           "ruleId": "p41_u_7_1",
           "targetTokenId": "p41_w18",
           "suffix": " ، "
@@ -802,7 +802,7 @@ window.MUSHAF_PAGES[41] = {
     ],
     [
       {
-        "text": "بِنَهَرٍۢ"
+        "text": "بِنَهَرٍ"
       },
       {
         "text": "فَمَن"
@@ -897,7 +897,7 @@ window.MUSHAF_PAGES[41] = {
         "text": "إِلَّا"
       },
       {
-        "text": "قَلِيلًۭا"
+        "text": "قَلِيلًا"
       }
     ],
     [
@@ -999,7 +999,7 @@ window.MUSHAF_PAGES[41] = {
         "text": "مِّن"
       },
       {
-        "text": "فِئَةٍۢ",
+        "text": "فِئَةٍ",
         "id": "p41_w18",
         "ruleIds": [
           "p41_u_7_1"
@@ -1024,7 +1024,7 @@ window.MUSHAF_PAGES[41] = {
         "pairWith": "p41_w22"
       },
       {
-        "text": "فِئَةًۭ",
+        "text": "فِئَةً",
         "id": "p41_w19",
         "ruleIds": [
           "p41_u_7_1",
@@ -1090,7 +1090,7 @@ window.MUSHAF_PAGES[41] = {
         "text": "عَلَيْنَا"
       },
       {
-        "text": "صَبْرًۭا",
+        "text": "صَبْرًا",
         "id": "p41_w20",
         "ruleIds": [
           "p41_u_8_1"
@@ -1219,7 +1219,7 @@ window.MUSHAF_PAGES[41] = {
     ],
     [
       {
-        "text": "بِبَعْضٍۢ"
+        "text": "بِبَعْضٍ"
       },
       {
         "text": "لَّفَسَدَتِ"

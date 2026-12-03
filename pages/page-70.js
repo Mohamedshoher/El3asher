@@ -264,15 +264,15 @@ window.MUSHAF_PAGES[70] = {
       "id": "p70_tamaluna_basir",
       "type": "farsh",
       "farshNumber": "١٥٦",
-      "wordDisplay": "تَعْمَلُونَ بَصِيرٌۭ",
+      "wordDisplay": "تَعْمَلُونَ بَصِيرٌ",
       "ayah": "١٥٦",
       "categoryLabel": "فرش الحروف",
-      "title": "تَعْمَلُونَ بَصِيرٌۭ (فرش ١٥٦)",
+      "title": "تَعْمَلُونَ بَصِيرٌ (فرش ١٥٦)",
       "readingsCount": "فيها قراءتان",
       "readings": [
         {
           "num": "١",
-          "text": "وَاللَّهُ بِمَا تَعْمَلُونَ بَصِيرٌۭ",
+          "text": "وَاللَّهُ بِمَا تَعْمَلُونَ بَصِيرٌ",
           "colorClass": "reading-green",
           "readers": "نافع ، أبو عمرو ، ابن عامر ، عاصم ، أبو جعفر ، يعقوب",
           "qariIds": [
@@ -288,7 +288,7 @@ window.MUSHAF_PAGES[70] = {
         },
         {
           "num": "٢",
-          "text": "وَاللَّهُ بِمَا يَعْمَلُونَ بَصِيرٌۭ",
+          "text": "وَاللَّهُ بِمَا يَعْمَلُونَ بَصِيرٌ",
           "colorClass": "reading-blue",
           "readers": "ابن كثير ، حمزة ، الكسائي ، خلف",
           "qariIds": [
@@ -459,10 +459,10 @@ window.MUSHAF_PAGES[70] = {
       "id": "p70_u_1_2",
       "type": "usul",
       "usulGroupId": "p70_row_1",
-      "wordDisplay": "بَصِيرٌۭ",
+      "wordDisplay": "بَصِيرٌ",
       "ayah": "١٥٦",
       "categoryLabel": "ترقيق الراءات (لورش)",
-      "title": "ترقيق الراءات (لورش) — بَصِيرٌۭ",
+      "title": "ترقيق الراءات (لورش) — بَصِيرٌ",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -474,10 +474,10 @@ window.MUSHAF_PAGES[70] = {
       "id": "p70_u_1_3",
       "type": "usul",
       "usulGroupId": "p70_row_1",
-      "wordDisplay": "لَمَغْفِرَةٌۭ",
+      "wordDisplay": "لَمَغْفِرَةٌ",
       "ayah": "١٥٧",
       "categoryLabel": "ترقيق الراءات (لورش)",
-      "title": "ترقيق الراءات (لورش) — لَمَغْفِرَةٌۭ",
+      "title": "ترقيق الراءات (لورش) — لَمَغْفِرَةٌ",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -489,10 +489,10 @@ window.MUSHAF_PAGES[70] = {
       "id": "p70_u_1_4",
       "type": "usul",
       "usulGroupId": "p70_row_1",
-      "wordDisplay": "خَيْرٌۭ",
+      "wordDisplay": "خَيْرٌ",
       "ayah": "١٥٧",
       "categoryLabel": "ترقيق الراءات (لورش)",
-      "title": "ترقيق الراءات (لورش) — خَيْرٌۭ",
+      "title": "ترقيق الراءات (لورش) — خَيْرٌ",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -519,10 +519,10 @@ window.MUSHAF_PAGES[70] = {
       "id": "p70_u_3_1",
       "type": "usul",
       "usulGroupId": "p70_row_3",
-      "wordDisplay": "شَىْءٍۢ",
+      "wordDisplay": "شَىْءٍ",
       "ayah": "١٥٤",
       "categoryLabel": "مد اللين المهموز (لورش)",
-      "title": "مد اللين المهموز (لورش) — شَىْءٍۢ",
+      "title": "مد اللين المهموز (لورش) — شَىْءٍ",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -606,10 +606,10 @@ window.MUSHAF_PAGES[70] = {
       "id": "p70_u_5_1",
       "type": "usul",
       "usulGroupId": "p70_row_5",
-      "wordDisplay": "وَرَحْمَةٌ خَيْرٌۭ",
+      "wordDisplay": "وَرَحْمَةٌ خَيْرٌ",
       "ayah": "١٥٧",
       "categoryLabel": "إخفاء أبي جعفر",
-      "title": "إخفاء أبي جعفر — وَرَحْمَةٌ خَيْرٌۭ",
+      "title": "إخفاء أبي جعفر — وَرَحْمَةٌ خَيْرٌ",
       "readerBadge": "أبو جعفر",
       "qariIds": [
         "abu_jafar"
@@ -621,10 +621,10 @@ window.MUSHAF_PAGES[70] = {
       "id": "p70_u_6_1",
       "type": "usul",
       "usulGroupId": "p70_row_6",
-      "wordDisplay": "شَىْءٍۢ / شَىْءٌۭ",
+      "wordDisplay": "شَىْءٍ / شَىْءٌ",
       "ayah": "١٥٤",
       "categoryLabel": "وقف (حمزة)",
-      "title": "وقف (حمزة) — شَىْءٍۢ / شَىْءٌۭ",
+      "title": "وقف (حمزة) — شَىْءٍ / شَىْءٌ",
       "readerBadge": "حمزة، هشام",
       "qariIds": [
         "hamza",
@@ -667,7 +667,7 @@ window.MUSHAF_PAGES[70] = {
     {
       "ruleId": "p70_tamaluna_basir",
       "number": "١٥٦",
-      "word": "تَعْمَلُونَ بَصِيرٌۭ",
+      "word": "تَعْمَلُونَ بَصِيرٌ",
       "shahidRef": "5",
       "targetTokenId": "p70_w6"
     },
@@ -698,19 +698,19 @@ window.MUSHAF_PAGES[70] = {
           "suffix": " ، "
         },
         {
-          "label": "بَصِيرٌۭ",
+          "label": "بَصِيرٌ",
           "ruleId": "p70_u_1_2",
           "targetTokenId": "p70_w7",
           "suffix": " ، "
         },
         {
-          "label": "لَمَغْفِرَةٌۭ",
+          "label": "لَمَغْفِرَةٌ",
           "ruleId": "p70_u_1_3",
           "targetTokenId": "p70_w12",
           "suffix": " ، "
         },
         {
-          "label": "خَيْرٌۭ",
+          "label": "خَيْرٌ",
           "ruleId": "p70_u_1_4",
           "targetTokenId": "p70_w13",
           "suffix": "."
@@ -734,7 +734,7 @@ window.MUSHAF_PAGES[70] = {
       "category": "مد اللين المهموز (لورش)",
       "entries": [
         {
-          "label": "شَىْءٍۢ",
+          "label": "شَىْءٍ",
           "ruleId": "p70_u_3_1",
           "targetTokenId": "p70_w15",
           "suffix": " (معًا)."
@@ -776,7 +776,7 @@ window.MUSHAF_PAGES[70] = {
       "category": "إخفاء أبي جعفر",
       "entries": [
         {
-          "label": "وَرَحْمَةٌ خَيْرٌۭ",
+          "label": "وَرَحْمَةٌ خَيْرٌ",
           "ruleId": "p70_u_5_1",
           "targetTokenId": "p70_w20",
           "suffix": "."
@@ -788,7 +788,7 @@ window.MUSHAF_PAGES[70] = {
       "category": "وقف (حمزة)",
       "entries": [
         {
-          "label": "شَىْءٍۢ / شَىْءٌۭ",
+          "label": "شَىْءٍ / شَىْءٌ",
           "ruleId": "p70_u_6_1",
           "targetTokenId": "p70_w15",
           "suffix": "."
@@ -959,10 +959,10 @@ window.MUSHAF_PAGES[70] = {
         "text": "ٱلْغَمِّ"
       },
       {
-        "text": "أَمَنَةًۭ"
+        "text": "أَمَنَةً"
       },
       {
-        "text": "نُّعَاسًۭا"
+        "text": "نُّعَاسًا"
       },
       {
         "text": "يَغْشَىٰ",
@@ -974,7 +974,7 @@ window.MUSHAF_PAGES[70] = {
         "farshBadge": "١٥٤"
       },
       {
-        "text": "طَآئِفَةًۭ"
+        "text": "طَآئِفَةً"
       }
     ],
     [
@@ -986,7 +986,7 @@ window.MUSHAF_PAGES[70] = {
         "isStopMark": true
       },
       {
-        "text": "وَطَآئِفَةٌۭ"
+        "text": "وَطَآئِفَةٌ"
       },
       {
         "text": "قَدْ"
@@ -1048,7 +1048,7 @@ window.MUSHAF_PAGES[70] = {
         "text": "مِن"
       },
       {
-        "text": "شَىْءٍۢ",
+        "text": "شَىْءٍ",
         "id": "p70_w15",
         "ruleIds": [
           "p70_u_3_1",
@@ -1131,7 +1131,7 @@ window.MUSHAF_PAGES[70] = {
         "text": "ٱلْأَمْرِ"
       },
       {
-        "text": "شَىْءٌۭ",
+        "text": "شَىْءٌ",
         "id": "p70_w16",
         "ruleIds": [
           "p70_u_3_1",
@@ -1338,7 +1338,7 @@ window.MUSHAF_PAGES[70] = {
         "text": "غَفُورٌ"
       },
       {
-        "text": "حَلِيمٌۭ"
+        "text": "حَلِيمٌ"
       },
       {
         "text": "۝١٥٥",
@@ -1398,7 +1398,7 @@ window.MUSHAF_PAGES[70] = {
         "text": "كَانُوا۟"
       },
       {
-        "text": "غُزًّۭى",
+        "text": "غُزًّى",
         "id": "p70_w18",
         "ruleIds": [
           "p70_u_4_3"
@@ -1437,7 +1437,7 @@ window.MUSHAF_PAGES[70] = {
         "text": "ذَٰلِكَ"
       },
       {
-        "text": "حَسْرَةًۭ"
+        "text": "حَسْرَةً"
       },
       {
         "text": "فِى"
@@ -1480,7 +1480,7 @@ window.MUSHAF_PAGES[70] = {
         "pairWith": "p70_w7"
       },
       {
-        "text": "بَصِيرٌۭ",
+        "text": "بَصِيرٌ",
         "id": "p70_w7",
         "ruleIds": [
           "p70_tamaluna_basir",
@@ -1529,7 +1529,7 @@ window.MUSHAF_PAGES[70] = {
         "pairWith": "p70_w8"
       },
       {
-        "text": "لَمَغْفِرَةٌۭ",
+        "text": "لَمَغْفِرَةٌ",
         "id": "p70_w12",
         "ruleIds": [
           "p70_u_1_3"
@@ -1550,7 +1550,7 @@ window.MUSHAF_PAGES[70] = {
         "pairWith": "p70_w13"
       },
       {
-        "text": "خَيْرٌۭ",
+        "text": "خَيْرٌ",
         "id": "p70_w13",
         "ruleIds": [
           "p70_u_1_4",

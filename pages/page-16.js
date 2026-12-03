@@ -294,10 +294,10 @@ window.MUSHAF_PAGES[16] = {
       "id": "p16_u_7_1",
       "type": "usul",
       "usulGroupId": "p16_row_7",
-      "wordDisplay": "خَلَـٰقٍۢ وَلَبِئْسَ",
+      "wordDisplay": "خَلَـٰقٍ وَلَبِئْسَ",
       "ayah": "١٠٢",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — خَلَـٰقٍۢ وَلَبِئْسَ",
+      "title": "ترك الغنة (لخلف) — خَلَـٰقٍ وَلَبِئْسَ",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -339,10 +339,10 @@ window.MUSHAF_PAGES[16] = {
       "id": "p16_u_8_1",
       "type": "usul",
       "usulGroupId": "p16_row_8",
-      "wordDisplay": "مِنْ خَلَـٰقٍۢ",
+      "wordDisplay": "مِنْ خَلَـٰقٍ",
       "ayah": "١٠٢",
       "categoryLabel": "إخفاء أبي جعفر",
-      "title": "إخفاء أبي جعفر — مِنْ خَلَـٰقٍۢ",
+      "title": "إخفاء أبي جعفر — مِنْ خَلَـٰقٍ",
       "readerBadge": "أبو جعفر",
       "qariIds": [
         "abu_jafar"
@@ -354,10 +354,10 @@ window.MUSHAF_PAGES[16] = {
       "id": "p16_u_8_2",
       "type": "usul",
       "usulGroupId": "p16_row_8",
-      "wordDisplay": "مِنْ خَيْرٍۢ",
+      "wordDisplay": "مِنْ خَيْرٍ",
       "ayah": "١٠٥",
       "categoryLabel": "إخفاء أبي جعفر",
-      "title": "إخفاء أبي جعفر — مِنْ خَيْرٍۢ",
+      "title": "إخفاء أبي جعفر — مِنْ خَيْرٍ",
       "readerBadge": "أبو جعفر",
       "qariIds": [
         "abu_jafar"
@@ -517,7 +517,7 @@ window.MUSHAF_PAGES[16] = {
       "category": "ترك الغنة (لخلف)",
       "entries": [
         {
-          "label": "خَلَـٰقٍۢ وَلَبِئْسَ",
+          "label": "خَلَـٰقٍ وَلَبِئْسَ",
           "ruleId": "p16_u_7_1",
           "targetTokenId": "p16_w15",
           "suffix": " ، "
@@ -541,13 +541,13 @@ window.MUSHAF_PAGES[16] = {
       "category": "إخفاء أبي جعفر",
       "entries": [
         {
-          "label": "مِنْ خَلَـٰقٍۢ",
+          "label": "مِنْ خَلَـٰقٍ",
           "ruleId": "p16_u_8_1",
           "targetTokenId": "p16_w18",
           "suffix": " ، "
         },
         {
-          "label": "مِنْ خَيْرٍۢ",
+          "label": "مِنْ خَيْرٍ",
           "ruleId": "p16_u_8_2",
           "targetTokenId": "p16_w19",
           "suffix": "."
@@ -755,7 +755,7 @@ window.MUSHAF_PAGES[16] = {
         "text": "نَحْنُ"
       },
       {
-        "text": "فِتْنَةٌۭ"
+        "text": "فِتْنَةٌ"
       },
       {
         "text": "فَلَا"
@@ -895,7 +895,7 @@ window.MUSHAF_PAGES[16] = {
         ]
       },
       {
-        "text": "خَلَـٰقٍۢ",
+        "text": "خَلَـٰقٍ",
         "id": "p16_w15",
         "ruleIds": [
           "p16_u_7_1",
@@ -966,7 +966,7 @@ window.MUSHAF_PAGES[16] = {
         "text": "وَٱتَّقَوْا۟"
       },
       {
-        "text": "لَمَثُوبَةٌۭ"
+        "text": "لَمَثُوبَةٌ"
       },
       {
         "text": "مِّنْ"
@@ -978,7 +978,7 @@ window.MUSHAF_PAGES[16] = {
         "text": "ٱللَّهِ"
       },
       {
-        "text": "خَيْرٌۭ",
+        "text": "خَيْرٌ",
         "id": "p16_w7",
         "ruleIds": [
           "p16_u_2_3"
@@ -1056,7 +1056,7 @@ window.MUSHAF_PAGES[16] = {
         "pairWith": "p16_w21"
       },
       {
-        "text": "أَلِيمٌۭ",
+        "text": "أَلِيمٌ",
         "id": "p16_w21",
         "ruleIds": [
           "p16_u_9_1"
@@ -1128,7 +1128,7 @@ window.MUSHAF_PAGES[16] = {
         "pairWith": "p16_w8"
       },
       {
-        "text": "خَيْرٍۢ",
+        "text": "خَيْرٍ",
         "id": "p16_w8",
         "ruleIds": [
           "p16_u_2_3",

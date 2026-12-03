@@ -1179,7 +1179,7 @@ window.MUSHAF_PAGES[27] = {
         ]
       },
       {
-        "text": "شَىْءٌۭ",
+        "text": "شَىْءٌ",
         "id": "p27_w15",
         "ruleIds": [
           "p27_u_5_1"
@@ -1204,7 +1204,7 @@ window.MUSHAF_PAGES[27] = {
         ]
       },
       {
-        "text": "بِإِحْسَـٰنٍۢ"
+        "text": "بِإِحْسَـٰنٍ"
       },
       {
         "text": "ۗ",
@@ -1214,7 +1214,7 @@ window.MUSHAF_PAGES[27] = {
         "text": "ذَٰلِكَ"
       },
       {
-        "text": "تَخْفِيفٌۭ"
+        "text": "تَخْفِيفٌ"
       },
       {
         "text": "مِّن"
@@ -1223,7 +1223,7 @@ window.MUSHAF_PAGES[27] = {
         "text": "رَّبِّكُمْ"
       },
       {
-        "text": "وَرَحْمَةٌۭ",
+        "text": "وَرَحْمَةٌ",
         "id": "p27_w20",
         "ruleIds": [
           "p27_u_6_6"
@@ -1259,7 +1259,7 @@ window.MUSHAF_PAGES[27] = {
         "pairWith": "p27_w27"
       },
       {
-        "text": "أَلِيمٌۭ",
+        "text": "أَلِيمٌ",
         "id": "p27_w27",
         "ruleIds": [
           "p27_u_9_3"
@@ -1280,7 +1280,7 @@ window.MUSHAF_PAGES[27] = {
         "text": "ٱلْقِصَاصِ"
       },
       {
-        "text": "حَيَوٰةٌۭ",
+        "text": "حَيَوٰةٌ",
         "id": "p27_w23",
         "ruleIds": [
           "p27_u_8_1"
@@ -1417,7 +1417,7 @@ window.MUSHAF_PAGES[27] = {
         "text": "سَمِيعٌ"
       },
       {
-        "text": "عَلِيمٌۭ"
+        "text": "عَلِيمٌ"
       },
       {
         "text": "۝١٨١",

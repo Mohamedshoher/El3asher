@@ -353,10 +353,10 @@ window.MUSHAF_PAGES[46] = {
       "id": "p46_u_1_1",
       "type": "usul",
       "usulGroupId": "p46_row_1",
-      "wordDisplay": "خَيْرٌۭ",
+      "wordDisplay": "خَيْرٌ",
       "ayah": "٢٧١ – ٢٧٣",
       "categoryLabel": "ترقيق الراءات (لورش)",
-      "title": "ترقيق الراءات (لورش) — خَيْرٌۭ",
+      "title": "ترقيق الراءات (لورش) — خَيْرٌ",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -368,10 +368,10 @@ window.MUSHAF_PAGES[46] = {
       "id": "p46_u_1_2",
       "type": "usul",
       "usulGroupId": "p46_row_1",
-      "wordDisplay": "خَبِيرٌۢ",
+      "wordDisplay": "خَبِيرٌ",
       "ayah": "٢٧١",
       "categoryLabel": "ترقيق الراءات (لورش)",
-      "title": "ترقيق الراءات (لورش) — خَبِيرٌۢ",
+      "title": "ترقيق الراءات (لورش) — خَبِيرٌ",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -398,10 +398,10 @@ window.MUSHAF_PAGES[46] = {
       "id": "p46_u_1_4",
       "type": "usul",
       "usulGroupId": "p46_row_1",
-      "wordDisplay": "سِرًّۭا",
+      "wordDisplay": "سِرًّا",
       "ayah": "٢٧٤",
       "categoryLabel": "ترقيق الراءات (لورش)",
-      "title": "ترقيق الراءات (لورش) — سِرًّۭا",
+      "title": "ترقيق الراءات (لورش) — سِرًّا",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -548,10 +548,10 @@ window.MUSHAF_PAGES[46] = {
       "id": "p46_u_6_2",
       "type": "usul",
       "usulGroupId": "p46_row_6",
-      "wordDisplay": "خَيْرٍۢ يُوَفَّ",
+      "wordDisplay": "خَيْرٍ يُوَفَّ",
       "ayah": "٢٧٢",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — خَيْرٍۢ يُوَفَّ",
+      "title": "ترك الغنة (لخلف) — خَيْرٍ يُوَفَّ",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -563,10 +563,10 @@ window.MUSHAF_PAGES[46] = {
       "id": "p46_u_6_3",
       "type": "usul",
       "usulGroupId": "p46_row_6",
-      "wordDisplay": "إِلْحَافًۭا وَمَا",
+      "wordDisplay": "إِلْحَافًا وَمَا",
       "ayah": "٢٧٣",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — إِلْحَافًۭا وَمَا",
+      "title": "ترك الغنة (لخلف) — إِلْحَافًا وَمَا",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -578,10 +578,10 @@ window.MUSHAF_PAGES[46] = {
       "id": "p46_u_6_4",
       "type": "usul",
       "usulGroupId": "p46_row_6",
-      "wordDisplay": "سِرًّۭا وَعَلَانِيَةًۭ",
+      "wordDisplay": "سِرًّا وَعَلَانِيَةً",
       "ayah": "٢٧٤",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — سِرًّۭا وَعَلَانِيَةًۭ",
+      "title": "ترك الغنة (لخلف) — سِرًّا وَعَلَانِيَةً",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -593,10 +593,10 @@ window.MUSHAF_PAGES[46] = {
       "id": "p46_u_7_1",
       "type": "usul",
       "usulGroupId": "p46_row_7",
-      "wordDisplay": "مِنْ خَيْرٍۢ",
+      "wordDisplay": "مِنْ خَيْرٍ",
       "ayah": "٢٧٢ و ٢٧٣",
       "categoryLabel": "إخفاء أبي جعفر",
-      "title": "إخفاء أبي جعفر — مِنْ خَيْرٍۢ",
+      "title": "إخفاء أبي جعفر — مِنْ خَيْرٍ",
       "readerBadge": "أبو جعفر",
       "qariIds": [
         "abu_jafar"
@@ -728,13 +728,13 @@ window.MUSHAF_PAGES[46] = {
       "category": "ترقيق الراءات (لورش)",
       "entries": [
         {
-          "label": "خَيْرٌۭ",
+          "label": "خَيْرٌ",
           "ruleId": "p46_u_1_1",
           "targetTokenId": "p46_w8",
           "suffix": " ، "
         },
         {
-          "label": "خَبِيرٌۢ",
+          "label": "خَبِيرٌ",
           "ruleId": "p46_u_1_2",
           "targetTokenId": "p46_w12",
           "suffix": " ، "
@@ -746,7 +746,7 @@ window.MUSHAF_PAGES[46] = {
           "suffix": " ، "
         },
         {
-          "label": "سِرًّۭا",
+          "label": "سِرًّا",
           "ruleId": "p46_u_1_4",
           "targetTokenId": "p46_w14",
           "suffix": "."
@@ -830,19 +830,19 @@ window.MUSHAF_PAGES[46] = {
           "suffix": " ، "
         },
         {
-          "label": "خَيْرٍۢ يُوَفَّ",
+          "label": "خَيْرٍ يُوَفَّ",
           "ruleId": "p46_u_6_2",
           "targetTokenId": "p46_w10",
           "suffix": " ، "
         },
         {
-          "label": "إِلْحَافًۭا وَمَا",
+          "label": "إِلْحَافًا وَمَا",
           "ruleId": "p46_u_6_3",
           "targetTokenId": "p46_w25",
           "suffix": " ، "
         },
         {
-          "label": "سِرًّۭا وَعَلَانِيَةًۭ",
+          "label": "سِرًّا وَعَلَانِيَةً",
           "ruleId": "p46_u_6_4",
           "targetTokenId": "p46_w14",
           "suffix": "."
@@ -854,7 +854,7 @@ window.MUSHAF_PAGES[46] = {
       "category": "إخفاء أبي جعفر",
       "entries": [
         {
-          "label": "مِنْ خَيْرٍۢ",
+          "label": "مِنْ خَيْرٍ",
           "ruleId": "p46_u_7_1",
           "targetTokenId": "p46_w28",
           "suffix": " (جميعًا)."
@@ -1071,7 +1071,7 @@ window.MUSHAF_PAGES[46] = {
         "text": "مِّن"
       },
       {
-        "text": "نَّذْرٍۢ"
+        "text": "نَّذْرٍ"
       },
       {
         "text": "فَإِنَّ"
@@ -1172,7 +1172,7 @@ window.MUSHAF_PAGES[46] = {
         "farshBadge": "٢٧١"
       },
       {
-        "text": "خَيْرٌۭ",
+        "text": "خَيْرٌ",
         "id": "p46_w8",
         "ruleIds": [
           "p46_u_1_1"
@@ -1223,7 +1223,7 @@ window.MUSHAF_PAGES[46] = {
         "text": "تَعْمَلُونَ"
       },
       {
-        "text": "خَبِيرٌۭ",
+        "text": "خَبِيرٌ",
         "id": "p46_w12",
         "ruleIds": [
           "p46_u_1_2"
@@ -1290,7 +1290,7 @@ window.MUSHAF_PAGES[46] = {
         "pairWith": "p46_w9"
       },
       {
-        "text": "خَيْرٍۢ",
+        "text": "خَيْرٍ",
         "id": "p46_w9",
         "ruleIds": [
           "p46_u_1_1",
@@ -1349,7 +1349,7 @@ window.MUSHAF_PAGES[46] = {
         ]
       },
       {
-        "text": "خَيْرٍۢ",
+        "text": "خَيْرٍ",
         "id": "p46_w10",
         "ruleIds": [
           "p46_u_1_1",
@@ -1419,7 +1419,7 @@ window.MUSHAF_PAGES[46] = {
         "text": "يَسْتَطِيعُونَ"
       },
       {
-        "text": "ضَرْبًۭا"
+        "text": "ضَرْبًا"
       },
       {
         "text": "فِى"
@@ -1471,7 +1471,7 @@ window.MUSHAF_PAGES[46] = {
         "text": "ٱلنَّاسَ"
       },
       {
-        "text": "إِلْحَافًۭا",
+        "text": "إِلْحَافًا",
         "id": "p46_w25",
         "ruleIds": [
           "p46_u_6_3"
@@ -1502,7 +1502,7 @@ window.MUSHAF_PAGES[46] = {
         "pairWith": "p46_w11"
       },
       {
-        "text": "خَيْرٍۢ",
+        "text": "خَيْرٍ",
         "id": "p46_w11",
         "ruleIds": [
           "p46_u_1_1",
@@ -1550,7 +1550,7 @@ window.MUSHAF_PAGES[46] = {
         ]
       },
       {
-        "text": "سِرًّۭا",
+        "text": "سِرًّا",
         "id": "p46_w14",
         "ruleIds": [
           "p46_u_1_4",
@@ -1559,7 +1559,7 @@ window.MUSHAF_PAGES[46] = {
         "pairWith": "p46_w27"
       },
       {
-        "text": "وَعَلَانِيَةًۭ",
+        "text": "وَعَلَانِيَةً",
         "id": "p46_w27",
         "ruleIds": [
           "p46_u_6_4"

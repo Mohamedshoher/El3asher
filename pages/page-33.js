@@ -325,10 +325,10 @@ window.MUSHAF_PAGES[33] = {
       "id": "p33_u_2_2",
       "type": "usul",
       "usulGroupId": "p33_row_2",
-      "wordDisplay": "ءَايَةٍۭ",
+      "wordDisplay": "ءَايَةٍ",
       "ayah": "٢١١",
       "categoryLabel": "مدّ البدل (لورش)",
-      "title": "مدّ البدل (لورش) — ءَايَةٍۭ",
+      "title": "مدّ البدل (لورش) — ءَايَةٍ",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -715,7 +715,7 @@ window.MUSHAF_PAGES[33] = {
           "suffix": " ، "
         },
         {
-          "label": "ءَايَةٍۭ",
+          "label": "ءَايَةٍ",
           "ruleId": "p33_u_2_2",
           "targetTokenId": "p33_w10",
           "suffix": " ، "
@@ -976,7 +976,7 @@ window.MUSHAF_PAGES[33] = {
         ]
       },
       {
-        "text": "بَيِّنَةٍۢ"
+        "text": "بَيِّنَةٍ"
       },
       {
         "text": "ۗ",
@@ -1127,7 +1127,7 @@ window.MUSHAF_PAGES[33] = {
         "text": "بِغَيْرِ"
       },
       {
-        "text": "حِسَابٍۢ"
+        "text": "حِسَابٍ"
       }
     ],
     [
@@ -1146,7 +1146,7 @@ window.MUSHAF_PAGES[33] = {
         ]
       },
       {
-        "text": "أُمَّةًۭ",
+        "text": "أُمَّةً",
         "id": "p33_w35",
         "ruleIds": [
           "p33_u_7_3"
@@ -1154,7 +1154,7 @@ window.MUSHAF_PAGES[33] = {
         "pairWith": "p33_w36"
       },
       {
-        "text": "وَٰحِدَةًۭ",
+        "text": "وَٰحِدَةً",
         "id": "p33_w36",
         "ruleIds": [
           "p33_u_7_3"
@@ -1386,7 +1386,7 @@ window.MUSHAF_PAGES[33] = {
     ],
     [
       {
-        "text": "صِرَٰطٍۢ",
+        "text": "صِرَٰطٍ",
         "id": "p33_w3",
         "ruleIds": [
           "p33_siratin_33"
@@ -1530,7 +1530,7 @@ window.MUSHAF_PAGES[33] = {
         "text": "ٱللَّهِ"
       },
       {
-        "text": "قَرِيبٌۭ"
+        "text": "قَرِيبٌ"
       },
       {
         "text": "۝٢١٤",
@@ -1569,7 +1569,7 @@ window.MUSHAF_PAGES[33] = {
         "pairWith": "p33_w38"
       },
       {
-        "text": "خَيْرٍۢ",
+        "text": "خَيْرٍ",
         "id": "p33_w38",
         "ruleIds": [
           "p33_u_8_1"
@@ -1615,7 +1615,7 @@ window.MUSHAF_PAGES[33] = {
         "pairWith": "p33_w40"
       },
       {
-        "text": "خَيْرٍۢ",
+        "text": "خَيْرٍ",
         "id": "p33_w40",
         "ruleIds": [
           "p33_u_8_1"
@@ -1636,7 +1636,7 @@ window.MUSHAF_PAGES[33] = {
         ]
       },
       {
-        "text": "عَلِيمٌۭ"
+        "text": "عَلِيمٌ"
       },
       {
         "text": "۝٢١٥",

@@ -15,15 +15,15 @@ window.MUSHAF_PAGES[49] = {
       "id": "p49_farihanun",
       "type": "farsh",
       "farshNumber": "٢٨٣",
-      "wordDisplay": "فَرِهَـٰنٌۭ",
+      "wordDisplay": "فَرِهَـٰنٌ",
       "ayah": "٢٨٣",
       "categoryLabel": "فرش الحروف",
-      "title": "فَرِهَـٰنٌۭ (فرش ٢٨٣)",
+      "title": "فَرِهَـٰنٌ (فرش ٢٨٣)",
       "readingsCount": "فيها قراءتان",
       "readings": [
         {
           "num": "١",
-          "text": "فَرِهَـٰنٌۭ",
+          "text": "فَرِهَـٰنٌ",
           "colorClass": "reading-green",
           "readers": "نافع ، ابن عامر ، عاصم ، حمزة ، الكسائي ، أبو جعفر ، يعقوب ، خلف",
           "qariIds": [
@@ -69,7 +69,7 @@ window.MUSHAF_PAGES[49] = {
         "warsh",
         "yaqub"
       ],
-      "explanation": "قرأ ابن كثير وأبو عمرو (فَرُهُنٌ) بضمتين بلا ألف، والباقون (فَرِهَـٰنٌۭ)."
+      "explanation": "قرأ ابن كثير وأبو عمرو (فَرُهُنٌ) بضمتين بلا ألف، والباقون (فَرِهَـٰنٌ)."
     },
     "p49_fayaghfiru_wayuadhdhibu": {
       "id": "p49_fayaghfiru_wayuadhdhibu",
@@ -315,10 +315,10 @@ window.MUSHAF_PAGES[49] = {
       "id": "p49_u_3_1",
       "type": "usul",
       "usulGroupId": "p49_row_3",
-      "wordDisplay": "ءَاثِمٌۭ",
+      "wordDisplay": "ءَاثِمٌ",
       "ayah": "٢٨٣",
       "categoryLabel": "مدّ البدل (لورش)",
-      "title": "مدّ البدل (لورش) — ءَاثِمٌۭ",
+      "title": "مدّ البدل (لورش) — ءَاثِمٌ",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -345,10 +345,10 @@ window.MUSHAF_PAGES[49] = {
       "id": "p49_u_4_1",
       "type": "usul",
       "usulGroupId": "p49_row_4",
-      "wordDisplay": "شَىْءٍۢ",
+      "wordDisplay": "شَىْءٍ",
       "ayah": "٢٨٤",
       "categoryLabel": "مد اللين المهموز (لورش)",
-      "title": "مد اللين المهموز (لورش) — شَىْءٍۢ",
+      "title": "مد اللين المهموز (لورش) — شَىْءٍ",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -360,10 +360,10 @@ window.MUSHAF_PAGES[49] = {
       "id": "p49_u_5_1",
       "type": "usul",
       "usulGroupId": "p49_row_5",
-      "wordDisplay": "مَّقْبُوضَةٌۭ",
+      "wordDisplay": "مَّقْبُوضَةٌ",
       "ayah": "٢٨٣",
       "categoryLabel": "الممال والمقلل",
-      "title": "الممال والمقلل — مَّقْبُوضَةٌۭ",
+      "title": "الممال والمقلل — مَّقْبُوضَةٌ",
       "readerBadge": "الكسائي",
       "qariIds": [
         "kisai"
@@ -575,10 +575,10 @@ window.MUSHAF_PAGES[49] = {
       "id": "p49_u_8_1",
       "type": "usul",
       "usulGroupId": "p49_row_8",
-      "wordDisplay": "سَفَرٍۢ وَلَمْ",
+      "wordDisplay": "سَفَرٍ وَلَمْ",
       "ayah": "٢٨٣",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — سَفَرٍۢ وَلَمْ",
+      "title": "ترك الغنة (لخلف) — سَفَرٍ وَلَمْ",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -717,7 +717,7 @@ window.MUSHAF_PAGES[49] = {
     {
       "ruleId": "p49_farihanun",
       "number": "٢٨٣",
-      "word": "فَرِهَـٰنٌۭ",
+      "word": "فَرِهَـٰنٌ",
       "shahidRef": "1",
       "targetTokenId": "p49_w1"
     },
@@ -785,7 +785,7 @@ window.MUSHAF_PAGES[49] = {
       "category": "مدّ البدل (لورش)",
       "entries": [
         {
-          "label": "ءَاثِمٌۭ",
+          "label": "ءَاثِمٌ",
           "ruleId": "p49_u_3_1",
           "targetTokenId": "p49_w15",
           "suffix": " ، "
@@ -803,7 +803,7 @@ window.MUSHAF_PAGES[49] = {
       "category": "مد اللين المهموز (لورش)",
       "entries": [
         {
-          "label": "شَىْءٍۢ",
+          "label": "شَىْءٍ",
           "ruleId": "p49_u_4_1",
           "targetTokenId": "p49_w19",
           "suffix": "."
@@ -815,7 +815,7 @@ window.MUSHAF_PAGES[49] = {
       "category": "الممال والمقلل",
       "entries": [
         {
-          "label": "مَّقْبُوضَةٌۭ",
+          "label": "مَّقْبُوضَةٌ",
           "ruleId": "p49_u_5_1",
           "targetTokenId": "p49_w20",
           "suffix": " ، "
@@ -911,7 +911,7 @@ window.MUSHAF_PAGES[49] = {
       "category": "ترك الغنة (لخلف)",
       "entries": [
         {
-          "label": "سَفَرٍۢ وَلَمْ",
+          "label": "سَفَرٍ وَلَمْ",
           "ruleId": "p49_u_8_1",
           "targetTokenId": "p49_w33",
           "suffix": " ، "
@@ -1082,7 +1082,7 @@ window.MUSHAF_PAGES[49] = {
         "text": "عَلَىٰ"
       },
       {
-        "text": "سَفَرٍۢ",
+        "text": "سَفَرٍ",
         "id": "p49_w33",
         "ruleIds": [
           "p49_u_8_1"
@@ -1101,10 +1101,10 @@ window.MUSHAF_PAGES[49] = {
         "text": "تَجِدُوا۟"
       },
       {
-        "text": "كَاتِبًۭا"
+        "text": "كَاتِبًا"
       },
       {
-        "text": "فَرِهَـٰنٌۭ",
+        "text": "فَرِهَـٰنٌ",
         "id": "p49_w1",
         "ruleIds": [
           "p49_farihanun"
@@ -1112,7 +1112,7 @@ window.MUSHAF_PAGES[49] = {
         "farshBadge": "٢٨٣"
       },
       {
-        "text": "مَّقْبُوضَةٌۭ",
+        "text": "مَّقْبُوضَةٌ",
         "id": "p49_w20",
         "ruleIds": [
           "p49_u_5_1"
@@ -1138,7 +1138,7 @@ window.MUSHAF_PAGES[49] = {
         "text": "بَعْضُكُم"
       },
       {
-        "text": "بَعْضًۭا"
+        "text": "بَعْضًا"
       },
       {
         "text": "فَلْيُؤَدِّ",
@@ -1220,7 +1220,7 @@ window.MUSHAF_PAGES[49] = {
     ],
     [
       {
-        "text": "ءَاثِمٌۭ",
+        "text": "ءَاثِمٌ",
         "id": "p49_w15",
         "ruleIds": [
           "p49_u_3_1"
@@ -1243,7 +1243,7 @@ window.MUSHAF_PAGES[49] = {
         "text": "تَعْمَلُونَ"
       },
       {
-        "text": "عَلِيمٌۭ"
+        "text": "عَلِيمٌ"
       },
       {
         "text": "۝٢٨٣",
@@ -1402,7 +1402,7 @@ window.MUSHAF_PAGES[49] = {
         "text": "كُلِّ"
       },
       {
-        "text": "شَىْءٍۢ",
+        "text": "شَىْءٍ",
         "id": "p49_w19",
         "ruleIds": [
           "p49_u_4_1"
@@ -1513,7 +1513,7 @@ window.MUSHAF_PAGES[49] = {
         "text": "بَيْنَ"
       },
       {
-        "text": "أَحَدٍۢ"
+        "text": "أَحَدٍ"
       },
       {
         "text": "مِّن"
@@ -1670,7 +1670,7 @@ window.MUSHAF_PAGES[49] = {
         "text": "عَلَيْنَآ"
       },
       {
-        "text": "إِصْرًۭا"
+        "text": "إِصْرًا"
       },
       {
         "text": "كَمَا"

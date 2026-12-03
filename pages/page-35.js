@@ -946,7 +946,7 @@ window.MUSHAF_PAGES[35] = {
         "text": "قُلْ"
       },
       {
-        "text": "إِصْلَاحٌۭ",
+        "text": "إِصْلَاحٌ",
         "id": "p35_w9",
         "ruleIds": [
           "p35_u_3_1"
@@ -958,7 +958,7 @@ window.MUSHAF_PAGES[35] = {
     ],
     [
       {
-        "text": "خَيْرٌۭ",
+        "text": "خَيْرٌ",
         "id": "p35_w5",
         "ruleIds": [
           "p35_u_2_2",
@@ -1044,7 +1044,7 @@ window.MUSHAF_PAGES[35] = {
         "text": "عَزِيزٌ"
       },
       {
-        "text": "حَكِيمٌۭ"
+        "text": "حَكِيمٌ"
       },
       {
         "text": "۝٢٢٠",
@@ -1076,7 +1076,7 @@ window.MUSHAF_PAGES[35] = {
         "isStopMark": true
       },
       {
-        "text": "وَلَأَمَةٌۭ"
+        "text": "وَلَأَمَةٌ"
       },
       {
         "text": "مُّؤْمِنَةٌ",
@@ -1088,7 +1088,7 @@ window.MUSHAF_PAGES[35] = {
         "pairWith": "p35_w6"
       },
       {
-        "text": "خَيْرٌۭ",
+        "text": "خَيْرٌ",
         "id": "p35_w6",
         "ruleIds": [
           "p35_u_2_2",
@@ -1102,7 +1102,7 @@ window.MUSHAF_PAGES[35] = {
         "text": "مِّن"
       },
       {
-        "text": "مُّشْرِكَةٍۢ",
+        "text": "مُّشْرِكَةٍ",
         "id": "p35_w29",
         "ruleIds": [
           "p35_u_8_2"
@@ -1150,7 +1150,7 @@ window.MUSHAF_PAGES[35] = {
         "isStopMark": true
       },
       {
-        "text": "وَلَعَبْدٌۭ"
+        "text": "وَلَعَبْدٌ"
       },
       {
         "text": "مُّؤْمِنٌ",
@@ -1162,7 +1162,7 @@ window.MUSHAF_PAGES[35] = {
         "pairWith": "p35_w7"
       },
       {
-        "text": "خَيْرٌۭ",
+        "text": "خَيْرٌ",
         "id": "p35_w7",
         "ruleIds": [
           "p35_u_2_2",
@@ -1174,7 +1174,7 @@ window.MUSHAF_PAGES[35] = {
         "text": "مِّن"
       },
       {
-        "text": "مُّشْرِكٍۢ",
+        "text": "مُّشْرِكٍ",
         "id": "p35_w31",
         "ruleIds": [
           "p35_u_8_3"
@@ -1291,7 +1291,7 @@ window.MUSHAF_PAGES[35] = {
         "text": "هُوَ"
       },
       {
-        "text": "أَذًۭى",
+        "text": "أَذًى",
         "id": "p35_w13",
         "ruleIds": [
           "p35_u_5_4"
@@ -1405,7 +1405,7 @@ window.MUSHAF_PAGES[35] = {
         "pairWith": "p35_w18"
       },
       {
-        "text": "حَرْثٌۭ"
+        "text": "حَرْثٌ"
       },
       {
         "text": "لَّكُمْ"
@@ -1499,7 +1499,7 @@ window.MUSHAF_PAGES[35] = {
         "text": "ٱللَّهَ"
       },
       {
-        "text": "عُرْضَةًۭ"
+        "text": "عُرْضَةً"
       },
       {
         "text": "لِّأَيْمَـٰنِكُمْ"
@@ -1539,7 +1539,7 @@ window.MUSHAF_PAGES[35] = {
         "text": "سَمِيعٌ"
       },
       {
-        "text": "عَلِيمٌۭ"
+        "text": "عَلِيمٌ"
       },
       {
         "text": "۝٢٢٤",

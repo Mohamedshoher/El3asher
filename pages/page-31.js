@@ -166,10 +166,10 @@ window.MUSHAF_PAGES[31] = {
       "id": "p31_u_1_2",
       "type": "usul",
       "usulGroupId": "p31_row_1",
-      "wordDisplay": "مِنْ خَلَـٰقٍۢ",
+      "wordDisplay": "مِنْ خَلَـٰقٍ",
       "ayah": "٢٠٠",
       "categoryLabel": "عدّ الآي",
-      "title": "عدّ الآي — مِنْ خَلَـٰقٍۢ",
+      "title": "عدّ الآي — مِنْ خَلَـٰقٍ",
       "readerBadge": "نافع، ابن كثير، أبو عمرو، يعقوب، ابن عامر، عاصم، حمزة، الكسائي، خلف",
       "qariIds": [
         "abu_amr",
@@ -507,10 +507,10 @@ window.MUSHAF_PAGES[31] = {
       "id": "p31_u_8_2",
       "type": "usul",
       "usulGroupId": "p31_row_8",
-      "wordDisplay": "مِنْ خَلَـٰقٍۢ",
+      "wordDisplay": "مِنْ خَلَـٰقٍ",
       "ayah": "٢٠٠",
       "categoryLabel": "إخفاء أبي جعفر",
-      "title": "إخفاء أبي جعفر — مِنْ خَلَـٰقٍۢ",
+      "title": "إخفاء أبي جعفر — مِنْ خَلَـٰقٍ",
       "readerBadge": "أبو جعفر",
       "qariIds": [
         "abu_jafar"
@@ -580,7 +580,7 @@ window.MUSHAF_PAGES[31] = {
           "suffix": " : عدّها المدني الأخير، البصري، الشامي، الكوفي / "
         },
         {
-          "label": "مِنْ خَلَـٰقٍۢ",
+          "label": "مِنْ خَلَـٰقٍ",
           "ruleId": "p31_u_1_2",
           "targetTokenId": "p31_w5",
           "suffix": " : عدّها غير المدني الأخير."
@@ -748,7 +748,7 @@ window.MUSHAF_PAGES[31] = {
           "suffix": " ، "
         },
         {
-          "label": "مِنْ خَلَـٰقٍۢ",
+          "label": "مِنْ خَلَـٰقٍ",
           "ruleId": "p31_u_8_2",
           "targetTokenId": "p31_w35",
           "suffix": "."
@@ -851,10 +851,10 @@ window.MUSHAF_PAGES[31] = {
         "text": "ٱلْحَجُّ"
       },
       {
-        "text": "أَشْهُرٌۭ"
+        "text": "أَشْهُرٌ"
       },
       {
-        "text": "مَّعْلُومَـٰتٌۭ"
+        "text": "مَّعْلُومَـٰتٌ"
       },
       {
         "text": "ۚ",
@@ -933,7 +933,7 @@ window.MUSHAF_PAGES[31] = {
         ]
       },
       {
-        "text": "خَيْرٍۢ",
+        "text": "خَيْرٍ",
         "id": "p31_w7",
         "ruleIds": [
           "p31_u_3_1",
@@ -1029,7 +1029,7 @@ window.MUSHAF_PAGES[31] = {
         "text": "تَبْتَغُوا۟"
       },
       {
-        "text": "فَضْلًۭا"
+        "text": "فَضْلًا"
       },
       {
         "text": "مِّن"
@@ -1053,7 +1053,7 @@ window.MUSHAF_PAGES[31] = {
     ],
     [
       {
-        "text": "عَرَفَـٰتٍۢ"
+        "text": "عَرَفَـٰتٍ"
       },
       {
         "text": "فَٱذْكُرُوا۟"
@@ -1158,10 +1158,10 @@ window.MUSHAF_PAGES[31] = {
         "text": "ٱللَّهَ"
       },
       {
-        "text": "غَفُورٌۭ"
+        "text": "غَفُورٌ"
       },
       {
-        "text": "رَّحِيمٌۭ"
+        "text": "رَّحِيمٌ"
       },
       {
         "text": "۝١٩٩",
@@ -1207,7 +1207,7 @@ window.MUSHAF_PAGES[31] = {
         "text": "أَشَدَّ"
       },
       {
-        "text": "ذِكْرًۭا",
+        "text": "ذِكْرًا",
         "id": "p31_w9",
         "ruleIds": [
           "p31_u_3_3"
@@ -1298,7 +1298,7 @@ window.MUSHAF_PAGES[31] = {
     ],
     [
       {
-        "text": "خَلَـٰقٍۢ",
+        "text": "خَلَـٰقٍ",
         "id": "p31_w5",
         "ruleIds": [
           "p31_u_1_2",
@@ -1357,7 +1357,7 @@ window.MUSHAF_PAGES[31] = {
     ],
     [
       {
-        "text": "حَسَنَةًۭ",
+        "text": "حَسَنَةً",
         "id": "p31_w30",
         "ruleIds": [
           "p31_u_7_3"
@@ -1381,7 +1381,7 @@ window.MUSHAF_PAGES[31] = {
         ]
       },
       {
-        "text": "حَسَنَةًۭ",
+        "text": "حَسَنَةً",
         "id": "p31_w32",
         "ruleIds": [
           "p31_u_7_4"
@@ -1419,7 +1419,7 @@ window.MUSHAF_PAGES[31] = {
         "text": "لَهُمْ"
       },
       {
-        "text": "نَصِيبٌۭ"
+        "text": "نَصِيبٌ"
       },
       {
         "text": "مِّمَّا"

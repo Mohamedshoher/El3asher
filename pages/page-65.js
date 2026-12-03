@@ -325,10 +325,10 @@ window.MUSHAF_PAGES[65] = {
       "id": "p65_u_7_1",
       "type": "usul",
       "usulGroupId": "p65_row_7",
-      "wordDisplay": "كَمَثَلِ رِيحٍۢ",
+      "wordDisplay": "كَمَثَلِ رِيحٍ",
       "ayah": "١١٧",
       "categoryLabel": "المدغم الكبير (للسوسي)",
-      "title": "المدغم الكبير (للسوسي) — كَمَثَلِ رِيحٍۢ",
+      "title": "المدغم الكبير (للسوسي) — كَمَثَلِ رِيحٍ",
       "readerBadge": "السوسي",
       "qariIds": [
         "abu_amr"
@@ -421,10 +421,10 @@ window.MUSHAF_PAGES[65] = {
       "id": "p65_u_9_2",
       "type": "usul",
       "usulGroupId": "p65_row_9",
-      "wordDisplay": "خَبَالًۭا وَدُّوا۟",
+      "wordDisplay": "خَبَالًا وَدُّوا۟",
       "ayah": "١١٨",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — خَبَالًۭا وَدُّوا۟",
+      "title": "ترك الغنة (لخلف) — خَبَالًا وَدُّوا۟",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -436,10 +436,10 @@ window.MUSHAF_PAGES[65] = {
       "id": "p65_u_9_3",
       "type": "usul",
       "usulGroupId": "p65_row_9",
-      "wordDisplay": "سَيِّئَةٌۭ يَفْرَحُوا۟",
+      "wordDisplay": "سَيِّئَةٌ يَفْرَحُوا۟",
       "ayah": "١٢٠",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — سَيِّئَةٌۭ يَفْرَحُوا۟",
+      "title": "ترك الغنة (لخلف) — سَيِّئَةٌ يَفْرَحُوا۟",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -636,7 +636,7 @@ window.MUSHAF_PAGES[65] = {
       "category": "المدغم الكبير (للسوسي)",
       "entries": [
         {
-          "label": "كَمَثَلِ رِيحٍۢ",
+          "label": "كَمَثَلِ رِيحٍ",
           "ruleId": "p65_u_7_1",
           "targetTokenId": "p65_w16",
           "suffix": "."
@@ -684,13 +684,13 @@ window.MUSHAF_PAGES[65] = {
           "suffix": " ، "
         },
         {
-          "label": "خَبَالًۭا وَدُّوا۟",
+          "label": "خَبَالًا وَدُّوا۟",
           "ruleId": "p65_u_9_2",
           "targetTokenId": "p65_w23",
           "suffix": " ، "
         },
         {
-          "label": "سَيِّئَةٌۭ يَفْرَحُوا۟",
+          "label": "سَيِّئَةٌ يَفْرَحُوا۟",
           "ruleId": "p65_u_9_3",
           "targetTokenId": "p65_w25",
           "suffix": "."
@@ -819,7 +819,7 @@ window.MUSHAF_PAGES[65] = {
         "text": "ٱللَّهِ"
       },
       {
-        "text": "شَيْـًۭٔا",
+        "text": "شَيْـًٔا",
         "id": "p65_w12",
         "ruleIds": [
           "p65_u_5_1",
@@ -903,7 +903,7 @@ window.MUSHAF_PAGES[65] = {
         "pairWith": "p65_w17"
       },
       {
-        "text": "رِيحٍۢ",
+        "text": "رِيحٍ",
         "id": "p65_w17",
         "ruleIds": [
           "p65_u_7_1"
@@ -929,7 +929,7 @@ window.MUSHAF_PAGES[65] = {
         "text": "حَرْثَ"
       },
       {
-        "text": "قَوْمٍۢ"
+        "text": "قَوْمٍ"
       },
       {
         "text": "ظَلَمُوٓا۟",
@@ -1003,7 +1003,7 @@ window.MUSHAF_PAGES[65] = {
         "text": "تَتَّخِذُوا۟"
       },
       {
-        "text": "بِطَانَةًۭ"
+        "text": "بِطَانَةً"
       },
       {
         "text": "مِّن"
@@ -1022,7 +1022,7 @@ window.MUSHAF_PAGES[65] = {
         ]
       },
       {
-        "text": "خَبَالًۭا",
+        "text": "خَبَالًا",
         "id": "p65_w23",
         "ruleIds": [
           "p65_u_9_2"
@@ -1243,7 +1243,7 @@ window.MUSHAF_PAGES[65] = {
         "text": "تَمْسَسْكُمْ"
       },
       {
-        "text": "حَسَنَةٌۭ"
+        "text": "حَسَنَةٌ"
       },
       {
         "text": "تَسُؤْهُمْ",
@@ -1259,7 +1259,7 @@ window.MUSHAF_PAGES[65] = {
         "text": "تُصِبْكُمْ"
       },
       {
-        "text": "سَيِّئَةٌۭ",
+        "text": "سَيِّئَةٌ",
         "id": "p65_w25",
         "ruleIds": [
           "p65_u_9_3"
@@ -1344,7 +1344,7 @@ window.MUSHAF_PAGES[65] = {
         "text": "يَعْمَلُونَ"
       },
       {
-        "text": "مُحِيطٌۭ"
+        "text": "مُحِيطٌ"
       },
       {
         "text": "۝١٢٠",

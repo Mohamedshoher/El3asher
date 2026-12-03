@@ -278,10 +278,10 @@ window.MUSHAF_PAGES[76] = {
       "id": "p76_u_1_2",
       "type": "usul",
       "usulGroupId": "p76_row_1",
-      "wordDisplay": "خَيْرٌۭ",
+      "wordDisplay": "خَيْرٌ",
       "ayah": "١٩٨",
       "categoryLabel": "ترقيق الراءات (لورش)",
-      "title": "ترقيق الراءات (لورش) — خَيْرٌۭ",
+      "title": "ترقيق الراءات (لورش) — خَيْرٌ",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -593,7 +593,7 @@ window.MUSHAF_PAGES[76] = {
           "suffix": " ، "
         },
         {
-          "label": "خَيْرٌۭ",
+          "label": "خَيْرٌ",
           "ruleId": "p76_u_1_2",
           "targetTokenId": "p76_w8",
           "suffix": " ، "
@@ -843,7 +843,7 @@ window.MUSHAF_PAGES[76] = {
         "pairWith": "p76_w19"
       },
       {
-        "text": "عَـٰمِلٍۢ"
+        "text": "عَـٰمِلٍ"
       },
       {
         "text": "مِّنكُم"
@@ -884,7 +884,7 @@ window.MUSHAF_PAGES[76] = {
         "text": "مِّنۢ"
       },
       {
-        "text": "بَعْضٍۢ"
+        "text": "بَعْضٍ"
       },
       {
         "text": "ۖ",
@@ -965,7 +965,7 @@ window.MUSHAF_PAGES[76] = {
         "text": "وَلَأُدْخِلَنَّهُمْ"
       },
       {
-        "text": "جَنَّـٰتٍۢ"
+        "text": "جَنَّـٰتٍ"
       },
       {
         "text": "تَجْرِى"
@@ -986,7 +986,7 @@ window.MUSHAF_PAGES[76] = {
         ]
       },
       {
-        "text": "ثَوَابًۭا"
+        "text": "ثَوَابًا"
       },
       {
         "text": "مِّنْ"
@@ -1057,10 +1057,10 @@ window.MUSHAF_PAGES[76] = {
         "isAyahEnd": true
       },
       {
-        "text": "مَتَـٰعٌۭ"
+        "text": "مَتَـٰعٌ"
       },
       {
-        "text": "قَلِيلٌۭ"
+        "text": "قَلِيلٌ"
       }
     ],
     [
@@ -1119,7 +1119,7 @@ window.MUSHAF_PAGES[76] = {
         "text": "لَهُمْ"
       },
       {
-        "text": "جَنَّـٰتٌۭ"
+        "text": "جَنَّـٰتٌ"
       },
       {
         "text": "تَجْرِى"
@@ -1146,7 +1146,7 @@ window.MUSHAF_PAGES[76] = {
     ],
     [
       {
-        "text": "نُزُلًۭا"
+        "text": "نُزُلًا"
       },
       {
         "text": "مِّنْ"
@@ -1171,7 +1171,7 @@ window.MUSHAF_PAGES[76] = {
         "text": "ٱللَّهِ"
       },
       {
-        "text": "خَيْرٌۭ",
+        "text": "خَيْرٌ",
         "id": "p76_w8",
         "ruleIds": [
           "p76_u_1_2"
@@ -1269,7 +1269,7 @@ window.MUSHAF_PAGES[76] = {
         "text": "ٱللَّهِ"
       },
       {
-        "text": "ثَمَنًۭا"
+        "text": "ثَمَنًا"
       }
     ],
     [

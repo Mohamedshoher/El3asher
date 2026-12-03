@@ -933,7 +933,7 @@ window.MUSHAF_PAGES[6] = {
         "text": "إِنِّى"
       },
       {
-        "text": "جَاعِلٌۭ"
+        "text": "جَاعِلٌ"
       },
       {
         "text": "فِى"
@@ -942,7 +942,7 @@ window.MUSHAF_PAGES[6] = {
         "text": "ٱلْأَرْضِ"
       },
       {
-        "text": "خَلِيفَةًۭ",
+        "text": "خَلِيفَةً",
         "id": "p6_w16",
         "ruleIds": [
           "p6_u_3_1"
@@ -1483,7 +1483,7 @@ window.MUSHAF_PAGES[6] = {
         "text": "لِبَعْضٍ"
       },
       {
-        "text": "عَدُوٌّۭ",
+        "text": "عَدُوٌّ",
         "id": "p6_w35",
         "ruleIds": [
           "p6_u_7_2"
@@ -1509,7 +1509,7 @@ window.MUSHAF_PAGES[6] = {
         "text": "ٱلْأَرْضِ"
       },
       {
-        "text": "مُسْتَقَرٌّۭ",
+        "text": "مُسْتَقَرٌّ",
         "id": "p6_w37",
         "ruleIds": [
           "p6_u_7_3"
@@ -1528,7 +1528,7 @@ window.MUSHAF_PAGES[6] = {
         "text": "إِلَىٰ"
       },
       {
-        "text": "حِينٍۢ"
+        "text": "حِينٍ"
       },
       {
         "text": "۝٣٦",
@@ -1575,7 +1575,7 @@ window.MUSHAF_PAGES[6] = {
         "farshBadge": "٣٧"
       },
       {
-        "text": "كَلِمَـٰتٍۢ",
+        "text": "كَلِمَـٰتٍ",
         "id": "p6_w8",
         "ruleIds": [
           "p6_fatalaqqa"

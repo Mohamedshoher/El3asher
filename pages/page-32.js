@@ -137,15 +137,15 @@ window.MUSHAF_PAGES[32] = {
       "id": "p32_raufun_32",
       "type": "farsh",
       "farshNumber": "٢٠٧",
-      "wordDisplay": "رَءُوفٌۢ",
+      "wordDisplay": "رَءُوفٌ",
       "ayah": "٢٠٧",
       "categoryLabel": "فرش الحروف",
-      "title": "رَءُوفٌۢ (فرش ٢٠٧)",
+      "title": "رَءُوفٌ (فرش ٢٠٧)",
       "readingsCount": "فيها قراءتان",
       "readings": [
         {
           "num": "١",
-          "text": "رَءُوفٌۢ",
+          "text": "رَءُوفٌ",
           "colorClass": "reading-green",
           "readers": "نافع ، ابن كثير ، ابن عامر ، حفص ، أبو جعفر",
           "qariIds": [
@@ -160,7 +160,7 @@ window.MUSHAF_PAGES[32] = {
         },
         {
           "num": "٢",
-          "text": "رَؤُفٌۢ",
+          "text": "رَؤُفٌ",
           "colorClass": "reading-blue",
           "readers": "أبو عمرو ، شعبة ، حمزة ، الكسائي ، يعقوب ، خلف",
           "qariIds": [
@@ -470,10 +470,10 @@ window.MUSHAF_PAGES[32] = {
       "id": "p32_u_2_1",
       "type": "usul",
       "usulGroupId": "p32_row_2",
-      "wordDisplay": "رَءُوفٌۢ",
+      "wordDisplay": "رَءُوفٌ",
       "ayah": "٢٠٧",
       "categoryLabel": "مدّ البدل (لورش)",
-      "title": "مدّ البدل (لورش) — رَءُوفٌۢ",
+      "title": "مدّ البدل (لورش) — رَءُوفٌ",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -812,7 +812,7 @@ window.MUSHAF_PAGES[32] = {
     {
       "ruleId": "p32_raufun_32",
       "number": "٢٠٧",
-      "word": "رَءُوفٌۢ",
+      "word": "رَءُوفٌ",
       "shahidRef": "3",
       "targetTokenId": "p32_w3"
     },
@@ -869,7 +869,7 @@ window.MUSHAF_PAGES[32] = {
       "category": "مدّ البدل (لورش)",
       "entries": [
         {
-          "label": "رَءُوفٌۢ",
+          "label": "رَءُوفٌ",
           "ruleId": "p32_u_2_1",
           "targetTokenId": "p32_w3",
           "suffix": " ، "
@@ -1184,10 +1184,10 @@ window.MUSHAF_PAGES[32] = {
         "text": "فِىٓ"
       },
       {
-        "text": "أَيَّامٍۢ"
+        "text": "أَيَّامٍ"
       },
       {
-        "text": "مَّعْدُودَٰتٍۢ"
+        "text": "مَّعْدُودَٰتٍ"
       },
       {
         "text": "ۚ",
@@ -1603,7 +1603,7 @@ window.MUSHAF_PAGES[32] = {
         "farshBadge": "٢٠٨"
       },
       {
-        "text": "كَآفَّةًۭ",
+        "text": "كَآفَّةً",
         "id": "p32_w29",
         "ruleIds": [
           "p32_u_6_3"
@@ -1645,10 +1645,10 @@ window.MUSHAF_PAGES[32] = {
         "text": "لَكُمْ"
       },
       {
-        "text": "عَدُوٌّۭ"
+        "text": "عَدُوٌّ"
       },
       {
-        "text": "مُّبِينٌۭ"
+        "text": "مُّبِينٌ"
       },
       {
         "text": "۝٢٠٨",
@@ -1735,7 +1735,7 @@ window.MUSHAF_PAGES[32] = {
         "text": "فِى"
       },
       {
-        "text": "ظُلَلٍۢ"
+        "text": "ظُلَلٍ"
       },
       {
         "text": "مِّنَ"

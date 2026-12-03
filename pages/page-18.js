@@ -1001,7 +1001,7 @@ window.MUSHAF_PAGES[18] = {
         "text": "عَلَىٰ"
       },
       {
-        "text": "شَىْءٍۢ",
+        "text": "شَىْءٍ",
         "id": "p18_w14",
         "ruleIds": [
           "p18_u_6_1",
@@ -1036,7 +1036,7 @@ window.MUSHAF_PAGES[18] = {
         "text": "عَلَىٰ"
       },
       {
-        "text": "شَىْءٍۢ",
+        "text": "شَىْءٍ",
         "id": "p18_w15",
         "ruleIds": [
           "p18_u_6_1",
@@ -1275,7 +1275,7 @@ window.MUSHAF_PAGES[18] = {
         ]
       },
       {
-        "text": "خِزْىٌۭ",
+        "text": "خِزْىٌ",
         "id": "p18_w37",
         "ruleIds": [
           "p18_u_10_5"
@@ -1307,7 +1307,7 @@ window.MUSHAF_PAGES[18] = {
         "text": "عَذَابٌ"
       },
       {
-        "text": "عَظِيمٌۭ"
+        "text": "عَظِيمٌ"
       },
       {
         "text": "۝١١٤",
@@ -1357,7 +1357,7 @@ window.MUSHAF_PAGES[18] = {
         "text": "وَٰسِعٌ"
       },
       {
-        "text": "عَلِيمٌۭ"
+        "text": "عَلِيمٌ"
       },
       {
         "text": "۝١١٥",
@@ -1387,7 +1387,7 @@ window.MUSHAF_PAGES[18] = {
         "text": "ٱللَّهُ"
       },
       {
-        "text": "وَلَدًۭا"
+        "text": "وَلَدًا"
       },
       {
         "text": "ۗ",
@@ -1429,7 +1429,7 @@ window.MUSHAF_PAGES[18] = {
         "isStopMark": true
       },
       {
-        "text": "كُلٌّۭ"
+        "text": "كُلٌّ"
       },
       {
         "text": "لَّهُۥ"
@@ -1471,7 +1471,7 @@ window.MUSHAF_PAGES[18] = {
         ]
       },
       {
-        "text": "أَمْرًۭا"
+        "text": "أَمْرًا"
       },
       {
         "text": "فَإِنَّمَا"
@@ -1541,7 +1541,7 @@ window.MUSHAF_PAGES[18] = {
         ]
       },
       {
-        "text": "ءَايَةٌۭ",
+        "text": "ءَايَةٌ",
         "id": "p18_w12",
         "ruleIds": [
           "p18_u_5_2",
@@ -1615,7 +1615,7 @@ window.MUSHAF_PAGES[18] = {
         ]
       },
       {
-        "text": "لِقَوْمٍۢ",
+        "text": "لِقَوْمٍ",
         "id": "p18_w39",
         "ruleIds": [
           "p18_u_10_6"
@@ -1646,7 +1646,7 @@ window.MUSHAF_PAGES[18] = {
         "text": "بِٱلْحَقِّ"
       },
       {
-        "text": "بَشِيرًۭا",
+        "text": "بَشِيرًا",
         "id": "p18_w9",
         "ruleIds": [
           "p18_u_3_2",
@@ -1655,7 +1655,7 @@ window.MUSHAF_PAGES[18] = {
         "pairWith": "p18_w10"
       },
       {
-        "text": "وَنَذِيرًۭا",
+        "text": "وَنَذِيرًا",
         "id": "p18_w10",
         "ruleIds": [
           "p18_u_3_3",

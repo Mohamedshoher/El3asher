@@ -399,10 +399,10 @@ window.MUSHAF_PAGES[45] = {
       "id": "p45_u_2_3",
       "type": "usul",
       "usulGroupId": "p45_row_2",
-      "wordDisplay": "خَيْرًۭا",
+      "wordDisplay": "خَيْرًا",
       "ayah": "٢٦٩",
       "categoryLabel": "ترقيق الراءات (لورش)",
-      "title": "ترقيق الراءات (لورش) — خَيْرًۭا",
+      "title": "ترقيق الراءات (لورش) — خَيْرًا",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -414,10 +414,10 @@ window.MUSHAF_PAGES[45] = {
       "id": "p45_u_2_4",
       "type": "usul",
       "usulGroupId": "p45_row_2",
-      "wordDisplay": "كَثِيرًۭا",
+      "wordDisplay": "كَثِيرًا",
       "ayah": "٢٦٩",
       "categoryLabel": "ترقيق الراءات (لورش)",
-      "title": "ترقيق الراءات (لورش) — كَثِيرًۭا",
+      "title": "ترقيق الراءات (لورش) — كَثِيرًا",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -600,10 +600,10 @@ window.MUSHAF_PAGES[45] = {
       "id": "p45_u_7_2",
       "type": "usul",
       "usulGroupId": "p45_row_7",
-      "wordDisplay": "نَّخِيلٍۢ وَأَعْنَـٰبٍۢ",
+      "wordDisplay": "نَّخِيلٍ وَأَعْنَـٰبٍ",
       "ayah": "٢٦٦",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — نَّخِيلٍۢ وَأَعْنَـٰبٍۢ",
+      "title": "ترك الغنة (لخلف) — نَّخِيلٍ وَأَعْنَـٰبٍ",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -615,10 +615,10 @@ window.MUSHAF_PAGES[45] = {
       "id": "p45_u_7_3",
       "type": "usul",
       "usulGroupId": "p45_row_7",
-      "wordDisplay": "وَفَضْلًۭا وَٱللَّهُ",
+      "wordDisplay": "وَفَضْلًا وَٱللَّهُ",
       "ayah": "٢٦٨",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — وَفَضْلًۭا وَٱللَّهُ",
+      "title": "ترك الغنة (لخلف) — وَفَضْلًا وَٱللَّهُ",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -660,10 +660,10 @@ window.MUSHAF_PAGES[45] = {
       "id": "p45_u_7_6",
       "type": "usul",
       "usulGroupId": "p45_row_7",
-      "wordDisplay": "كَثِيرًۭا وَمَا",
+      "wordDisplay": "كَثِيرًا وَمَا",
       "ayah": "٢٦٩",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — كَثِيرًۭا وَمَا",
+      "title": "ترك الغنة (لخلف) — كَثِيرًا وَمَا",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -817,13 +817,13 @@ window.MUSHAF_PAGES[45] = {
           "suffix": " ، "
         },
         {
-          "label": "خَيْرًۭا",
+          "label": "خَيْرًا",
           "ruleId": "p45_u_2_3",
           "targetTokenId": "p45_w15",
           "suffix": " ، "
         },
         {
-          "label": "كَثِيرًۭا",
+          "label": "كَثِيرًا",
           "ruleId": "p45_u_2_4",
           "targetTokenId": "p45_w16",
           "suffix": "."
@@ -925,13 +925,13 @@ window.MUSHAF_PAGES[45] = {
           "suffix": " ، "
         },
         {
-          "label": "نَّخِيلٍۢ وَأَعْنَـٰبٍۢ",
+          "label": "نَّخِيلٍ وَأَعْنَـٰبٍ",
           "ruleId": "p45_u_7_2",
           "targetTokenId": "p45_w27",
           "suffix": " ، "
         },
         {
-          "label": "وَفَضْلًۭا وَٱللَّهُ",
+          "label": "وَفَضْلًا وَٱللَّهُ",
           "ruleId": "p45_u_7_3",
           "targetTokenId": "p45_w29",
           "suffix": " ، "
@@ -949,7 +949,7 @@ window.MUSHAF_PAGES[45] = {
           "suffix": " ، "
         },
         {
-          "label": "كَثِيرًۭا وَمَا",
+          "label": "كَثِيرًا وَمَا",
           "ruleId": "p45_u_7_6",
           "targetTokenId": "p45_w16",
           "suffix": "."
@@ -1126,7 +1126,7 @@ window.MUSHAF_PAGES[45] = {
     ],
     [
       {
-        "text": "وَتَثْبِيتًۭا"
+        "text": "وَتَثْبِيتًا"
       },
       {
         "text": "مِّنْ"
@@ -1152,7 +1152,7 @@ window.MUSHAF_PAGES[45] = {
         "text": "أَصَابَهَا"
       },
       {
-        "text": "وَابِلٌۭ"
+        "text": "وَابِلٌ"
       }
     ],
     [
@@ -1184,10 +1184,10 @@ window.MUSHAF_PAGES[45] = {
         "text": "يُصِبْهَا"
       },
       {
-        "text": "وَابِلٌۭ"
+        "text": "وَابِلٌ"
       },
       {
-        "text": "فَطَلٌّۭ",
+        "text": "فَطَلٌّ",
         "id": "p45_w25",
         "ruleIds": [
           "p45_u_7_1"
@@ -1243,13 +1243,13 @@ window.MUSHAF_PAGES[45] = {
         "text": "لَهُۥ"
       },
       {
-        "text": "جَنَّةٌۭ"
+        "text": "جَنَّةٌ"
       },
       {
         "text": "مِّن"
       },
       {
-        "text": "نَّخِيلٍۢ",
+        "text": "نَّخِيلٍ",
         "id": "p45_w27",
         "ruleIds": [
           "p45_u_7_2"
@@ -1257,7 +1257,7 @@ window.MUSHAF_PAGES[45] = {
         "pairWith": "p45_w28"
       },
       {
-        "text": "وَأَعْنَابٍۢ",
+        "text": "وَأَعْنَابٍ",
         "id": "p45_w28",
         "ruleIds": [
           "p45_u_7_2"
@@ -1313,7 +1313,7 @@ window.MUSHAF_PAGES[45] = {
         "text": "وَلَهُۥ"
       },
       {
-        "text": "ذُرِّيَّةٌۭ"
+        "text": "ذُرِّيَّةٌ"
       },
       {
         "text": "ضُعَفَآءُ"
@@ -1324,7 +1324,7 @@ window.MUSHAF_PAGES[45] = {
         "text": "فَأَصَابَهَآ"
       },
       {
-        "text": "إِعْصَارٌۭ"
+        "text": "إِعْصَارٌ"
       },
       {
         "text": "فِيهِ",
@@ -1334,7 +1334,7 @@ window.MUSHAF_PAGES[45] = {
         ]
       },
       {
-        "text": "نَارٌۭ"
+        "text": "نَارٌ"
       },
       {
         "text": "فَٱحْتَرَقَتْ"
@@ -1552,7 +1552,7 @@ window.MUSHAF_PAGES[45] = {
         "text": "يَعِدُكُم"
       },
       {
-        "text": "مَّغْفِرَةًۭ",
+        "text": "مَّغْفِرَةً",
         "id": "p45_w14",
         "ruleIds": [
           "p45_u_2_2"
@@ -1566,7 +1566,7 @@ window.MUSHAF_PAGES[45] = {
         ]
       },
       {
-        "text": "وَفَضْلًۭا",
+        "text": "وَفَضْلًا",
         "id": "p45_w29",
         "ruleIds": [
           "p45_u_7_3"
@@ -1589,7 +1589,7 @@ window.MUSHAF_PAGES[45] = {
         "text": "وَٰسِعٌ"
       },
       {
-        "text": "عَلِيمٌۭ"
+        "text": "عَلِيمٌ"
       },
       {
         "text": "۝٢٦٨",
@@ -1665,14 +1665,14 @@ window.MUSHAF_PAGES[45] = {
         ]
       },
       {
-        "text": "خَيْرًۭا",
+        "text": "خَيْرًا",
         "id": "p45_w15",
         "ruleIds": [
           "p45_u_2_3"
         ]
       },
       {
-        "text": "كَثِيرًۭا",
+        "text": "كَثِيرًا",
         "id": "p45_w16",
         "ruleIds": [
           "p45_u_2_4",

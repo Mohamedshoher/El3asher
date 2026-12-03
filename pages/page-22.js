@@ -1132,7 +1132,7 @@ window.MUSHAF_PAGES[22] = {
         "pairWith": "p22_w27"
       },
       {
-        "text": "صِرَٰطٍۢ",
+        "text": "صِرَٰطٍ",
         "id": "p22_w3",
         "ruleIds": [
           "p22_siratin"
@@ -1142,7 +1142,7 @@ window.MUSHAF_PAGES[22] = {
     ],
     [
       {
-        "text": "مُّسْتَقِيمٍۢ"
+        "text": "مُّسْتَقِيمٍ"
       },
       {
         "text": "۝١٤٢",
@@ -1155,7 +1155,7 @@ window.MUSHAF_PAGES[22] = {
         "text": "جَعَلْنَـٰكُمْ"
       },
       {
-        "text": "أُمَّةًۭ",
+        "text": "أُمَّةً",
         "id": "p22_w30",
         "ruleIds": [
           "p22_u_7_2"
@@ -1163,7 +1163,7 @@ window.MUSHAF_PAGES[22] = {
         "pairWith": "p22_w31"
       },
       {
-        "text": "وَسَطًۭا",
+        "text": "وَسَطًا",
         "id": "p22_w31",
         "ruleIds": [
           "p22_u_7_2"
@@ -1198,7 +1198,7 @@ window.MUSHAF_PAGES[22] = {
         "text": "عَلَيْكُمْ"
       },
       {
-        "text": "شَهِيدًۭا",
+        "text": "شَهِيدًا",
         "id": "p22_w32",
         "ruleIds": [
           "p22_u_7_3"
@@ -1373,7 +1373,7 @@ window.MUSHAF_PAGES[22] = {
     ],
     [
       {
-        "text": "لَرَءُوفٌۭ",
+        "text": "لَرَءُوفٌ",
         "id": "p22_w4",
         "ruleIds": [
           "p22_larawwuf",
@@ -1382,7 +1382,7 @@ window.MUSHAF_PAGES[22] = {
         "farshBadge": "١٤٣"
       },
       {
-        "text": "رَّحِيمٌۭ"
+        "text": "رَّحِيمٌ"
       },
       {
         "text": "۝١٤٣",
@@ -1425,7 +1425,7 @@ window.MUSHAF_PAGES[22] = {
         "pairWith": "p22_w24"
       },
       {
-        "text": "قِبْلَةًۭ",
+        "text": "قِبْلَةً",
         "id": "p22_w24",
         "ruleIds": [
           "p22_u_5_2"
@@ -1591,7 +1591,7 @@ window.MUSHAF_PAGES[22] = {
     ],
     [
       {
-        "text": "ءَايَةٍۢ",
+        "text": "ءَايَةٍ",
         "id": "p22_w12",
         "ruleIds": [
           "p22_u_3_4"
@@ -1617,7 +1617,7 @@ window.MUSHAF_PAGES[22] = {
         "text": "أَنتَ"
       },
       {
-        "text": "بِتَابِعٍۢ"
+        "text": "بِتَابِعٍ"
       },
       {
         "text": "قِبْلَتَهُمْ"
@@ -1635,13 +1635,13 @@ window.MUSHAF_PAGES[22] = {
     ],
     [
       {
-        "text": "بِتَابِعٍۢ"
+        "text": "بِتَابِعٍ"
       },
       {
         "text": "قِبْلَةَ"
       },
       {
-        "text": "بَعْضٍۢ",
+        "text": "بَعْضٍ",
         "id": "p22_w37",
         "ruleIds": [
           "p22_u_7_6"
@@ -1698,7 +1698,7 @@ window.MUSHAF_PAGES[22] = {
         "text": "إِنَّكَ"
       },
       {
-        "text": "إِذًۭا"
+        "text": "إِذًا"
       },
       {
         "text": "لَّمِنَ"

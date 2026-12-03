@@ -144,15 +144,15 @@ window.MUSHAF_PAGES[47] = {
       "id": "p47_usratin",
       "type": "farsh",
       "farshNumber": "٢٨٠",
-      "wordDisplay": "عُسْرَةٍۢ",
+      "wordDisplay": "عُسْرَةٍ",
       "ayah": "٢٨٠",
       "categoryLabel": "فرش الحروف",
-      "title": "عُسْرَةٍۢ (فرش ٢٨٠)",
+      "title": "عُسْرَةٍ (فرش ٢٨٠)",
       "readingsCount": "فيها قراءتان",
       "readings": [
         {
           "num": "١",
-          "text": "عُسْرَةٍۢ",
+          "text": "عُسْرَةٍ",
           "colorClass": "reading-green",
           "readers": "جميع القراء عدا أبي جعفر",
           "qariIds": [
@@ -204,15 +204,15 @@ window.MUSHAF_PAGES[47] = {
       "id": "p47_maysaratin",
       "type": "farsh",
       "farshNumber": "٢٨٠",
-      "wordDisplay": "مَيْسَرَةٍۢ",
+      "wordDisplay": "مَيْسَرَةٍ",
       "ayah": "٢٨٠",
       "categoryLabel": "فرش الحروف",
-      "title": "مَيْسَرَةٍۢ (فرش ٢٨٠)",
+      "title": "مَيْسَرَةٍ (فرش ٢٨٠)",
       "readingsCount": "فيها قراءتان",
       "readings": [
         {
           "num": "١",
-          "text": "مَيْسَرَةٍۢ",
+          "text": "مَيْسَرَةٍ",
           "colorClass": "reading-green",
           "readers": "جميع القراء عدا نافع",
           "qariIds": [
@@ -324,15 +324,15 @@ window.MUSHAF_PAGES[47] = {
       "id": "p47_turjauna_47",
       "type": "farsh",
       "farshNumber": "٢٨١",
-      "wordDisplay": "يَوْمًۭا تُرْجَعُونَ",
+      "wordDisplay": "يَوْمًا تُرْجَعُونَ",
       "ayah": "٢٨١",
       "categoryLabel": "فرش الحروف",
-      "title": "يَوْمًۭا تُرْجَعُونَ (فرش ٢٨١)",
+      "title": "يَوْمًا تُرْجَعُونَ (فرش ٢٨١)",
       "readingsCount": "فيها قراءتان",
       "readings": [
         {
           "num": "١",
-          "text": "يَوْمًۭا تُرْجَعُونَ",
+          "text": "يَوْمًا تُرْجَعُونَ",
           "colorClass": "reading-green",
           "readers": "نافع ، ابن كثير ، ابن عامر ، عاصم ، حمزة ، الكسائي ، أبو جعفر ، خلف",
           "qariIds": [
@@ -351,7 +351,7 @@ window.MUSHAF_PAGES[47] = {
         },
         {
           "num": "٢",
-          "text": "يَوْمًۭا تَرْجِعُونَ",
+          "text": "يَوْمًا تَرْجِعُونَ",
           "colorClass": "reading-blue",
           "readers": "أبو عمرو ، يعقوب",
           "qariIds": [
@@ -399,10 +399,10 @@ window.MUSHAF_PAGES[47] = {
       "id": "p47_u_2_1",
       "type": "usul",
       "usulGroupId": "p47_row_2",
-      "wordDisplay": "مَيْسَرَةٍۢ",
+      "wordDisplay": "مَيْسَرَةٍ",
       "ayah": "٢٨٠",
       "categoryLabel": "ترقيق الراءات (لورش)",
-      "title": "ترقيق الراءات (لورش) — مَيْسَرَةٍۢ",
+      "title": "ترقيق الراءات (لورش) — مَيْسَرَةٍ",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -414,10 +414,10 @@ window.MUSHAF_PAGES[47] = {
       "id": "p47_u_2_2",
       "type": "usul",
       "usulGroupId": "p47_row_2",
-      "wordDisplay": "خَيْرٌۭ",
+      "wordDisplay": "خَيْرٌ",
       "ayah": "٢٨٠",
       "categoryLabel": "ترقيق الراءات (لورش)",
-      "title": "ترقيق الراءات (لورش) — خَيْرٌۭ",
+      "title": "ترقيق الراءات (لورش) — خَيْرٌ",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -628,10 +628,10 @@ window.MUSHAF_PAGES[47] = {
       "id": "p47_u_5_7",
       "type": "usul",
       "usulGroupId": "p47_row_5",
-      "wordDisplay": "مَيْسَرَةٍۢ",
+      "wordDisplay": "مَيْسَرَةٍ",
       "ayah": "٢٨٠",
       "categoryLabel": "الممال والمقلل",
-      "title": "الممال والمقلل — مَيْسَرَةٍۢ",
+      "title": "الممال والمقلل — مَيْسَرَةٍ",
       "readerBadge": "الكسائي",
       "qariIds": [
         "kisai"
@@ -643,10 +643,10 @@ window.MUSHAF_PAGES[47] = {
       "id": "p47_u_5_8",
       "type": "usul",
       "usulGroupId": "p47_row_5",
-      "wordDisplay": "عُسْرَةٍۢ",
+      "wordDisplay": "عُسْرَةٍ",
       "ayah": "٢٨٠",
       "categoryLabel": "الممال والمقلل",
-      "title": "الممال والمقلل — عُسْرَةٍۢ",
+      "title": "الممال والمقلل — عُسْرَةٍ",
       "readerBadge": "الكسائي",
       "qariIds": [
         "kisai"
@@ -709,10 +709,10 @@ window.MUSHAF_PAGES[47] = {
       "id": "p47_u_7_1",
       "type": "usul",
       "usulGroupId": "p47_row_7",
-      "wordDisplay": "مَيْسَرَةٍۢ وَأَن",
+      "wordDisplay": "مَيْسَرَةٍ وَأَن",
       "ayah": "٢٨٠",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — مَيْسَرَةٍۢ وَأَن",
+      "title": "ترك الغنة (لخلف) — مَيْسَرَةٍ وَأَن",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -771,14 +771,14 @@ window.MUSHAF_PAGES[47] = {
     {
       "ruleId": "p47_usratin",
       "number": "٢٨٠",
-      "word": "عُسْرَةٍۢ",
+      "word": "عُسْرَةٍ",
       "shahidRef": "3",
       "targetTokenId": "p47_w5"
     },
     {
       "ruleId": "p47_maysaratin",
       "number": "٢٨٠",
-      "word": "مَيْسَرَةٍۢ",
+      "word": "مَيْسَرَةٍ",
       "shahidRef": "4",
       "targetTokenId": "p47_w6"
     },
@@ -792,7 +792,7 @@ window.MUSHAF_PAGES[47] = {
     {
       "ruleId": "p47_turjauna_47",
       "number": "٢٨١",
-      "word": "يَوْمًۭا تُرْجَعُونَ",
+      "word": "يَوْمًا تُرْجَعُونَ",
       "shahidRef": "6",
       "targetTokenId": "p47_w9"
     }
@@ -815,13 +815,13 @@ window.MUSHAF_PAGES[47] = {
       "category": "ترقيق الراءات (لورش)",
       "entries": [
         {
-          "label": "مَيْسَرَةٍۢ",
+          "label": "مَيْسَرَةٍ",
           "ruleId": "p47_u_2_1",
           "targetTokenId": "p47_w6",
           "suffix": " ، "
         },
         {
-          "label": "خَيْرٌۭ",
+          "label": "خَيْرٌ",
           "ruleId": "p47_u_2_2",
           "targetTokenId": "p47_w12",
           "suffix": "."
@@ -917,13 +917,13 @@ window.MUSHAF_PAGES[47] = {
           "suffix": " / "
         },
         {
-          "label": "مَيْسَرَةٍۢ",
+          "label": "مَيْسَرَةٍ",
           "ruleId": "p47_u_5_7",
           "targetTokenId": "p47_w6",
           "suffix": " / "
         },
         {
-          "label": "عُسْرَةٍۢ",
+          "label": "عُسْرَةٍ",
           "ruleId": "p47_u_5_8",
           "targetTokenId": "p47_w5",
           "suffix": "."
@@ -959,7 +959,7 @@ window.MUSHAF_PAGES[47] = {
       "category": "ترك الغنة (لخلف)",
       "entries": [
         {
-          "label": "مَيْسَرَةٍۢ وَأَن",
+          "label": "مَيْسَرَةٍ وَأَن",
           "ruleId": "p47_u_7_1",
           "targetTokenId": "p47_w6",
           "suffix": "."
@@ -1240,7 +1240,7 @@ window.MUSHAF_PAGES[47] = {
         ]
       },
       {
-        "text": "مَوْعِظَةٌۭ"
+        "text": "مَوْعِظَةٌ"
       }
     ],
     [
@@ -1548,7 +1548,7 @@ window.MUSHAF_PAGES[47] = {
         "farshBadge": "٢٧٩"
       },
       {
-        "text": "بِحَرْبٍۢ"
+        "text": "بِحَرْبٍ"
       },
       {
         "text": "مِّنَ"
@@ -1621,7 +1621,7 @@ window.MUSHAF_PAGES[47] = {
         "text": "ذُو"
       },
       {
-        "text": "عُسْرَةٍۢ",
+        "text": "عُسْرَةٍ",
         "id": "p47_w5",
         "ruleIds": [
           "p47_usratin",
@@ -1636,7 +1636,7 @@ window.MUSHAF_PAGES[47] = {
         "text": "إِلَىٰ"
       },
       {
-        "text": "مَيْسَرَةٍۢ",
+        "text": "مَيْسَرَةٍ",
         "id": "p47_w6",
         "ruleIds": [
           "p47_maysaratin",
@@ -1670,7 +1670,7 @@ window.MUSHAF_PAGES[47] = {
         "pairWith": "p47_w7"
       },
       {
-        "text": "خَيْرٌۭ",
+        "text": "خَيْرٌ",
         "id": "p47_w12",
         "ruleIds": [
           "p47_u_2_2"
@@ -1702,7 +1702,7 @@ window.MUSHAF_PAGES[47] = {
         "text": "وَٱتَّقُوا۟"
       },
       {
-        "text": "يَوْمًۭا",
+        "text": "يَوْمًا",
         "id": "p47_w9",
         "ruleIds": [
           "p47_turjauna_47"
@@ -1752,7 +1752,7 @@ window.MUSHAF_PAGES[47] = {
         "text": "كُلُّ"
       },
       {
-        "text": "نَفْسٍۢ"
+        "text": "نَفْسٍ"
       },
       {
         "text": "مَّا"

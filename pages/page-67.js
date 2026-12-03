@@ -75,15 +75,15 @@ window.MUSHAF_PAGES[67] = {
       "id": "p67_qarhun",
       "type": "farsh",
       "farshNumber": "١٤٠",
-      "wordDisplay": "قَرْحٌۭ (معًا)",
+      "wordDisplay": "قَرْحٌ (معًا)",
       "ayah": "١٤٠",
       "categoryLabel": "فرش الحروف",
-      "title": "قَرْحٌۭ (معًا) (فرش ١٤٠)",
+      "title": "قَرْحٌ (معًا) (فرش ١٤٠)",
       "readingsCount": "فيها قراءتان",
       "readings": [
         {
           "num": "١",
-          "text": "قَرْحٌۭ",
+          "text": "قَرْحٌ",
           "colorClass": "reading-green",
           "readers": "نافع ، ابن كثير ، أبو عمرو ، ابن عامر ، حفص ، أبو جعفر ، يعقوب",
           "qariIds": [
@@ -136,10 +136,10 @@ window.MUSHAF_PAGES[67] = {
       "id": "p67_u_1_1",
       "type": "usul",
       "usulGroupId": "p67_row_1",
-      "wordDisplay": "مَّغْفِرَةٍۢ / مَّغْفِرَةٌۭ",
+      "wordDisplay": "مَّغْفِرَةٍ / مَّغْفِرَةٌ",
       "ayah": "١٣٣ و ١٣٦",
       "categoryLabel": "ترقيق الراءات (لورش)",
-      "title": "ترقيق الراءات (لورش) — مَّغْفِرَةٍۢ / مَّغْفِرَةٌۭ",
+      "title": "ترقيق الراءات (لورش) — مَّغْفِرَةٍ / مَّغْفِرَةٌ",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -271,10 +271,10 @@ window.MUSHAF_PAGES[67] = {
       "id": "p67_u_4_4",
       "type": "usul",
       "usulGroupId": "p67_row_4",
-      "wordDisplay": "وَهُدًۭى",
+      "wordDisplay": "وَهُدًى",
       "ayah": "١٣٨",
       "categoryLabel": "الممال والمقلل",
-      "title": "الممال والمقلل — وَهُدًۭى",
+      "title": "الممال والمقلل — وَهُدًى",
       "readerBadge": "حمزة، الكسائي، خلف، ورش",
       "qariIds": [
         "hamza",
@@ -322,10 +322,10 @@ window.MUSHAF_PAGES[67] = {
       "id": "p67_u_6_2",
       "type": "usul",
       "usulGroupId": "p67_row_6",
-      "wordDisplay": "وَهُدًۭى وَمَوْعِظَةٌۭ",
+      "wordDisplay": "وَهُدًى وَمَوْعِظَةٌ",
       "ayah": "١٣٨",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — وَهُدًۭى وَمَوْعِظَةٌۭ",
+      "title": "ترك الغنة (لخلف) — وَهُدًى وَمَوْعِظَةٌ",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -393,7 +393,7 @@ window.MUSHAF_PAGES[67] = {
     {
       "ruleId": "p67_qarhun",
       "number": "١٤٠",
-      "word": "قَرْحٌۭ (معًا)",
+      "word": "قَرْحٌ (معًا)",
       "shahidRef": "2",
       "targetTokenId": "p67_w2"
     }
@@ -404,7 +404,7 @@ window.MUSHAF_PAGES[67] = {
       "category": "ترقيق الراءات (لورش)",
       "entries": [
         {
-          "label": "مَّغْفِرَةٍۢ / مَّغْفِرَةٌۭ",
+          "label": "مَّغْفِرَةٍ / مَّغْفِرَةٌ",
           "ruleId": "p67_u_1_1",
           "targetTokenId": "p67_w4",
           "suffix": " (معًا) ، "
@@ -476,7 +476,7 @@ window.MUSHAF_PAGES[67] = {
           "suffix": " / "
         },
         {
-          "label": "وَهُدًۭى",
+          "label": "وَهُدًى",
           "ruleId": "p67_u_4_4",
           "targetTokenId": "p67_w14",
           "suffix": "."
@@ -506,7 +506,7 @@ window.MUSHAF_PAGES[67] = {
           "suffix": " ، "
         },
         {
-          "label": "وَهُدًۭى وَمَوْعِظَةٌۭ",
+          "label": "وَهُدًى وَمَوْعِظَةٌ",
           "ruleId": "p67_u_6_2",
           "targetTokenId": "p67_w14",
           "suffix": " ، "
@@ -592,7 +592,7 @@ window.MUSHAF_PAGES[67] = {
         "text": "إِلَىٰ"
       },
       {
-        "text": "مَغْفِرَةٍۢ",
+        "text": "مَغْفِرَةٍ",
         "id": "p67_w4",
         "ruleIds": [
           "p67_u_1_1"
@@ -788,7 +788,7 @@ window.MUSHAF_PAGES[67] = {
         "text": "جَزَآؤُهُم"
       },
       {
-        "text": "مَّغْفِرَةٌۭ",
+        "text": "مَّغْفِرَةٌ",
         "id": "p67_w5",
         "ruleIds": [
           "p67_u_1_1"
@@ -803,7 +803,7 @@ window.MUSHAF_PAGES[67] = {
         "text": "رَّبِّهِمْ"
       },
       {
-        "text": "وَجَنَّـٰتٌۭ"
+        "text": "وَجَنَّـٰتٌ"
       },
       {
         "text": "تَجْرِى"
@@ -855,7 +855,7 @@ window.MUSHAF_PAGES[67] = {
         "text": "قَبْلِكُمْ"
       },
       {
-        "text": "سُنَنٌۭ"
+        "text": "سُنَنٌ"
       }
     ],
     [
@@ -897,7 +897,7 @@ window.MUSHAF_PAGES[67] = {
         "text": "هَـٰذَا"
       },
       {
-        "text": "بَيَانٌۭ"
+        "text": "بَيَانٌ"
       },
       {
         "text": "لِّلنَّاسِ",
@@ -907,7 +907,7 @@ window.MUSHAF_PAGES[67] = {
         ]
       },
       {
-        "text": "وَهُدًۭى",
+        "text": "وَهُدًى",
         "id": "p67_w14",
         "ruleIds": [
           "p67_u_4_4",
@@ -916,7 +916,7 @@ window.MUSHAF_PAGES[67] = {
         "pairWith": "p67_w17"
       },
       {
-        "text": "وَمَوْعِظَةٌۭ",
+        "text": "وَمَوْعِظَةٌ",
         "id": "p67_w17",
         "ruleIds": [
           "p67_u_6_2"
@@ -987,7 +987,7 @@ window.MUSHAF_PAGES[67] = {
         "pairWith": "p67_w18"
       },
       {
-        "text": "قَرْحٌۭ",
+        "text": "قَرْحٌ",
         "id": "p67_w2",
         "ruleIds": [
           "p67_qarhun"
@@ -1004,7 +1004,7 @@ window.MUSHAF_PAGES[67] = {
         "text": "ٱلْقَوْمَ"
       },
       {
-        "text": "قَرْحٌۭ",
+        "text": "قَرْحٌ",
         "id": "p67_w3",
         "ruleIds": [
           "p67_qarhun"

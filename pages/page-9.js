@@ -858,7 +858,7 @@ window.MUSHAF_PAGES[9] = {
         "pairWith": "p9_w16"
       },
       {
-        "text": "رَغَدًۭا",
+        "text": "رَغَدًا",
         "id": "p9_w19",
         "ruleIds": [
           "p9_u_7_1"
@@ -879,7 +879,7 @@ window.MUSHAF_PAGES[9] = {
         "text": "ٱلْبَابَ"
       },
       {
-        "text": "سُجَّدًۭا",
+        "text": "سُجَّدًا",
         "id": "p9_w21",
         "ruleIds": [
           "p9_u_7_2"
@@ -895,7 +895,7 @@ window.MUSHAF_PAGES[9] = {
         "pairWith": "p9_w21"
       },
       {
-        "text": "حِطَّةٌۭ"
+        "text": "حِطَّةٌ"
       },
       {
         "text": "نَّغْفِرْ",
@@ -1008,7 +1008,7 @@ window.MUSHAF_PAGES[9] = {
         ]
       },
       {
-        "text": "رِجْزًۭا"
+        "text": "رِجْزًا"
       },
       {
         "text": "مِّنَ"
@@ -1088,7 +1088,7 @@ window.MUSHAF_PAGES[9] = {
         "text": "عَشْرَةَ"
       },
       {
-        "text": "عَيْنًۭا"
+        "text": "عَيْنًا"
       },
       {
         "text": "ۖ",
@@ -1104,7 +1104,7 @@ window.MUSHAF_PAGES[9] = {
         "text": "كُلُّ"
       },
       {
-        "text": "أُنَاسٍۢ"
+        "text": "أُنَاسٍ"
       },
       {
         "text": "مَّشْرَبَهُمْ"
@@ -1170,7 +1170,7 @@ window.MUSHAF_PAGES[9] = {
         "text": "عَلَىٰ"
       },
       {
-        "text": "طَعَامٍۢ",
+        "text": "طَعَامٍ",
         "id": "p9_w23",
         "ruleIds": [
           "p9_u_7_3"
@@ -1178,7 +1178,7 @@ window.MUSHAF_PAGES[9] = {
         "pairWith": "p9_w24"
       },
       {
-        "text": "وَٰحِدٍۢ",
+        "text": "وَٰحِدٍ",
         "id": "p9_w24",
         "ruleIds": [
           "p9_u_7_3"
@@ -1277,7 +1277,7 @@ window.MUSHAF_PAGES[9] = {
         "text": "ٱهْبِطُوا۟"
       },
       {
-        "text": "مِصْرًۭا"
+        "text": "مِصْرًا"
       },
       {
         "text": "فَإِنَّ"
@@ -1325,7 +1325,7 @@ window.MUSHAF_PAGES[9] = {
         "text": "وَبَآءُو"
       },
       {
-        "text": "بِغَضَبٍۢ"
+        "text": "بِغَضَبٍ"
       },
       {
         "text": "مِّنَ"

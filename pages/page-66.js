@@ -194,15 +194,15 @@ window.MUSHAF_PAGES[66] = {
       "id": "p66_mudaafatan",
       "type": "farsh",
       "farshNumber": "١٣٠",
-      "wordDisplay": "مُّضَـٰعَفَةًۭ",
+      "wordDisplay": "مُّضَـٰعَفَةً",
       "ayah": "١٣٠",
       "categoryLabel": "فرش الحروف",
-      "title": "مُّضَـٰعَفَةًۭ (فرش ١٣٠)",
+      "title": "مُّضَـٰعَفَةً (فرش ١٣٠)",
       "readingsCount": "فيها قراءتان",
       "readings": [
         {
           "num": "١",
-          "text": "مُّضَـٰعَفَةًۭ",
+          "text": "مُّضَـٰعَفَةً",
           "colorClass": "reading-green",
           "readers": "نافع ، أبو عمرو ، عاصم ، حمزة ، الكسائي ، خلف",
           "qariIds": [
@@ -284,10 +284,10 @@ window.MUSHAF_PAGES[66] = {
       "id": "p66_u_2_1",
       "type": "usul",
       "usulGroupId": "p66_row_2",
-      "wordDisplay": "ءَالَـٰفٍۢ",
+      "wordDisplay": "ءَالَـٰفٍ",
       "ayah": "١٢٤ و ١٢٥",
       "categoryLabel": "مدّ البدل (لورش)",
-      "title": "مدّ البدل (لورش) — ءَالَـٰفٍۢ",
+      "title": "مدّ البدل (لورش) — ءَالَـٰفٍ",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -329,10 +329,10 @@ window.MUSHAF_PAGES[66] = {
       "id": "p66_u_4_1",
       "type": "usul",
       "usulGroupId": "p66_row_4",
-      "wordDisplay": "أَذِلَّةٌۭ",
+      "wordDisplay": "أَذِلَّةٌ",
       "ayah": "١٢٣",
       "categoryLabel": "الممال والمقلل",
-      "title": "الممال والمقلل — أَذِلَّةٌۭ",
+      "title": "الممال والمقلل — أَذِلَّةٌ",
       "readerBadge": "الكسائي",
       "qariIds": [
         "kisai"
@@ -344,10 +344,10 @@ window.MUSHAF_PAGES[66] = {
       "id": "p66_u_4_2",
       "type": "usul",
       "usulGroupId": "p66_row_4",
-      "wordDisplay": "مُّضَـٰعَفَةًۭ",
+      "wordDisplay": "مُّضَـٰعَفَةً",
       "ayah": "١٣٠",
       "categoryLabel": "الممال والمقلل",
-      "title": "الممال والمقلل — مُّضَـٰعَفَةًۭ",
+      "title": "الممال والمقلل — مُّضَـٰعَفَةً",
       "readerBadge": "الكسائي",
       "qariIds": [
         "kisai"
@@ -583,10 +583,10 @@ window.MUSHAF_PAGES[66] = {
       "id": "p66_u_7_1",
       "type": "usul",
       "usulGroupId": "p66_row_7",
-      "wordDisplay": "بِبَدْرٍۢ وَأَنتُمْ",
+      "wordDisplay": "بِبَدْرٍ وَأَنتُمْ",
       "ayah": "١٢٣",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — بِبَدْرٍۢ وَأَنتُمْ",
+      "title": "ترك الغنة (لخلف) — بِبَدْرٍ وَأَنتُمْ",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -658,10 +658,10 @@ window.MUSHAF_PAGES[66] = {
       "id": "p66_u_7_6",
       "type": "usul",
       "usulGroupId": "p66_row_7",
-      "wordDisplay": "مُّضَـٰعَفَةًۭ وَٱتَّقُوا۟",
+      "wordDisplay": "مُّضَـٰعَفَةً وَٱتَّقُوا۟",
       "ayah": "١٣٠",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — مُّضَـٰعَفَةًۭ وَٱتَّقُوا۟",
+      "title": "ترك الغنة (لخلف) — مُّضَـٰعَفَةً وَٱتَّقُوا۟",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -689,10 +689,10 @@ window.MUSHAF_PAGES[66] = {
       "id": "p66_u_8_2",
       "type": "usul",
       "usulGroupId": "p66_row_8",
-      "wordDisplay": "وَأَنتُمْ أَذِلَّةٌۭ",
+      "wordDisplay": "وَأَنتُمْ أَذِلَّةٌ",
       "ayah": "١٢٣",
       "categoryLabel": "وقف (حمزة)",
-      "title": "وقف (حمزة) — وَأَنتُمْ أَذِلَّةٌۭ",
+      "title": "وقف (حمزة) — وَأَنتُمْ أَذِلَّةٌ",
       "readerBadge": "حمزة",
       "qariIds": [
         "hamza",
@@ -776,7 +776,7 @@ window.MUSHAF_PAGES[66] = {
     {
       "ruleId": "p66_mudaafatan",
       "number": "١٣٠",
-      "word": "مُّضَـٰعَفَةًۭ",
+      "word": "مُّضَـٰعَفَةً",
       "shahidRef": "4",
       "targetTokenId": "p66_w4"
     }
@@ -805,7 +805,7 @@ window.MUSHAF_PAGES[66] = {
       "category": "مدّ البدل (لورش)",
       "entries": [
         {
-          "label": "ءَالَـٰفٍۢ",
+          "label": "ءَالَـٰفٍ",
           "ruleId": "p66_u_2_1",
           "targetTokenId": "p66_w7",
           "suffix": " (معًا) ، "
@@ -835,13 +835,13 @@ window.MUSHAF_PAGES[66] = {
       "category": "الممال والمقلل",
       "entries": [
         {
-          "label": "أَذِلَّةٌۭ",
+          "label": "أَذِلَّةٌ",
           "ruleId": "p66_u_4_1",
           "targetTokenId": "p66_w11",
           "suffix": " ، "
         },
         {
-          "label": "مُّضَـٰعَفَةًۭ",
+          "label": "مُّضَـٰعَفَةً",
           "ruleId": "p66_u_4_2",
           "targetTokenId": "p66_w4",
           "suffix": " / "
@@ -943,7 +943,7 @@ window.MUSHAF_PAGES[66] = {
       "category": "ترك الغنة (لخلف)",
       "entries": [
         {
-          "label": "بِبَدْرٍۢ وَأَنتُمْ",
+          "label": "بِبَدْرٍ وَأَنتُمْ",
           "ruleId": "p66_u_7_1",
           "targetTokenId": "p66_w27",
           "suffix": " ، "
@@ -973,7 +973,7 @@ window.MUSHAF_PAGES[66] = {
           "suffix": " ، "
         },
         {
-          "label": "مُّضَـٰعَفَةًۭ وَٱتَّقُوا۟",
+          "label": "مُّضَـٰعَفَةً وَٱتَّقُوا۟",
           "ruleId": "p66_u_7_6",
           "targetTokenId": "p66_w4",
           "suffix": "."
@@ -991,7 +991,7 @@ window.MUSHAF_PAGES[66] = {
           "suffix": " / "
         },
         {
-          "label": "وَأَنتُمْ أَذِلَّةٌۭ",
+          "label": "وَأَنتُمْ أَذِلَّةٌ",
           "ruleId": "p66_u_8_2",
           "targetTokenId": "p66_w28",
           "suffix": " / "
@@ -1174,7 +1174,7 @@ window.MUSHAF_PAGES[66] = {
         "text": "ٱللَّهُ"
       },
       {
-        "text": "بِبَدْرٍۢ",
+        "text": "بِبَدْرٍ",
         "id": "p66_w27",
         "ruleIds": [
           "p66_u_7_1"
@@ -1193,7 +1193,7 @@ window.MUSHAF_PAGES[66] = {
     ],
     [
       {
-        "text": "أَذِلَّةٌۭ",
+        "text": "أَذِلَّةٌ",
         "id": "p66_w11",
         "ruleIds": [
           "p66_u_4_1",
@@ -1286,7 +1286,7 @@ window.MUSHAF_PAGES[66] = {
         "text": "بِثَلَـٰثَةِ"
       },
       {
-        "text": "ءَالَـٰفٍۢ",
+        "text": "ءَالَـٰفٍ",
         "id": "p66_w7",
         "ruleIds": [
           "p66_u_2_1"
@@ -1364,7 +1364,7 @@ window.MUSHAF_PAGES[66] = {
         "text": "بِخَمْسَةِ"
       },
       {
-        "text": "ءَالَـٰفٍۢ",
+        "text": "ءَالَـٰفٍ",
         "id": "p66_w8",
         "ruleIds": [
           "p66_u_2_1"
@@ -1459,7 +1459,7 @@ window.MUSHAF_PAGES[66] = {
         "text": "لِيَقْطَعَ"
       },
       {
-        "text": "طَرَفًۭا"
+        "text": "طَرَفًا"
       }
     ],
     [
@@ -1635,10 +1635,10 @@ window.MUSHAF_PAGES[66] = {
         "text": "وَٱللَّهُ"
       },
       {
-        "text": "غَفُورٌۭ"
+        "text": "غَفُورٌ"
       },
       {
-        "text": "رَّحِيمٌۭ"
+        "text": "رَّحِيمٌ"
       },
       {
         "text": "۝١٢٩",
@@ -1677,10 +1677,10 @@ window.MUSHAF_PAGES[66] = {
         ]
       },
       {
-        "text": "أَضْعَـٰفًۭا"
+        "text": "أَضْعَـٰفًا"
       },
       {
-        "text": "مُّضَـٰعَفَةًۭ",
+        "text": "مُّضَـٰعَفَةً",
         "id": "p66_w4",
         "ruleIds": [
           "p66_mudaafatan",

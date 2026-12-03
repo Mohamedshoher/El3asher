@@ -135,15 +135,15 @@ window.MUSHAF_PAGES[53] = {
       "id": "p53_tuqatan",
       "type": "farsh",
       "farshNumber": "٢٨",
-      "wordDisplay": "تُقَىٰةًۭ",
+      "wordDisplay": "تُقَىٰةً",
       "ayah": "٢٨",
       "categoryLabel": "فرش الحروف",
-      "title": "تُقَىٰةًۭ (فرش ٢٨)",
+      "title": "تُقَىٰةً (فرش ٢٨)",
       "readingsCount": "فيها قراءتان",
       "readings": [
         {
           "num": "١",
-          "text": "تُقَىٰةًۭ",
+          "text": "تُقَىٰةً",
           "colorClass": "reading-green",
           "readers": "جميع القراء عدا يعقوب",
           "qariIds": [
@@ -189,7 +189,7 @@ window.MUSHAF_PAGES[53] = {
         "warsh",
         "yaqub"
       ],
-      "explanation": "قرأ يعقوب (تَقِيَّةً)، والباقون (تُقَىٰةًۭ)."
+      "explanation": "قرأ يعقوب (تَقِيَّةً)، والباقون (تُقَىٰةً)."
     },
     "p53_u_1_1": {
       "id": "p53_u_1_1",
@@ -240,10 +240,10 @@ window.MUSHAF_PAGES[53] = {
       "id": "p53_u_2_2",
       "type": "usul",
       "usulGroupId": "p53_row_2",
-      "wordDisplay": "قَدِيرٌۭ",
+      "wordDisplay": "قَدِيرٌ",
       "ayah": "٢٦ و ٢٩",
       "categoryLabel": "ترقيق الراءات (لورش)",
-      "title": "ترقيق الراءات (لورش) — قَدِيرٌۭ",
+      "title": "ترقيق الراءات (لورش) — قَدِيرٌ",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -315,10 +315,10 @@ window.MUSHAF_PAGES[53] = {
       "id": "p53_u_5_1",
       "type": "usul",
       "usulGroupId": "p53_row_5",
-      "wordDisplay": "شَىْءٍۢ",
+      "wordDisplay": "شَىْءٍ",
       "ayah": "٢٦ و ٢٨ و ٢٩",
       "categoryLabel": "مد اللين المهموز (لورش)",
-      "title": "مد اللين المهموز (لورش) — شَىْءٍۢ",
+      "title": "مد اللين المهموز (لورش) — شَىْءٍ",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -349,10 +349,10 @@ window.MUSHAF_PAGES[53] = {
       "id": "p53_u_6_2",
       "type": "usul",
       "usulGroupId": "p53_row_6",
-      "wordDisplay": "تُقَىٰةًۭ",
+      "wordDisplay": "تُقَىٰةً",
       "ayah": "٢٨",
       "categoryLabel": "الممال والمقلل",
-      "title": "الممال والمقلل — تُقَىٰةًۭ",
+      "title": "الممال والمقلل — تُقَىٰةً",
       "readerBadge": "حمزة، الكسائي، خلف، ورش",
       "qariIds": [
         "hamza",
@@ -499,10 +499,10 @@ window.MUSHAF_PAGES[53] = {
       "id": "p53_u_9_1",
       "type": "usul",
       "usulGroupId": "p53_row_9",
-      "wordDisplay": "مَّعْدُودَٰتٍۢ وَغَرَّهُمْ",
+      "wordDisplay": "مَّعْدُودَٰتٍ وَغَرَّهُمْ",
       "ayah": "٢٤",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — مَّعْدُودَٰتٍۢ وَغَرَّهُمْ",
+      "title": "ترك الغنة (لخلف) — مَّعْدُودَٰتٍ وَغَرَّهُمْ",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -529,10 +529,10 @@ window.MUSHAF_PAGES[53] = {
       "id": "p53_u_9_3",
       "type": "usul",
       "usulGroupId": "p53_row_9",
-      "wordDisplay": "تُقَىٰةًۭ وَيُحَذِّرُكُمُ",
+      "wordDisplay": "تُقَىٰةً وَيُحَذِّرُكُمُ",
       "ayah": "٢٨",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — تُقَىٰةًۭ وَيُحَذِّرُكُمُ",
+      "title": "ترك الغنة (لخلف) — تُقَىٰةً وَيُحَذِّرُكُمُ",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -608,7 +608,7 @@ window.MUSHAF_PAGES[53] = {
     {
       "ruleId": "p53_tuqatan",
       "number": "٢٨",
-      "word": "تُقَىٰةًۭ",
+      "word": "تُقَىٰةً",
       "shahidRef": "3",
       "targetTokenId": "p53_w5"
     }
@@ -643,7 +643,7 @@ window.MUSHAF_PAGES[53] = {
           "suffix": " ، "
         },
         {
-          "label": "قَدِيرٌۭ",
+          "label": "قَدِيرٌ",
           "ruleId": "p53_u_2_2",
           "targetTokenId": "p53_w9",
           "suffix": " (معًا) ، "
@@ -691,7 +691,7 @@ window.MUSHAF_PAGES[53] = {
       "category": "مد اللين المهموز (لورش)",
       "entries": [
         {
-          "label": "شَىْءٍۢ",
+          "label": "شَىْءٍ",
           "ruleId": "p53_u_5_1",
           "targetTokenId": "p53_w15",
           "suffix": " (جميعًا)."
@@ -709,7 +709,7 @@ window.MUSHAF_PAGES[53] = {
           "suffix": " ، "
         },
         {
-          "label": "تُقَىٰةًۭ",
+          "label": "تُقَىٰةً",
           "ruleId": "p53_u_6_2",
           "targetTokenId": "p53_w5",
           "suffix": " / "
@@ -781,7 +781,7 @@ window.MUSHAF_PAGES[53] = {
       "category": "ترك الغنة (لخلف)",
       "entries": [
         {
-          "label": "مَّعْدُودَٰتٍۢ وَغَرَّهُمْ",
+          "label": "مَّعْدُودَٰتٍ وَغَرَّهُمْ",
           "ruleId": "p53_u_9_1",
           "targetTokenId": "p53_w28",
           "suffix": " ، "
@@ -793,7 +793,7 @@ window.MUSHAF_PAGES[53] = {
           "suffix": " ، "
         },
         {
-          "label": "تُقَىٰةًۭ وَيُحَذِّرُكُمُ",
+          "label": "تُقَىٰةً وَيُحَذِّرُكُمُ",
           "ruleId": "p53_u_9_3",
           "targetTokenId": "p53_w5",
           "suffix": "."
@@ -918,7 +918,7 @@ window.MUSHAF_PAGES[53] = {
         ]
       },
       {
-        "text": "نَصِيبًۭا"
+        "text": "نَصِيبًا"
       },
       {
         "text": "مِّنَ"
@@ -971,7 +971,7 @@ window.MUSHAF_PAGES[53] = {
         ]
       },
       {
-        "text": "فَرِيقٌۭ"
+        "text": "فَرِيقٌ"
       },
       {
         "text": "مِّنْهُمْ"
@@ -1014,10 +1014,10 @@ window.MUSHAF_PAGES[53] = {
         "text": "إِلَّآ"
       },
       {
-        "text": "أَيَّامًۭا"
+        "text": "أَيَّامًا"
       },
       {
-        "text": "مَّعْدُودَٰتٍۢ",
+        "text": "مَّعْدُودَٰتٍ",
         "id": "p53_w28",
         "ruleIds": [
           "p53_u_9_1"
@@ -1069,7 +1069,7 @@ window.MUSHAF_PAGES[53] = {
     ],
     [
       {
-        "text": "لِيَوْمٍۢ"
+        "text": "لِيَوْمٍ"
       },
       {
         "text": "لَّا"
@@ -1091,7 +1091,7 @@ window.MUSHAF_PAGES[53] = {
         "text": "كُلُّ"
       },
       {
-        "text": "نَفْسٍۢ"
+        "text": "نَفْسٍ"
       },
       {
         "text": "مَّا"
@@ -1224,14 +1224,14 @@ window.MUSHAF_PAGES[53] = {
         "text": "كُلِّ"
       },
       {
-        "text": "شَىْءٍۢ",
+        "text": "شَىْءٍ",
         "id": "p53_w15",
         "ruleIds": [
           "p53_u_5_1"
         ]
       },
       {
-        "text": "قَدِيرٌۭ",
+        "text": "قَدِيرٌ",
         "id": "p53_w9",
         "ruleIds": [
           "p53_u_2_2"
@@ -1328,7 +1328,7 @@ window.MUSHAF_PAGES[53] = {
         "text": "بِغَيْرِ"
       },
       {
-        "text": "حِسَابٍۢ"
+        "text": "حِسَابٍ"
       },
       {
         "text": "۝٢٧",
@@ -1437,7 +1437,7 @@ window.MUSHAF_PAGES[53] = {
     ],
     [
       {
-        "text": "تُقَىٰةًۭ",
+        "text": "تُقَىٰةً",
         "id": "p53_w5",
         "ruleIds": [
           "p53_tuqatan",
@@ -1578,14 +1578,14 @@ window.MUSHAF_PAGES[53] = {
         "text": "كُلِّ"
       },
       {
-        "text": "شَىْءٍۢ",
+        "text": "شَىْءٍ",
         "id": "p53_w17",
         "ruleIds": [
           "p53_u_5_1"
         ]
       },
       {
-        "text": "قَدِيرٌۭ",
+        "text": "قَدِيرٌ",
         "id": "p53_w10",
         "ruleIds": [
           "p53_u_2_2"
@@ -1599,15 +1599,15 @@ window.MUSHAF_PAGES[53] = {
   ],
   "quizQuestions": [
     {
-      "question": "كيف يقرأ يعقوب كلمة (تُقَىٰةًۭ) في الآية ٢٨ من آل عمران؟",
+      "question": "كيف يقرأ يعقوب كلمة (تُقَىٰةً) في الآية ٢٨ من آل عمران؟",
       "options": [
         "تَقِيَّةً",
-        "تُقَىٰةًۭ",
+        "تُقَىٰةً",
         "تِقَاةً",
         "تَقْوَى"
       ],
       "correctIndex": 0,
-      "explanation": "انفرد يعقوب بقراءة (تَقِيَّةً)، والباقون (تُقَىٰةًۭ)."
+      "explanation": "انفرد يعقوب بقراءة (تَقِيَّةً)، والباقون (تُقَىٰةً)."
     }
   ]
 };

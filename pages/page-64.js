@@ -295,10 +295,10 @@ window.MUSHAF_PAGES[64] = {
       "id": "p64_u_2_2",
       "type": "usul",
       "usulGroupId": "p64_row_2",
-      "wordDisplay": "خَيْرًۭا",
+      "wordDisplay": "خَيْرًا",
       "ayah": "١١٠",
       "categoryLabel": "ترقيق الراءات (لورش)",
-      "title": "ترقيق الراءات (لورش) — خَيْرًۭا",
+      "title": "ترقيق الراءات (لورش) — خَيْرًا",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -445,10 +445,10 @@ window.MUSHAF_PAGES[64] = {
       "id": "p64_u_4_3",
       "type": "usul",
       "usulGroupId": "p64_row_4",
-      "wordDisplay": "أَذًۭى",
+      "wordDisplay": "أَذًى",
       "ayah": "١١١",
       "categoryLabel": "الممال والمقلل",
-      "title": "الممال والمقلل — أَذًۭى",
+      "title": "الممال والمقلل — أَذًى",
       "readerBadge": "حمزة، الكسائي، خلف، ورش",
       "qariIds": [
         "hamza",
@@ -609,10 +609,10 @@ window.MUSHAF_PAGES[64] = {
       "id": "p64_u_7_2",
       "type": "usul",
       "usulGroupId": "p64_row_7",
-      "wordDisplay": "أَذًۭى وَإِن",
+      "wordDisplay": "أَذًى وَإِن",
       "ayah": "١١١",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — أَذًۭى وَإِن",
+      "title": "ترك الغنة (لخلف) — أَذًى وَإِن",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -639,10 +639,10 @@ window.MUSHAF_PAGES[64] = {
       "id": "p64_u_7_4",
       "type": "usul",
       "usulGroupId": "p64_row_7",
-      "wordDisplay": "قَآئِمَةٌۭ يَتْلُونَ",
+      "wordDisplay": "قَآئِمَةٌ يَتْلُونَ",
       "ayah": "١١٣",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — قَآئِمَةٌۭ يَتْلُونَ",
+      "title": "ترك الغنة (لخلف) — قَآئِمَةٌ يَتْلُونَ",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -669,10 +669,10 @@ window.MUSHAF_PAGES[64] = {
       "id": "p64_u_8_1",
       "type": "usul",
       "usulGroupId": "p64_row_8",
-      "wordDisplay": "مِنْ خَيْرٍۢ",
+      "wordDisplay": "مِنْ خَيْرٍ",
       "ayah": "١١٥",
       "categoryLabel": "إخفاء أبي جعفر",
-      "title": "إخفاء أبي جعفر — مِنْ خَيْرٍۢ",
+      "title": "إخفاء أبي جعفر — مِنْ خَيْرٍ",
       "readerBadge": "أبو جعفر",
       "qariIds": [
         "abu_jafar"
@@ -716,10 +716,10 @@ window.MUSHAF_PAGES[64] = {
       "id": "p64_u_9_3",
       "type": "usul",
       "usulGroupId": "p64_row_9",
-      "wordDisplay": "سَوَآءًۭ",
+      "wordDisplay": "سَوَآءً",
       "ayah": "١١٣",
       "categoryLabel": "وقف (حمزة)",
-      "title": "وقف (حمزة) — سَوَآءًۭ",
+      "title": "وقف (حمزة) — سَوَآءً",
       "readerBadge": "حمزة، هشام",
       "qariIds": [
         "hamza",
@@ -784,7 +784,7 @@ window.MUSHAF_PAGES[64] = {
           "suffix": " ، "
         },
         {
-          "label": "خَيْرًۭا",
+          "label": "خَيْرًا",
           "ruleId": "p64_u_2_2",
           "targetTokenId": "p64_w14",
           "suffix": " ، "
@@ -856,7 +856,7 @@ window.MUSHAF_PAGES[64] = {
           "suffix": " / "
         },
         {
-          "label": "أَذًۭى",
+          "label": "أَذًى",
           "ruleId": "p64_u_4_3",
           "targetTokenId": "p64_w24",
           "suffix": " (وقفًا).<br>"
@@ -934,7 +934,7 @@ window.MUSHAF_PAGES[64] = {
           "suffix": " ، "
         },
         {
-          "label": "أَذًۭى وَإِن",
+          "label": "أَذًى وَإِن",
           "ruleId": "p64_u_7_2",
           "targetTokenId": "p64_w24",
           "suffix": " ، "
@@ -946,7 +946,7 @@ window.MUSHAF_PAGES[64] = {
           "suffix": " ، "
         },
         {
-          "label": "قَآئِمَةٌۭ يَتْلُونَ",
+          "label": "قَآئِمَةٌ يَتْلُونَ",
           "ruleId": "p64_u_7_4",
           "targetTokenId": "p64_w36",
           "suffix": " ، "
@@ -964,7 +964,7 @@ window.MUSHAF_PAGES[64] = {
       "category": "إخفاء أبي جعفر",
       "entries": [
         {
-          "label": "مِنْ خَيْرٍۢ",
+          "label": "مِنْ خَيْرٍ",
           "ruleId": "p64_u_8_1",
           "targetTokenId": "p64_w38",
           "suffix": "."
@@ -988,7 +988,7 @@ window.MUSHAF_PAGES[64] = {
           "suffix": " / "
         },
         {
-          "label": "سَوَآءًۭ",
+          "label": "سَوَآءً",
           "ruleId": "p64_u_9_3",
           "targetTokenId": "p64_w40",
           "suffix": "."
@@ -1232,7 +1232,7 @@ window.MUSHAF_PAGES[64] = {
         "text": "لَكَانَ"
       },
       {
-        "text": "خَيْرًۭا",
+        "text": "خَيْرًا",
         "id": "p64_w14",
         "ruleIds": [
           "p64_u_2_2"
@@ -1287,7 +1287,7 @@ window.MUSHAF_PAGES[64] = {
         "text": "إِلَّآ"
       },
       {
-        "text": "أَذًۭى",
+        "text": "أَذًى",
         "id": "p64_w24",
         "ruleIds": [
           "p64_u_4_3",
@@ -1372,7 +1372,7 @@ window.MUSHAF_PAGES[64] = {
         "text": "إِلَّا"
       },
       {
-        "text": "بِحَبْلٍۢ"
+        "text": "بِحَبْلٍ"
       },
       {
         "text": "مِّنَ"
@@ -1381,7 +1381,7 @@ window.MUSHAF_PAGES[64] = {
         "text": "ٱللَّهِ"
       },
       {
-        "text": "وَحَبْلٍۢ"
+        "text": "وَحَبْلٍ"
       },
       {
         "text": "مِّنَ"
@@ -1403,7 +1403,7 @@ window.MUSHAF_PAGES[64] = {
         ]
       },
       {
-        "text": "بِغَضَبٍۢ"
+        "text": "بِغَضَبٍ"
       },
       {
         "text": "مِّنَ"
@@ -1483,7 +1483,7 @@ window.MUSHAF_PAGES[64] = {
     ],
     [
       {
-        "text": "حَقٍّۢ"
+        "text": "حَقٍّ"
       },
       {
         "text": "ۚ",
@@ -1516,7 +1516,7 @@ window.MUSHAF_PAGES[64] = {
         "text": "لَيْسُوا۟"
       },
       {
-        "text": "سَوَآءًۭ",
+        "text": "سَوَآءً",
         "id": "p64_w40",
         "ruleIds": [
           "p64_u_9_3"
@@ -1538,10 +1538,10 @@ window.MUSHAF_PAGES[64] = {
         "text": "ٱلْكِتَـٰبِ"
       },
       {
-        "text": "أُمَّةٌۭ"
+        "text": "أُمَّةٌ"
       },
       {
-        "text": "قَآئِمَةٌۭ",
+        "text": "قَآئِمَةٌ",
         "id": "p64_w36",
         "ruleIds": [
           "p64_u_7_4"
@@ -1690,7 +1690,7 @@ window.MUSHAF_PAGES[64] = {
         "pairWith": "p64_w13"
       },
       {
-        "text": "خَيْرٍۢ",
+        "text": "خَيْرٍ",
         "id": "p64_w13",
         "ruleIds": [
           "p64_u_2_1",
@@ -1740,7 +1740,7 @@ window.MUSHAF_PAGES[64] = {
   ],
   "quizQuestions": [
     {
-      "question": "كيف يقرأ حفص وحمزة والكسائي وخلف (وَمَا يَفْعَلُوا۟ مِنْ خَيْرٍۢ فَلَن يُكْفَرُوهُ) في الآية ١١٥؟",
+      "question": "كيف يقرأ حفص وحمزة والكسائي وخلف (وَمَا يَفْعَلُوا۟ مِنْ خَيْرٍ فَلَن يُكْفَرُوهُ) في الآية ١١٥؟",
       "options": [
         "بالياء التحتية فيهما",
         "بالتاء الفوقية فيهما",

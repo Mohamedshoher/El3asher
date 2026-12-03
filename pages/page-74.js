@@ -220,10 +220,10 @@ window.MUSHAF_PAGES[74] = {
       "id": "p74_u_1_2",
       "type": "usul",
       "usulGroupId": "p74_row_1",
-      "wordDisplay": "كَثِيرًۭا",
+      "wordDisplay": "كَثِيرًا",
       "ayah": "١٨٦",
       "categoryLabel": "ترقيق الراءات (لورش)",
-      "title": "ترقيق الراءات (لورش) — كَثِيرًۭا",
+      "title": "ترقيق الراءات (لورش) — كَثِيرًا",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -496,10 +496,10 @@ window.MUSHAF_PAGES[74] = {
       "id": "p74_u_8_3",
       "type": "usul",
       "usulGroupId": "p74_row_8",
-      "wordDisplay": "كَثِيرًۭا ۚ وَإِن",
+      "wordDisplay": "كَثِيرًا ۚ وَإِن",
       "ayah": "١٨٦",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — كَثِيرًۭا ۚ وَإِن",
+      "title": "ترك الغنة (لخلف) — كَثِيرًا ۚ وَإِن",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -575,7 +575,7 @@ window.MUSHAF_PAGES[74] = {
           "suffix": " ، "
         },
         {
-          "label": "كَثِيرًۭا",
+          "label": "كَثِيرًا",
           "ruleId": "p74_u_1_2",
           "targetTokenId": "p74_w8",
           "suffix": " ، "
@@ -719,7 +719,7 @@ window.MUSHAF_PAGES[74] = {
           "suffix": " ، "
         },
         {
-          "label": "كَثِيرًۭا ۚ وَإِن",
+          "label": "كَثِيرًا ۚ وَإِن",
           "ruleId": "p74_u_8_3",
           "targetTokenId": "p74_w8",
           "suffix": "."
@@ -857,7 +857,7 @@ window.MUSHAF_PAGES[74] = {
         "text": "ٱللَّهَ"
       },
       {
-        "text": "فَقِيرٌۭ",
+        "text": "فَقِيرٌ",
         "id": "p74_w7",
         "ruleIds": [
           "p74_u_1_1",
@@ -920,7 +920,7 @@ window.MUSHAF_PAGES[74] = {
         "text": "بِغَيْرِ"
       },
       {
-        "text": "حَقٍّۢ",
+        "text": "حَقٍّ",
         "id": "p74_w27",
         "ruleIds": [
           "p74_u_8_2"
@@ -976,7 +976,7 @@ window.MUSHAF_PAGES[74] = {
         "text": "لَيْسَ"
       },
       {
-        "text": "بِظَلَّامٍۢ",
+        "text": "بِظَلَّامٍ",
         "id": "p74_w10",
         "ruleIds": [
           "p74_u_2_1"
@@ -1036,7 +1036,7 @@ window.MUSHAF_PAGES[74] = {
         "text": "يَأْتِيَنَا"
       },
       {
-        "text": "بِقُرْبَانٍۢ"
+        "text": "بِقُرْبَانٍ"
       }
     ],
     [
@@ -1064,7 +1064,7 @@ window.MUSHAF_PAGES[74] = {
         "text": "جَآءَكُمْ"
       },
       {
-        "text": "رُسُلٌۭ"
+        "text": "رُسُلٌ"
       },
       {
         "text": "مِّن"
@@ -1117,7 +1117,7 @@ window.MUSHAF_PAGES[74] = {
         "text": "كُذِّبَ"
       },
       {
-        "text": "رُسُلٌۭ"
+        "text": "رُسُلٌ"
       },
       {
         "text": "مِّن"
@@ -1167,7 +1167,7 @@ window.MUSHAF_PAGES[74] = {
         "text": "كُلُّ"
       },
       {
-        "text": "نَفْسٍۢ"
+        "text": "نَفْسٍ"
       },
       {
         "text": "ذَآئِقَةُ"
@@ -1341,14 +1341,14 @@ window.MUSHAF_PAGES[74] = {
         "text": "أَشْرَكُوٓا۟"
       },
       {
-        "text": "أَذًۭى",
+        "text": "أَذًى",
         "id": "p74_w17",
         "ruleIds": [
           "p74_u_4_5"
         ]
       },
       {
-        "text": "كَثِيرًۭا",
+        "text": "كَثِيرًا",
         "id": "p74_w8",
         "ruleIds": [
           "p74_u_1_2",

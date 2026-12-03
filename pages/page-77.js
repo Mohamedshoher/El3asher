@@ -196,15 +196,15 @@ window.MUSHAF_PAGES[77] = {
       "id": "p77_qiyaman_77",
       "type": "farsh",
       "farshNumber": "٥",
-      "wordDisplay": "قِيَـٰمًۭا",
+      "wordDisplay": "قِيَـٰمًا",
       "ayah": "٥",
       "categoryLabel": "فرش الحروف",
-      "title": "قِيَـٰمًۭا (فرش ٥)",
+      "title": "قِيَـٰمًا (فرش ٥)",
       "readingsCount": "فيها قراءتان",
       "readings": [
         {
           "num": "١",
-          "text": "قِيَـٰمًۭا",
+          "text": "قِيَـٰمًا",
           "colorClass": "reading-green",
           "readers": "ابن كثير ، أبو عمرو ، عاصم ، حمزة ، الكسائي ، أبو جعفر ، يعقوب ، خلف",
           "qariIds": [
@@ -222,7 +222,7 @@ window.MUSHAF_PAGES[77] = {
         },
         {
           "num": "٢",
-          "text": "قِيَمًۭا",
+          "text": "قِيَمًا",
           "colorClass": "reading-blue",
           "readers": "نافع ، ابن عامر",
           "qariIds": [
@@ -250,7 +250,7 @@ window.MUSHAF_PAGES[77] = {
         "warsh",
         "yaqub"
       ],
-      "explanation": "قرأ نافع وابن عامر (قِيَمًۭا) بقصر الياء من غير ألف، وأثبت الألف الباقون (قِيَـٰمًۭا)."
+      "explanation": "قرأ نافع وابن عامر (قِيَمًا) بقصر الياء من غير ألف، وأثبت الألف الباقون (قِيَـٰمًا)."
     },
     "p77_ilayhim_alayhim_77": {
       "id": "p77_ilayhim_alayhim_77",
@@ -346,10 +346,10 @@ window.MUSHAF_PAGES[77] = {
       "id": "p77_u_2_1",
       "type": "usul",
       "usulGroupId": "p77_row_2",
-      "wordDisplay": "كَثِيرًۭا",
+      "wordDisplay": "كَثِيرًا",
       "ayah": "١",
       "categoryLabel": "ترقيق الراءات (لورش)",
-      "title": "ترقيق الراءات (لورش) — كَثِيرًۭا",
+      "title": "ترقيق الراءات (لورش) — كَثِيرًا",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -361,10 +361,10 @@ window.MUSHAF_PAGES[77] = {
       "id": "p77_u_2_2",
       "type": "usul",
       "usulGroupId": "p77_row_2",
-      "wordDisplay": "كَبِيرًۭا",
+      "wordDisplay": "كَبِيرًا",
       "ayah": "٢",
       "categoryLabel": "ترقيق الراءات (لورش)",
-      "title": "ترقيق الراءات (لورش) — كَبِيرًۭا",
+      "title": "ترقيق الراءات (لورش) — كَبِيرًا",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -376,10 +376,10 @@ window.MUSHAF_PAGES[77] = {
       "id": "p77_u_2_3",
       "type": "usul",
       "usulGroupId": "p77_row_2",
-      "wordDisplay": "إِسْرَافًۭا",
+      "wordDisplay": "إِسْرَافًا",
       "ayah": "٦",
       "categoryLabel": "ترقيق الراءات (لورش)",
-      "title": "ترقيق الراءات (لورش) — إِسْرَافًۭا",
+      "title": "ترقيق الراءات (لورش) — إِسْرَافًا",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -391,10 +391,10 @@ window.MUSHAF_PAGES[77] = {
       "id": "p77_u_2_4",
       "type": "usul",
       "usulGroupId": "p77_row_2",
-      "wordDisplay": "فَقِيرًۭا",
+      "wordDisplay": "فَقِيرًا",
       "ayah": "٦",
       "categoryLabel": "ترقيق الراءات (لورش)",
-      "title": "ترقيق الراءات (لورش) — فَقِيرًۭا",
+      "title": "ترقيق الراءات (لورش) — فَقِيرًا",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -486,10 +486,10 @@ window.MUSHAF_PAGES[77] = {
       "id": "p77_u_5_3",
       "type": "usul",
       "usulGroupId": "p77_row_5",
-      "wordDisplay": "نِحْلَةًۭ (وقفًا)",
+      "wordDisplay": "نِحْلَةً (وقفًا)",
       "ayah": "٤",
       "categoryLabel": "الممال والمقلل",
-      "title": "الممال والمقلل — نِحْلَةًۭ (وقفًا)",
+      "title": "الممال والمقلل — نِحْلَةً (وقفًا)",
       "readerBadge": "الكسائي",
       "qariIds": [
         "kisai"
@@ -516,10 +516,10 @@ window.MUSHAF_PAGES[77] = {
       "id": "p77_u_6_2",
       "type": "usul",
       "usulGroupId": "p77_row_6",
-      "wordDisplay": "فَكُلُوهُ هَنِيٓـًۭٔا",
+      "wordDisplay": "فَكُلُوهُ هَنِيٓـًٔا",
       "ayah": "٤",
       "categoryLabel": "المدغم الكبير (للسوسي)",
-      "title": "المدغم الكبير (للسوسي) — فَكُلُوهُ هَنِيٓـًۭٔا",
+      "title": "المدغم الكبير (للسوسي) — فَكُلُوهُ هَنِيٓـًٔا",
       "readerBadge": "السوسي",
       "qariIds": [
         "abu_amr"
@@ -598,10 +598,10 @@ window.MUSHAF_PAGES[77] = {
       "id": "p77_u_9_2",
       "type": "usul",
       "usulGroupId": "p77_row_9",
-      "wordDisplay": "كَثِيرًۭا وَنِسَآءًۭ ۚ وَٱتَّقُوا۟",
+      "wordDisplay": "كَثِيرًا وَنِسَآءً ۚ وَٱتَّقُوا۟",
       "ayah": "١",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — كَثِيرًۭا وَنِسَآءًۭ ۚ وَٱتَّقُوا۟",
+      "title": "ترك الغنة (لخلف) — كَثِيرًا وَنِسَآءً ۚ وَٱتَّقُوا۟",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -613,10 +613,10 @@ window.MUSHAF_PAGES[77] = {
       "id": "p77_u_9_3",
       "type": "usul",
       "usulGroupId": "p77_row_9",
-      "wordDisplay": "قِيَـٰمًۭا وَٱرْزُقُوهُمْ",
+      "wordDisplay": "قِيَـٰمًا وَٱرْزُقُوهُمْ",
       "ayah": "٥",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — قِيَـٰمًۭا وَٱرْزُقُوهُمْ",
+      "title": "ترك الغنة (لخلف) — قِيَـٰمًا وَٱرْزُقُوهُمْ",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -673,10 +673,10 @@ window.MUSHAF_PAGES[77] = {
       "id": "p77_u_11_1",
       "type": "usul",
       "usulGroupId": "p77_row_11",
-      "wordDisplay": "نِسَآءًۭ",
+      "wordDisplay": "نِسَآءً",
       "ayah": "١",
       "categoryLabel": "وقف (حمزة)",
-      "title": "وقف (حمزة) — نِسَآءًۭ",
+      "title": "وقف (حمزة) — نِسَآءً",
       "readerBadge": "حمزة",
       "qariIds": [
         "hamza",
@@ -721,10 +721,10 @@ window.MUSHAF_PAGES[77] = {
       "id": "p77_u_11_4",
       "type": "usul",
       "usulGroupId": "p77_row_11",
-      "wordDisplay": "مَّرِيٓـًۭٔا",
+      "wordDisplay": "مَّرِيٓـًٔا",
       "ayah": "٤",
       "categoryLabel": "وقف (حمزة)",
-      "title": "وقف (حمزة) — مَّرِيٓـًۭٔا",
+      "title": "وقف (حمزة) — مَّرِيٓـًٔا",
       "readerBadge": "حمزة",
       "qariIds": [
         "hamza",
@@ -775,7 +775,7 @@ window.MUSHAF_PAGES[77] = {
     {
       "ruleId": "p77_qiyaman_77",
       "number": "٥",
-      "word": "قِيَـٰمًۭا",
+      "word": "قِيَـٰمًا",
       "shahidRef": "4",
       "targetTokenId": "p77_w4"
     },
@@ -811,25 +811,25 @@ window.MUSHAF_PAGES[77] = {
       "category": "ترقيق الراءات (لورش)",
       "entries": [
         {
-          "label": "كَثِيرًۭا",
+          "label": "كَثِيرًا",
           "ruleId": "p77_u_2_1",
           "targetTokenId": "p77_w10",
           "suffix": " ، "
         },
         {
-          "label": "كَبِيرًۭا",
+          "label": "كَبِيرًا",
           "ruleId": "p77_u_2_2",
           "targetTokenId": "p77_w11",
           "suffix": " ، "
         },
         {
-          "label": "إِسْرَافًۭا",
+          "label": "إِسْرَافًا",
           "ruleId": "p77_u_2_3",
           "targetTokenId": "p77_w12",
           "suffix": " ، "
         },
         {
-          "label": "فَقِيرًۭا",
+          "label": "فَقِيرًا",
           "ruleId": "p77_u_2_4",
           "targetTokenId": "p77_w13",
           "suffix": "."
@@ -883,7 +883,7 @@ window.MUSHAF_PAGES[77] = {
           "suffix": " / "
         },
         {
-          "label": "نِحْلَةًۭ (وقفًا)",
+          "label": "نِحْلَةً (وقفًا)",
           "ruleId": "p77_u_5_3",
           "targetTokenId": "p77_w22",
           "suffix": "."
@@ -901,7 +901,7 @@ window.MUSHAF_PAGES[77] = {
           "suffix": " ، "
         },
         {
-          "label": "فَكُلُوهُ هَنِيٓـًۭٔا",
+          "label": "فَكُلُوهُ هَنِيٓـًٔا",
           "ruleId": "p77_u_6_2",
           "targetTokenId": "p77_w9",
           "suffix": " ، "
@@ -949,13 +949,13 @@ window.MUSHAF_PAGES[77] = {
           "suffix": " ، "
         },
         {
-          "label": "كَثِيرًۭا وَنِسَآءًۭ ۚ وَٱتَّقُوا۟",
+          "label": "كَثِيرًا وَنِسَآءً ۚ وَٱتَّقُوا۟",
           "ruleId": "p77_u_9_2",
           "targetTokenId": "p77_w10",
           "suffix": " ، "
         },
         {
-          "label": "قِيَـٰمًۭا وَٱرْزُقُوهُمْ",
+          "label": "قِيَـٰمًا وَٱرْزُقُوهُمْ",
           "ruleId": "p77_u_9_3",
           "targetTokenId": "p77_w4",
           "suffix": " ، "
@@ -991,7 +991,7 @@ window.MUSHAF_PAGES[77] = {
       "category": "وقف (حمزة)",
       "entries": [
         {
-          "label": "نِسَآءًۭ",
+          "label": "نِسَآءً",
           "ruleId": "p77_u_11_1",
           "targetTokenId": "p77_w33",
           "suffix": " / "
@@ -1009,7 +1009,7 @@ window.MUSHAF_PAGES[77] = {
           "suffix": " / "
         },
         {
-          "label": "مَّرِيٓـًۭٔا",
+          "label": "مَّرِيٓـًٔا",
           "ruleId": "p77_u_11_4",
           "targetTokenId": "p77_w43",
           "suffix": " / "
@@ -1161,14 +1161,14 @@ window.MUSHAF_PAGES[77] = {
         "text": "مِّن"
       },
       {
-        "text": "نَّفْسٍۢ",
+        "text": "نَّفْسٍ",
         "id": "p77_w30",
         "ruleIds": [
           "p77_u_9_1"
         ]
       },
       {
-        "text": "وَٰحِدَةٍۢ",
+        "text": "وَٰحِدَةٍ",
         "id": "p77_w31",
         "ruleIds": [
           "p77_u_9_1"
@@ -1196,10 +1196,10 @@ window.MUSHAF_PAGES[77] = {
         "text": "مِنْهُمَا"
       },
       {
-        "text": "رِجَالًۭا"
+        "text": "رِجَالًا"
       },
       {
-        "text": "كَثِيرًۭا",
+        "text": "كَثِيرًا",
         "id": "p77_w10",
         "ruleIds": [
           "p77_u_2_1",
@@ -1207,7 +1207,7 @@ window.MUSHAF_PAGES[77] = {
         ]
       },
       {
-        "text": "وَنِسَآءًۭ",
+        "text": "وَنِسَآءً",
         "id": "p77_w33",
         "ruleIds": [
           "p77_u_9_2",
@@ -1270,7 +1270,7 @@ window.MUSHAF_PAGES[77] = {
         "text": "عَلَيْكُمْ"
       },
       {
-        "text": "رَقِيبًۭا"
+        "text": "رَقِيبًا"
       },
       {
         "text": "۝١",
@@ -1347,10 +1347,10 @@ window.MUSHAF_PAGES[77] = {
         "text": "كَانَ"
       },
       {
-        "text": "حُوبًۭا"
+        "text": "حُوبًا"
       },
       {
-        "text": "كَبِيرًۭا",
+        "text": "كَبِيرًا",
         "id": "p77_w11",
         "ruleIds": [
           "p77_u_2_2"
@@ -1509,7 +1509,7 @@ window.MUSHAF_PAGES[77] = {
         "text": "صَدُقَـٰتِهِنَّ"
       },
       {
-        "text": "نِحْلَةًۭ",
+        "text": "نِحْلَةً",
         "id": "p77_w22",
         "ruleIds": [
           "p77_u_5_3"
@@ -1532,7 +1532,7 @@ window.MUSHAF_PAGES[77] = {
         "text": "عَن"
       },
       {
-        "text": "شَىْءٍۢ",
+        "text": "شَىْءٍ",
         "id": "p77_w17",
         "ruleIds": [
           "p77_u_4_1"
@@ -1546,7 +1546,7 @@ window.MUSHAF_PAGES[77] = {
         ]
       },
       {
-        "text": "نَفْسًۭا"
+        "text": "نَفْسًا"
       },
       {
         "text": "فَكُلُوهُ",
@@ -1560,7 +1560,7 @@ window.MUSHAF_PAGES[77] = {
     ],
     [
       {
-        "text": "هَنِيٓـًۭٔا",
+        "text": "هَنِيٓـًٔا",
         "id": "p77_w24",
         "ruleIds": [
           "p77_u_6_2"
@@ -1568,7 +1568,7 @@ window.MUSHAF_PAGES[77] = {
         "pairWith": "p77_w9"
       },
       {
-        "text": "مَّرِيٓـًۭٔا",
+        "text": "مَّرِيٓـًٔا",
         "id": "p77_w43",
         "ruleIds": [
           "p77_u_11_4"
@@ -1615,7 +1615,7 @@ window.MUSHAF_PAGES[77] = {
     ],
     [
       {
-        "text": "قِيَـٰمًۭا",
+        "text": "قِيَـٰمًا",
         "id": "p77_w4",
         "ruleIds": [
           "p77_qiyaman_77",
@@ -1645,10 +1645,10 @@ window.MUSHAF_PAGES[77] = {
         "text": "لَهُمْ"
       },
       {
-        "text": "قَوْلًۭا"
+        "text": "قَوْلًا"
       },
       {
-        "text": "مَّعْرُوفًۭا"
+        "text": "مَّعْرُوفًا"
       },
       {
         "text": "۝٥",
@@ -1692,7 +1692,7 @@ window.MUSHAF_PAGES[77] = {
         "text": "مِّنْهُمْ"
       },
       {
-        "text": "رُشْدًۭا"
+        "text": "رُشْدًا"
       },
       {
         "text": "فَٱدْفَعُوٓا۟"
@@ -1728,7 +1728,7 @@ window.MUSHAF_PAGES[77] = {
         "text": "تَأْكُلُوهَآ"
       },
       {
-        "text": "إِسْرَافًۭا",
+        "text": "إِسْرَافًا",
         "id": "p77_w12",
         "ruleIds": [
           "p77_u_2_3",
@@ -1773,7 +1773,7 @@ window.MUSHAF_PAGES[77] = {
     ],
     [
       {
-        "text": "غَنِيًّۭا"
+        "text": "غَنِيًّا"
       },
       {
         "text": "فَلْيَسْتَعْفِفْ"
@@ -1789,7 +1789,7 @@ window.MUSHAF_PAGES[77] = {
         "text": "كَانَ"
       },
       {
-        "text": "فَقِيرًۭا",
+        "text": "فَقِيرًا",
         "id": "p77_w13",
         "ruleIds": [
           "p77_u_2_4"
@@ -1863,7 +1863,7 @@ window.MUSHAF_PAGES[77] = {
         "text": "بِٱللَّهِ"
       },
       {
-        "text": "حَسِيبًۭا"
+        "text": "حَسِيبًا"
       },
       {
         "text": "۝٦",

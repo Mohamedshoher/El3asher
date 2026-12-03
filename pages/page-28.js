@@ -1228,7 +1228,7 @@ window.MUSHAF_PAGES[28] = {
         "text": "مِن"
       },
       {
-        "text": "مُّوصٍۢ",
+        "text": "مُّوصٍ",
         "id": "p28_w1",
         "ruleIds": [
           "p28_musin"
@@ -1242,7 +1242,7 @@ window.MUSHAF_PAGES[28] = {
         "text": "أَوْ"
       },
       {
-        "text": "إِثْمًۭا"
+        "text": "إِثْمًا"
       },
       {
         "text": "فَأَصْلَحَ",
@@ -1280,10 +1280,10 @@ window.MUSHAF_PAGES[28] = {
         "text": "ٱللَّهَ"
       },
       {
-        "text": "غَفُورٌۭ"
+        "text": "غَفُورٌ"
       },
       {
-        "text": "رَّحِيمٌۭ"
+        "text": "رَّحِيمٌ"
       },
       {
         "text": "۝١٨٢",
@@ -1344,10 +1344,10 @@ window.MUSHAF_PAGES[28] = {
         "isAyahEnd": true
       },
       {
-        "text": "أَيَّامًۭا"
+        "text": "أَيَّامًا"
       },
       {
-        "text": "مَّعْدُودَٰتٍۢ"
+        "text": "مَّعْدُودَٰتٍ"
       },
       {
         "text": "ۚ",
@@ -1374,10 +1374,10 @@ window.MUSHAF_PAGES[28] = {
         "text": "عَلَىٰ"
       },
       {
-        "text": "سَفَرٍۢ"
+        "text": "سَفَرٍ"
       },
       {
-        "text": "فَعِدَّةٌۭ"
+        "text": "فَعِدَّةٌ"
       },
       {
         "text": "مِّنْ"
@@ -1414,7 +1414,7 @@ window.MUSHAF_PAGES[28] = {
         "text": "يُطِيقُونَهُۥ"
       },
       {
-        "text": "فِدْيَةٌۭ",
+        "text": "فِدْيَةٌ",
         "id": "p28_w2",
         "ruleIds": [
           "p28_fidyatun"
@@ -1432,7 +1432,7 @@ window.MUSHAF_PAGES[28] = {
         "pairWith": "p28_w4"
       },
       {
-        "text": "مِسْكِينٍۢ",
+        "text": "مِسْكِينٍ",
         "id": "p28_w4",
         "ruleIds": [
           "p28_fidyatun",
@@ -1466,7 +1466,7 @@ window.MUSHAF_PAGES[28] = {
         "pairWith": "p28_w5"
       },
       {
-        "text": "خَيْرًۭا",
+        "text": "خَيْرًا",
         "id": "p28_w13",
         "ruleIds": [
           "p28_u_2_1"
@@ -1481,7 +1481,7 @@ window.MUSHAF_PAGES[28] = {
         "farshBadge": "١٨٤"
       },
       {
-        "text": "خَيْرٌۭ",
+        "text": "خَيْرٌ",
         "id": "p28_w14",
         "ruleIds": [
           "p28_u_2_2"
@@ -1503,7 +1503,7 @@ window.MUSHAF_PAGES[28] = {
         "text": "تَصُومُوا۟"
       },
       {
-        "text": "خَيْرٌۭ",
+        "text": "خَيْرٌ",
         "id": "p28_w15",
         "ruleIds": [
           "p28_u_2_2"
@@ -1565,7 +1565,7 @@ window.MUSHAF_PAGES[28] = {
         "farshBadge": "١٨٥"
       },
       {
-        "text": "هُدًۭى",
+        "text": "هُدًى",
         "id": "p28_w20",
         "ruleIds": [
           "p28_u_5_2"
@@ -1581,7 +1581,7 @@ window.MUSHAF_PAGES[28] = {
     ],
     [
       {
-        "text": "وَبَيِّنَـٰتٍۢ"
+        "text": "وَبَيِّنَـٰتٍ"
       },
       {
         "text": "مِّنَ"
@@ -1641,10 +1641,10 @@ window.MUSHAF_PAGES[28] = {
         "text": "عَلَىٰ"
       },
       {
-        "text": "سَفَرٍۢ"
+        "text": "سَفَرٍ"
       },
       {
-        "text": "فَعِدَّةٌۭ"
+        "text": "فَعِدَّةٌ"
       },
       {
         "text": "مِّنْ"

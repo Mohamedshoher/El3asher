@@ -392,10 +392,10 @@ window.MUSHAF_PAGES[42] = {
       "id": "p42_u_5_1",
       "type": "usul",
       "usulGroupId": "p42_row_5",
-      "wordDisplay": "بِشَىْءٍۢ",
+      "wordDisplay": "بِشَىْءٍ",
       "ayah": "٢٥٥",
       "categoryLabel": "مد اللين المهموز (لورش)",
-      "title": "مد اللين المهموز (لورش) — بِشَىْءٍۢ",
+      "title": "مد اللين المهموز (لورش) — بِشَىْءٍ",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -483,10 +483,10 @@ window.MUSHAF_PAGES[42] = {
       "id": "p42_u_6_5",
       "type": "usul",
       "usulGroupId": "p42_row_6",
-      "wordDisplay": "شَفَـٰعَةٌۭ",
+      "wordDisplay": "شَفَـٰعَةٌ",
       "ayah": "٢٥٤",
       "categoryLabel": "الممال والمقلل",
-      "title": "الممال والمقلل — شَفَـٰعَةٌۭ",
+      "title": "الممال والمقلل — شَفَـٰعَةٌ",
       "readerBadge": "الكسائي",
       "qariIds": [
         "kisai"
@@ -498,10 +498,10 @@ window.MUSHAF_PAGES[42] = {
       "id": "p42_u_7_1",
       "type": "usul",
       "usulGroupId": "p42_row_7",
-      "wordDisplay": "يَأْتِىَ يَوْمٌۭ",
+      "wordDisplay": "يَأْتِىَ يَوْمٌ",
       "ayah": "٢٥٤",
       "categoryLabel": "المدغم الكبير (للسوسي)",
-      "title": "المدغم الكبير (للسوسي) — يَأْتِىَ يَوْمٌۭ",
+      "title": "المدغم الكبير (للسوسي) — يَأْتِىَ يَوْمٌ",
       "readerBadge": "السوسي",
       "qariIds": [
         "abu_amr"
@@ -577,10 +577,10 @@ window.MUSHAF_PAGES[42] = {
       "id": "p42_u_8_3",
       "type": "usul",
       "usulGroupId": "p42_row_8",
-      "wordDisplay": "وَيُؤْمِنۢ",
+      "wordDisplay": "وَيُؤْمِن",
       "ayah": "٢٥٦",
       "categoryLabel": "تغيير الهمز",
-      "title": "تغيير الهمز — وَيُؤْمِنۢ",
+      "title": "تغيير الهمز — وَيُؤْمِن",
       "readerBadge": "ورش، السوسي، أبو جعفر",
       "qariIds": [
         "abu_amr",
@@ -594,10 +594,10 @@ window.MUSHAF_PAGES[42] = {
       "id": "p42_u_9_1",
       "type": "usul",
       "usulGroupId": "p42_row_9",
-      "wordDisplay": "دَرَجَـٰتٍۢ وَءَاتَيْنَا",
+      "wordDisplay": "دَرَجَـٰتٍ وَءَاتَيْنَا",
       "ayah": "٢٥٣",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — دَرَجَـٰتٍۢ وَءَاتَيْنَا",
+      "title": "ترك الغنة (لخلف) — دَرَجَـٰتٍ وَءَاتَيْنَا",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -624,10 +624,10 @@ window.MUSHAF_PAGES[42] = {
       "id": "p42_u_9_3",
       "type": "usul",
       "usulGroupId": "p42_row_9",
-      "wordDisplay": "خُلَّةٌۭ وَلَا",
+      "wordDisplay": "خُلَّةٌ وَلَا",
       "ayah": "٢٥٤",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — خُلَّةٌۭ وَلَا",
+      "title": "ترك الغنة (لخلف) — خُلَّةٌ وَلَا",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -639,10 +639,10 @@ window.MUSHAF_PAGES[42] = {
       "id": "p42_u_9_4",
       "type": "usul",
       "usulGroupId": "p42_row_9",
-      "wordDisplay": "شَفَـٰعَةٌۭ وَٱلْكَـٰفِرُونَ",
+      "wordDisplay": "شَفَـٰعَةٌ وَٱلْكَـٰفِرُونَ",
       "ayah": "٢٥٤",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — شَفَـٰعَةٌۭ وَٱلْكَـٰفِرُونَ",
+      "title": "ترك الغنة (لخلف) — شَفَـٰعَةٌ وَٱلْكَـٰفِرُونَ",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -654,10 +654,10 @@ window.MUSHAF_PAGES[42] = {
       "id": "p42_u_9_5",
       "type": "usul",
       "usulGroupId": "p42_row_9",
-      "wordDisplay": "سِنَةٌۭ وَلَا",
+      "wordDisplay": "سِنَةٌ وَلَا",
       "ayah": "٢٥٥",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — سِنَةٌۭ وَلَا",
+      "title": "ترك الغنة (لخلف) — سِنَةٌ وَلَا",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -844,7 +844,7 @@ window.MUSHAF_PAGES[42] = {
       "category": "مد اللين المهموز (لورش)",
       "entries": [
         {
-          "label": "بِشَىْءٍۢ",
+          "label": "بِشَىْءٍ",
           "ruleId": "p42_u_5_1",
           "targetTokenId": "p42_w18",
           "suffix": "."
@@ -880,7 +880,7 @@ window.MUSHAF_PAGES[42] = {
           "suffix": " / "
         },
         {
-          "label": "شَفَـٰعَةٌۭ",
+          "label": "شَفَـٰعَةٌ",
           "ruleId": "p42_u_6_5",
           "targetTokenId": "p42_w5",
           "suffix": " (وقفًا)."
@@ -892,7 +892,7 @@ window.MUSHAF_PAGES[42] = {
       "category": "المدغم الكبير (للسوسي)",
       "entries": [
         {
-          "label": "يَأْتِىَ يَوْمٌۭ",
+          "label": "يَأْتِىَ يَوْمٌ",
           "ruleId": "p42_u_7_1",
           "targetTokenId": "p42_w25",
           "suffix": " ، "
@@ -928,7 +928,7 @@ window.MUSHAF_PAGES[42] = {
           "suffix": " ، "
         },
         {
-          "label": "وَيُؤْمِنۢ",
+          "label": "وَيُؤْمِن",
           "ruleId": "p42_u_8_3",
           "targetTokenId": "p42_w32",
           "suffix": "."
@@ -940,7 +940,7 @@ window.MUSHAF_PAGES[42] = {
       "category": "ترك الغنة (لخلف)",
       "entries": [
         {
-          "label": "دَرَجَـٰتٍۢ وَءَاتَيْنَا",
+          "label": "دَرَجَـٰتٍ وَءَاتَيْنَا",
           "ruleId": "p42_u_9_1",
           "targetTokenId": "p42_w33",
           "suffix": " ، "
@@ -952,19 +952,19 @@ window.MUSHAF_PAGES[42] = {
           "suffix": " ، "
         },
         {
-          "label": "خُلَّةٌۭ وَلَا",
+          "label": "خُلَّةٌ وَلَا",
           "ruleId": "p42_u_9_3",
           "targetTokenId": "p42_w4",
           "suffix": " ، "
         },
         {
-          "label": "شَفَـٰعَةٌۭ وَٱلْكَـٰفِرُونَ",
+          "label": "شَفَـٰعَةٌ وَٱلْكَـٰفِرُونَ",
           "ruleId": "p42_u_9_4",
           "targetTokenId": "p42_w5",
           "suffix": " ، "
         },
         {
-          "label": "سِنَةٌۭ وَلَا",
+          "label": "سِنَةٌ وَلَا",
           "ruleId": "p42_u_9_5",
           "targetTokenId": "p42_w36",
           "suffix": " ، "
@@ -1123,7 +1123,7 @@ window.MUSHAF_PAGES[42] = {
         "text": "عَلَىٰ"
       },
       {
-        "text": "بَعْضٍۢ"
+        "text": "بَعْضٍ"
       },
       {
         "text": "ۘ",
@@ -1154,7 +1154,7 @@ window.MUSHAF_PAGES[42] = {
         "text": "بَعْضَهُمْ"
       },
       {
-        "text": "دَرَجَـٰتٍۢ",
+        "text": "دَرَجَـٰتٍ",
         "id": "p42_w33",
         "ruleIds": [
           "p42_u_9_1"
@@ -1387,7 +1387,7 @@ window.MUSHAF_PAGES[42] = {
         "pairWith": "p42_w26"
       },
       {
-        "text": "يَوْمٌۭ",
+        "text": "يَوْمٌ",
         "id": "p42_w26",
         "ruleIds": [
           "p42_u_7_1"
@@ -1404,7 +1404,7 @@ window.MUSHAF_PAGES[42] = {
         "pairWith": "p42_w3"
       },
       {
-        "text": "بَيْعٌۭ",
+        "text": "بَيْعٌ",
         "id": "p42_w3",
         "ruleIds": [
           "p42_la_bayun"
@@ -1423,7 +1423,7 @@ window.MUSHAF_PAGES[42] = {
         "text": "وَلَا"
       },
       {
-        "text": "خُلَّةٌۭ",
+        "text": "خُلَّةٌ",
         "id": "p42_w4",
         "ruleIds": [
           "p42_la_bayun",
@@ -1443,7 +1443,7 @@ window.MUSHAF_PAGES[42] = {
     ],
     [
       {
-        "text": "شَفَـٰعَةٌۭ",
+        "text": "شَفَـٰعَةٌ",
         "id": "p42_w5",
         "ruleIds": [
           "p42_la_bayun",
@@ -1524,7 +1524,7 @@ window.MUSHAF_PAGES[42] = {
         ]
       },
       {
-        "text": "سِنَةٌۭ",
+        "text": "سِنَةٌ",
         "id": "p42_w36",
         "ruleIds": [
           "p42_u_9_5"
@@ -1540,7 +1540,7 @@ window.MUSHAF_PAGES[42] = {
         "pairWith": "p42_w36"
       },
       {
-        "text": "نَوْمٌۭ"
+        "text": "نَوْمٌ"
       },
       {
         "text": "ۚ",
@@ -1662,7 +1662,7 @@ window.MUSHAF_PAGES[42] = {
         "text": "يُحِيطُونَ"
       },
       {
-        "text": "بِشَىْءٍۢ",
+        "text": "بِشَىْءٍ",
         "id": "p42_w18",
         "ruleIds": [
           "p42_u_5_1"

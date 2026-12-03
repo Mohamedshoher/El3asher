@@ -799,7 +799,7 @@ window.MUSHAF_PAGES[21] = {
     ],
     [
       {
-        "text": "حَنِيفًۭا",
+        "text": "حَنِيفًا",
         "id": "p21_w29",
         "ruleIds": [
           "p21_u_6_1"
@@ -946,7 +946,7 @@ window.MUSHAF_PAGES[21] = {
         "text": "بَيْنَ"
       },
       {
-        "text": "أَحَدٍۢ"
+        "text": "أَحَدٍ"
       },
       {
         "text": "مِّنْهُمْ"
@@ -1030,7 +1030,7 @@ window.MUSHAF_PAGES[21] = {
         "text": "فِى"
       },
       {
-        "text": "شِقَاقٍۢ"
+        "text": "شِقَاقٍ"
       },
       {
         "text": "ۖ",
@@ -1093,7 +1093,7 @@ window.MUSHAF_PAGES[21] = {
         "text": "ٱللَّهِ"
       },
       {
-        "text": "صِبْغَةًۭ",
+        "text": "صِبْغَةً",
         "id": "p21_w20",
         "ruleIds": [
           "p21_u_3_4",
@@ -1347,7 +1347,7 @@ window.MUSHAF_PAGES[21] = {
         "text": "تِلْكَ"
       },
       {
-        "text": "أُمَّةٌۭ"
+        "text": "أُمَّةٌ"
       },
       {
         "text": "قَدْ"

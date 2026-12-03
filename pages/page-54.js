@@ -15,15 +15,15 @@ window.MUSHAF_PAGES[54] = {
       "id": "p54_raufun_54",
       "type": "farsh",
       "farshNumber": "٣٠",
-      "wordDisplay": "رَءُوفٌۢ",
+      "wordDisplay": "رَءُوفٌ",
       "ayah": "٣٠",
       "categoryLabel": "فرش الحروف",
-      "title": "رَءُوفٌۢ (فرش ٣٠)",
+      "title": "رَءُوفٌ (فرش ٣٠)",
       "readingsCount": "فيها قراءتان",
       "readings": [
         {
           "num": "١",
-          "text": "رَءُوفٌۢ",
+          "text": "رَءُوفٌ",
           "colorClass": "reading-green",
           "readers": "نافع ، ابن كثير ، ابن عامر ، حفص ، أبو جعفر",
           "qariIds": [
@@ -38,7 +38,7 @@ window.MUSHAF_PAGES[54] = {
         },
         {
           "num": "٢",
-          "text": "رَؤُفٌۢ",
+          "text": "رَؤُفٌ",
           "colorClass": "reading-blue",
           "readers": "أبو عمرو ، شعبة ، حمزة ، الكسائي ، يعقوب ، خلف",
           "qariIds": [
@@ -70,7 +70,7 @@ window.MUSHAF_PAGES[54] = {
         "warsh",
         "yaqub"
       ],
-      "explanation": "قصر أبو عمرو وشعبة وحمزة والكسائي ويعقوب وخلف (رَؤُفٌۢ) بحذف الواو، ومدّها الباقون."
+      "explanation": "قصر أبو عمرو وشعبة وحمزة والكسائي ويعقوب وخلف (رَؤُفٌ) بحذف الواو، ومدّها الباقون."
     },
     "p54_wadat_54": {
       "id": "p54_wadat_54",
@@ -358,10 +358,10 @@ window.MUSHAF_PAGES[54] = {
       "id": "p54_u_2_1",
       "type": "usul",
       "usulGroupId": "p54_row_2",
-      "wordDisplay": "رَءُوفٌۢ",
+      "wordDisplay": "رَءُوفٌ",
       "ayah": "٣٠",
       "categoryLabel": "مدّ البدل (لورش)",
-      "title": "مدّ البدل (لورش) — رَءُوفٌۢ",
+      "title": "مدّ البدل (لورش) — رَءُوفٌ",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -540,10 +540,10 @@ window.MUSHAF_PAGES[54] = {
       "id": "p54_u_5_1",
       "type": "usul",
       "usulGroupId": "p54_row_5",
-      "wordDisplay": "مُّحْضَرًۭا وَمَا",
+      "wordDisplay": "مُّحْضَرًا وَمَا",
       "ayah": "٣٠",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — مُّحْضَرًۭا وَمَا",
+      "title": "ترك الغنة (لخلف) — مُّحْضَرًا وَمَا",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -555,10 +555,10 @@ window.MUSHAF_PAGES[54] = {
       "id": "p54_u_5_2",
       "type": "usul",
       "usulGroupId": "p54_row_5",
-      "wordDisplay": "بَعِيدًۭا وَيُحَذِّرُكُمُ",
+      "wordDisplay": "بَعِيدًا وَيُحَذِّرُكُمُ",
       "ayah": "٣٠",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — بَعِيدًۭا وَيُحَذِّرُكُمُ",
+      "title": "ترك الغنة (لخلف) — بَعِيدًا وَيُحَذِّرُكُمُ",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -570,10 +570,10 @@ window.MUSHAF_PAGES[54] = {
       "id": "p54_u_5_3",
       "type": "usul",
       "usulGroupId": "p54_row_5",
-      "wordDisplay": "وَنُوحًۭا وَءَالَ",
+      "wordDisplay": "وَنُوحًا وَءَالَ",
       "ayah": "٣٣",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — وَنُوحًۭا وَءَالَ",
+      "title": "ترك الغنة (لخلف) — وَنُوحًا وَءَالَ",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -585,10 +585,10 @@ window.MUSHAF_PAGES[54] = {
       "id": "p54_u_5_4",
       "type": "usul",
       "usulGroupId": "p54_row_5",
-      "wordDisplay": "نَبَاتًا حَسَنًۭا وَكَفَّلَهَا",
+      "wordDisplay": "نَبَاتًا حَسَنًا وَكَفَّلَهَا",
       "ayah": "٣٧",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — نَبَاتًا حَسَنًۭا وَكَفَّلَهَا",
+      "title": "ترك الغنة (لخلف) — نَبَاتًا حَسَنًا وَكَفَّلَهَا",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -615,10 +615,10 @@ window.MUSHAF_PAGES[54] = {
       "id": "p54_u_6_1",
       "type": "usul",
       "usulGroupId": "p54_row_6",
-      "wordDisplay": "مِنْ خَيْرٍۢ",
+      "wordDisplay": "مِنْ خَيْرٍ",
       "ayah": "٣٠",
       "categoryLabel": "إخفاء أبي جعفر",
-      "title": "إخفاء أبي جعفر — مِنْ خَيْرٍۢ",
+      "title": "إخفاء أبي جعفر — مِنْ خَيْرٍ",
       "readerBadge": "أبو جعفر",
       "qariIds": [
         "abu_jafar"
@@ -698,7 +698,7 @@ window.MUSHAF_PAGES[54] = {
     {
       "ruleId": "p54_raufun_54",
       "number": "٣٠",
-      "word": "رَءُوفٌۢ",
+      "word": "رَءُوفٌ",
       "shahidRef": "1",
       "targetTokenId": "p54_w1"
     },
@@ -755,7 +755,7 @@ window.MUSHAF_PAGES[54] = {
       "category": "مدّ البدل (لورش)",
       "entries": [
         {
-          "label": "رَءُوفٌۢ",
+          "label": "رَءُوفٌ",
           "ruleId": "p54_u_2_1",
           "targetTokenId": "p54_w1",
           "suffix": " ، "
@@ -839,25 +839,25 @@ window.MUSHAF_PAGES[54] = {
       "category": "ترك الغنة (لخلف)",
       "entries": [
         {
-          "label": "مُّحْضَرًۭا وَمَا",
+          "label": "مُّحْضَرًا وَمَا",
           "ruleId": "p54_u_5_1",
           "targetTokenId": "p54_w23",
           "suffix": " ، "
         },
         {
-          "label": "بَعِيدًۭا وَيُحَذِّرُكُمُ",
+          "label": "بَعِيدًا وَيُحَذِّرُكُمُ",
           "ruleId": "p54_u_5_2",
           "targetTokenId": "p54_w25",
           "suffix": " ، "
         },
         {
-          "label": "وَنُوحًۭا وَءَالَ",
+          "label": "وَنُوحًا وَءَالَ",
           "ruleId": "p54_u_5_3",
           "targetTokenId": "p54_w26",
           "suffix": " ، "
         },
         {
-          "label": "نَبَاتًا حَسَنًۭا وَكَفَّلَهَا",
+          "label": "نَبَاتًا حَسَنًا وَكَفَّلَهَا",
           "ruleId": "p54_u_5_4",
           "targetTokenId": "p54_w27",
           "suffix": " ، "
@@ -875,7 +875,7 @@ window.MUSHAF_PAGES[54] = {
       "category": "إخفاء أبي جعفر",
       "entries": [
         {
-          "label": "مِنْ خَيْرٍۢ",
+          "label": "مِنْ خَيْرٍ",
           "ruleId": "p54_u_6_1",
           "targetTokenId": "p54_w30",
           "suffix": "."
@@ -1014,7 +1014,7 @@ window.MUSHAF_PAGES[54] = {
         "text": "كُلُّ"
       },
       {
-        "text": "نَفْسٍۢ"
+        "text": "نَفْسٍ"
       },
       {
         "text": "مَّا"
@@ -1031,7 +1031,7 @@ window.MUSHAF_PAGES[54] = {
         "pairWith": "p54_w31"
       },
       {
-        "text": "خَيْرٍۢ",
+        "text": "خَيْرٍ",
         "id": "p54_w31",
         "ruleIds": [
           "p54_u_6_1"
@@ -1039,7 +1039,7 @@ window.MUSHAF_PAGES[54] = {
         "pairWith": "p54_w30"
       },
       {
-        "text": "مُّحْضَرًۭا",
+        "text": "مُّحْضَرًا",
         "id": "p54_w23",
         "ruleIds": [
           "p54_u_5_1"
@@ -1063,7 +1063,7 @@ window.MUSHAF_PAGES[54] = {
         "text": "مِن"
       },
       {
-        "text": "سُوٓءٍۢ"
+        "text": "سُوٓءٍ"
       },
       {
         "text": "تَوَدُّ"
@@ -1084,7 +1084,7 @@ window.MUSHAF_PAGES[54] = {
         "text": "أَمَدًۢا"
       },
       {
-        "text": "بَعِيدًۭا",
+        "text": "بَعِيدًا",
         "id": "p54_w25",
         "ruleIds": [
           "p54_u_5_2"
@@ -1188,10 +1188,10 @@ window.MUSHAF_PAGES[54] = {
         "text": "وَٱللَّهُ"
       },
       {
-        "text": "غَفُورٌۭ"
+        "text": "غَفُورٌ"
       },
       {
-        "text": "رَّحِيمٌۭ"
+        "text": "رَّحِيمٌ"
       }
     ],
     [
@@ -1271,7 +1271,7 @@ window.MUSHAF_PAGES[54] = {
         ]
       },
       {
-        "text": "وَنُوحًۭا",
+        "text": "وَنُوحًا",
         "id": "p54_w26",
         "ruleIds": [
           "p54_u_5_3"
@@ -1326,7 +1326,7 @@ window.MUSHAF_PAGES[54] = {
         "text": "مِنۢ"
       },
       {
-        "text": "بَعْضٍۢ"
+        "text": "بَعْضٍ"
       },
       {
         "text": "ۗ",
@@ -1391,7 +1391,7 @@ window.MUSHAF_PAGES[54] = {
         "text": "بَطْنِى"
       },
       {
-        "text": "مُحَرَّرًۭا"
+        "text": "مُحَرَّرًا"
       },
       {
         "text": "فَتَقَبَّلْ"
@@ -1566,7 +1566,7 @@ window.MUSHAF_PAGES[54] = {
     ],
     [
       {
-        "text": "حَسَنٍۢ"
+        "text": "حَسَنٍ"
       },
       {
         "text": "وَأَنۢبَتَهَا"
@@ -1575,7 +1575,7 @@ window.MUSHAF_PAGES[54] = {
         "text": "نَبَاتًا"
       },
       {
-        "text": "حَسَنًۭا",
+        "text": "حَسَنًا",
         "id": "p54_w27",
         "ruleIds": [
           "p54_u_5_4"
@@ -1640,7 +1640,7 @@ window.MUSHAF_PAGES[54] = {
         "text": "عِندَهَا"
       },
       {
-        "text": "رِزْقًۭا"
+        "text": "رِزْقًا"
       },
       {
         "text": "ۖ",

@@ -937,7 +937,7 @@ window.MUSHAF_PAGES[34] = {
         "farshBadge": "٢١٦"
       },
       {
-        "text": "كُرْهٌۭ"
+        "text": "كُرْهٌ"
       },
       {
         "text": "لَّكُمْ"
@@ -962,7 +962,7 @@ window.MUSHAF_PAGES[34] = {
     ],
     [
       {
-        "text": "شَيْـًۭٔا",
+        "text": "شَيْـًٔا",
         "id": "p34_w21",
         "ruleIds": [
           "p34_u_5_1",
@@ -981,7 +981,7 @@ window.MUSHAF_PAGES[34] = {
         "pairWith": "p34_w21"
       },
       {
-        "text": "خَيْرٌۭ",
+        "text": "خَيْرٌ",
         "id": "p34_w15",
         "ruleIds": [
           "p34_u_3_1"
@@ -1008,7 +1008,7 @@ window.MUSHAF_PAGES[34] = {
         "text": "تُحِبُّوا۟"
       },
       {
-        "text": "شَيْـًۭٔا",
+        "text": "شَيْـًٔا",
         "id": "p34_w22",
         "ruleIds": [
           "p34_u_5_1",
@@ -1027,7 +1027,7 @@ window.MUSHAF_PAGES[34] = {
         "pairWith": "p34_w22"
       },
       {
-        "text": "شَرٌّۭ"
+        "text": "شَرٌّ"
       },
       {
         "text": "لَّكُمْ"
@@ -1072,7 +1072,7 @@ window.MUSHAF_PAGES[34] = {
         "text": "ٱلْحَرَامِ"
       },
       {
-        "text": "قِتَالٍۢ"
+        "text": "قِتَالٍ"
       },
       {
         "text": "فِيهِ",
@@ -1089,7 +1089,7 @@ window.MUSHAF_PAGES[34] = {
         "text": "قُلْ"
       },
       {
-        "text": "قِتَالٌۭ"
+        "text": "قِتَالٌ"
       },
       {
         "text": "فِيهِ",
@@ -1099,7 +1099,7 @@ window.MUSHAF_PAGES[34] = {
         ]
       },
       {
-        "text": "كَبِيرٌۭ",
+        "text": "كَبِيرٌ",
         "id": "p34_w16",
         "ruleIds": [
           "p34_u_3_2",
@@ -1262,7 +1262,7 @@ window.MUSHAF_PAGES[34] = {
         "farshBadge": "٢١٦"
       },
       {
-        "text": "كَافِرٌۭ"
+        "text": "كَافِرٌ"
       },
       {
         "text": "فَأُو۟لَـٰٓئِكَ"
@@ -1386,10 +1386,10 @@ window.MUSHAF_PAGES[34] = {
         "text": "وَٱللَّهُ"
       },
       {
-        "text": "غَفُورٌۭ"
+        "text": "غَفُورٌ"
       },
       {
-        "text": "رَّحِيمٌۭ"
+        "text": "رَّحِيمٌ"
       },
       {
         "text": "۝٢١٨",
@@ -1429,7 +1429,7 @@ window.MUSHAF_PAGES[34] = {
         "farshBadge": "٢١٩"
       },
       {
-        "text": "إِثْمٌۭ",
+        "text": "إِثْمٌ",
         "id": "p34_w6",
         "ruleIds": [
           "p34_ithmun_kabirun"
@@ -1438,7 +1438,7 @@ window.MUSHAF_PAGES[34] = {
         "pairWith": "p34_w7"
       },
       {
-        "text": "كَبِيرٌۭ",
+        "text": "كَبِيرٌ",
         "id": "p34_w7",
         "ruleIds": [
           "p34_ithmun_kabirun",

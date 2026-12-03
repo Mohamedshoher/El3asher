@@ -255,15 +255,15 @@ window.MUSHAF_PAGES[56] = {
       "id": "p56_fayakunu_tayran",
       "type": "farsh",
       "farshNumber": "٤٩",
-      "wordDisplay": "فَيَكُونُ طَيْرًۢا",
+      "wordDisplay": "فَيَكُونُ طَيْرًا",
       "ayah": "٤٩",
       "categoryLabel": "فرش الحروف",
-      "title": "فَيَكُونُ طَيْرًۢا (فرش ٤٩)",
+      "title": "فَيَكُونُ طَيْرًا (فرش ٤٩)",
       "readingsCount": "فيها قراءتان",
       "readings": [
         {
           "num": "١",
-          "text": "فَيَكُونُ طَيْرًۢا",
+          "text": "فَيَكُونُ طَيْرًا",
           "colorClass": "reading-green",
           "readers": "ابن كثير ، أبو عمرو ، ابن عامر ، عاصم ، حمزة ، الكسائي ، خلف",
           "qariIds": [
@@ -276,7 +276,7 @@ window.MUSHAF_PAGES[56] = {
             "khalaf_hamza",
             "kisai"
           ],
-          "note": "بلفظ (طَيْرًۢا)."
+          "note": "بلفظ (طَيْرًا)."
         },
         {
           "num": "٢",
@@ -309,7 +309,7 @@ window.MUSHAF_PAGES[56] = {
         "warsh",
         "yaqub"
       ],
-      "explanation": "قرأ نافع وأبو جعفر ويعقوب (طَائِرًا)، والباقون (طَيْرًۢا)."
+      "explanation": "قرأ نافع وأبو جعفر ويعقوب (طَائِرًا)، والباقون (طَيْرًا)."
     },
     "p56_buyutikum": {
       "id": "p56_buyutikum",
@@ -376,15 +376,15 @@ window.MUSHAF_PAGES[56] = {
       "id": "p56_siratun_56",
       "type": "farsh",
       "farshNumber": "٥١",
-      "wordDisplay": "صِرَٰطٌۭ",
+      "wordDisplay": "صِرَٰطٌ",
       "ayah": "٥١",
       "categoryLabel": "فرش الحروف",
-      "title": "صِرَٰطٌۭ (فرش ٥١)",
+      "title": "صِرَٰطٌ (فرش ٥١)",
       "readingsCount": "فيها ثلاث قراءات",
       "readings": [
         {
           "num": "١",
-          "text": "صِرَٰطٌۭ",
+          "text": "صِرَٰطٌ",
           "colorClass": "reading-green",
           "readers": "نافع ، البزي ، أبو عمرو ، ابن عامر ، عاصم ، خلاد ، الكسائي ، أبو جعفر ، روح ، خلف",
           "qariIds": [
@@ -404,7 +404,7 @@ window.MUSHAF_PAGES[56] = {
         },
         {
           "num": "٢",
-          "text": "سِرَٰطٌۭ",
+          "text": "سِرَٰطٌ",
           "colorClass": "reading-blue",
           "readers": "قنبل ، رويس",
           "qariIds": [
@@ -415,7 +415,7 @@ window.MUSHAF_PAGES[56] = {
         },
         {
           "num": "٣",
-          "text": "صِرَٰطٌۭ (بإشمام الصاد زايًا)",
+          "text": "صِرَٰطٌ (بإشمام الصاد زايًا)",
           "colorClass": "reading-blue",
           "readers": "خلف عن حمزة",
           "qariIds": [
@@ -512,10 +512,10 @@ window.MUSHAF_PAGES[56] = {
       "id": "p56_u_3_1",
       "type": "usul",
       "usulGroupId": "p56_row_3",
-      "wordDisplay": "طَيْرًۢا",
+      "wordDisplay": "طَيْرًا",
       "ayah": "٤٩",
       "categoryLabel": "ترقيق الراءات (لورش)",
-      "title": "ترقيق الراءات (لورش) — طَيْرًۢا",
+      "title": "ترقيق الراءات (لورش) — طَيْرًا",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -542,10 +542,10 @@ window.MUSHAF_PAGES[56] = {
       "id": "p56_u_4_1",
       "type": "usul",
       "usulGroupId": "p56_row_4",
-      "wordDisplay": "لَـَٔايَةًۭ",
+      "wordDisplay": "لَـَٔايَةً",
       "ayah": "٤٩",
       "categoryLabel": "مدّ البدل (لورش)",
-      "title": "مدّ البدل (لورش) — لَـَٔايَةًۭ",
+      "title": "مدّ البدل (لورش) — لَـَٔايَةً",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -557,10 +557,10 @@ window.MUSHAF_PAGES[56] = {
       "id": "p56_u_4_2",
       "type": "usul",
       "usulGroupId": "p56_row_4",
-      "wordDisplay": "بِـَٔايَةٍۢ",
+      "wordDisplay": "بِـَٔايَةٍ",
       "ayah": "٤٩ و ٥٠",
       "categoryLabel": "مدّ البدل (لورش)",
-      "title": "مدّ البدل (لورش) — بِـَٔايَةٍۢ",
+      "title": "مدّ البدل (لورش) — بِـَٔايَةٍ",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -884,10 +884,10 @@ window.MUSHAF_PAGES[56] = {
       "id": "p56_u_10_1",
       "type": "usul",
       "usulGroupId": "p56_row_10",
-      "wordDisplay": "وَكَهْلًۭا وَمِنَ",
+      "wordDisplay": "وَكَهْلًا وَمِنَ",
       "ayah": "٤٦",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — وَكَهْلًۭا وَمِنَ",
+      "title": "ترك الغنة (لخلف) — وَكَهْلًا وَمِنَ",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -899,10 +899,10 @@ window.MUSHAF_PAGES[56] = {
       "id": "p56_u_10_2",
       "type": "usul",
       "usulGroupId": "p56_row_10",
-      "wordDisplay": "وَلَدٌۭ وَلَمْ",
+      "wordDisplay": "وَلَدٌ وَلَمْ",
       "ayah": "٤٧",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — وَلَدٌۭ وَلَمْ",
+      "title": "ترك الغنة (لخلف) — وَلَدٌ وَلَمْ",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -1073,7 +1073,7 @@ window.MUSHAF_PAGES[56] = {
     {
       "ruleId": "p56_fayakunu_tayran",
       "number": "٤٩",
-      "word": "فَيَكُونُ طَيْرًۢا",
+      "word": "فَيَكُونُ طَيْرًا",
       "shahidRef": "5",
       "targetTokenId": "p56_w7"
     },
@@ -1087,7 +1087,7 @@ window.MUSHAF_PAGES[56] = {
     {
       "ruleId": "p56_siratun_56",
       "number": "٥١",
-      "word": "صِرَٰطٌۭ",
+      "word": "صِرَٰطٌ",
       "shahidRef": "7",
       "targetTokenId": "p56_w10"
     }
@@ -1134,7 +1134,7 @@ window.MUSHAF_PAGES[56] = {
       "category": "ترقيق الراءات (لورش)",
       "entries": [
         {
-          "label": "طَيْرًۢا",
+          "label": "طَيْرًا",
           "ruleId": "p56_u_3_1",
           "targetTokenId": "p56_w8",
           "suffix": " ، "
@@ -1152,13 +1152,13 @@ window.MUSHAF_PAGES[56] = {
       "category": "مدّ البدل (لورش)",
       "entries": [
         {
-          "label": "لَـَٔايَةًۭ",
+          "label": "لَـَٔايَةً",
           "ruleId": "p56_u_4_1",
           "targetTokenId": "p56_w17",
           "suffix": " ، "
         },
         {
-          "label": "بِـَٔايَةٍۢ",
+          "label": "بِـَٔايَةٍ",
           "ruleId": "p56_u_4_2",
           "targetTokenId": "p56_w18",
           "suffix": " (معًا) ، "
@@ -1308,13 +1308,13 @@ window.MUSHAF_PAGES[56] = {
       "category": "ترك الغنة (لخلف)",
       "entries": [
         {
-          "label": "وَكَهْلًۭا وَمِنَ",
+          "label": "وَكَهْلًا وَمِنَ",
           "ruleId": "p56_u_10_1",
           "targetTokenId": "p56_w42",
           "suffix": " ، "
         },
         {
-          "label": "وَلَدٌۭ وَلَمْ",
+          "label": "وَلَدٌ وَلَمْ",
           "ruleId": "p56_u_10_2",
           "targetTokenId": "p56_w44",
           "suffix": "."
@@ -1555,7 +1555,7 @@ window.MUSHAF_PAGES[56] = {
         "text": "ٱلْمَهْدِ"
       },
       {
-        "text": "وَكَهْلًۭا",
+        "text": "وَكَهْلًا",
         "id": "p56_w42",
         "ruleIds": [
           "p56_u_10_1"
@@ -1599,7 +1599,7 @@ window.MUSHAF_PAGES[56] = {
         "text": "لِى"
       },
       {
-        "text": "وَلَدٌۭ",
+        "text": "وَلَدٌ",
         "id": "p56_w44",
         "ruleIds": [
           "p56_u_10_2"
@@ -1618,7 +1618,7 @@ window.MUSHAF_PAGES[56] = {
         "text": "يَمْسَسْنِى"
       },
       {
-        "text": "بَشَرٌۭ"
+        "text": "بَشَرٌ"
       },
       {
         "text": "ۖ",
@@ -1670,7 +1670,7 @@ window.MUSHAF_PAGES[56] = {
         ]
       },
       {
-        "text": "أَمْرًۭا"
+        "text": "أَمْرًا"
       },
       {
         "text": "فَإِنَّمَا"
@@ -1801,7 +1801,7 @@ window.MUSHAF_PAGES[56] = {
         "pairWith": "p56_w29"
       },
       {
-        "text": "بِـَٔايَةٍۢ",
+        "text": "بِـَٔايَةٍ",
         "id": "p56_w18",
         "ruleIds": [
           "p56_u_4_2"
@@ -1993,7 +1993,7 @@ window.MUSHAF_PAGES[56] = {
         "text": "ذَٰلِكَ"
       },
       {
-        "text": "لَـَٔايَةًۭ",
+        "text": "لَـَٔايَةً",
         "id": "p56_w17",
         "ruleIds": [
           "p56_u_4_1"
@@ -2023,7 +2023,7 @@ window.MUSHAF_PAGES[56] = {
     ],
     [
       {
-        "text": "وَمُصَدِّقًۭا"
+        "text": "وَمُصَدِّقًا"
       },
       {
         "text": "لِّمَا"
@@ -2076,7 +2076,7 @@ window.MUSHAF_PAGES[56] = {
         ]
       },
       {
-        "text": "بِـَٔايَةٍۢ",
+        "text": "بِـَٔايَةٍ",
         "id": "p56_w19",
         "ruleIds": [
           "p56_u_4_2"
@@ -2142,7 +2142,7 @@ window.MUSHAF_PAGES[56] = {
         "pairWith": "p56_w33"
       },
       {
-        "text": "صِرَٰطٌۭ",
+        "text": "صِرَٰطٌ",
         "id": "p56_w10",
         "ruleIds": [
           "p56_siratun_56"
@@ -2150,7 +2150,7 @@ window.MUSHAF_PAGES[56] = {
         "farshBadge": "٥١"
       },
       {
-        "text": "مُّسْتَقِيمٌۭ"
+        "text": "مُّسْتَقِيمٌ"
       },
       {
         "text": "۝٥١",

@@ -195,15 +195,15 @@ window.MUSHAF_PAGES[51] = {
       "id": "p51_waridwanun",
       "type": "farsh",
       "farshNumber": "١٥",
-      "wordDisplay": "وَرِضْوَٰنٌۭ",
+      "wordDisplay": "وَرِضْوَٰنٌ",
       "ayah": "١٥",
       "categoryLabel": "فرش الحروف",
-      "title": "وَرِضْوَٰنٌۭ (فرش ١٥)",
+      "title": "وَرِضْوَٰنٌ (فرش ١٥)",
       "readingsCount": "فيها قراءتان",
       "readings": [
         {
           "num": "١",
-          "text": "وَرِضْوَٰنٌۭ",
+          "text": "وَرِضْوَٰنٌ",
           "colorClass": "reading-green",
           "readers": "جميع القراء عدا شعبة",
           "qariIds": [
@@ -223,7 +223,7 @@ window.MUSHAF_PAGES[51] = {
         },
         {
           "num": "٢",
-          "text": "وَرُضْوَٰنٌۭ",
+          "text": "وَرُضْوَٰنٌ",
           "colorClass": "reading-blue",
           "readers": "شعبة",
           "qariIds": [
@@ -249,16 +249,16 @@ window.MUSHAF_PAGES[51] = {
         "warsh",
         "yaqub"
       ],
-      "explanation": "ضم شعبة الراء في (وَرُضْوَٰنٌۭ)، وكسرها الباقون."
+      "explanation": "ضم شعبة الراء في (وَرُضْوَٰنٌ)، وكسرها الباقون."
     },
     "p51_u_1_1": {
       "id": "p51_u_1_1",
       "type": "usul",
       "usulGroupId": "p51_row_1",
-      "wordDisplay": "كَافِرَةٌۭ",
+      "wordDisplay": "كَافِرَةٌ",
       "ayah": "١٣",
       "categoryLabel": "ترقيق الراءات (لورش)",
-      "title": "ترقيق الراءات (لورش) — كَافِرَةٌۭ",
+      "title": "ترقيق الراءات (لورش) — كَافِرَةٌ",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -270,10 +270,10 @@ window.MUSHAF_PAGES[51] = {
       "id": "p51_u_1_2",
       "type": "usul",
       "usulGroupId": "p51_row_1",
-      "wordDisplay": "بِخَيْرٍۢ",
+      "wordDisplay": "بِخَيْرٍ",
       "ayah": "١٥",
       "categoryLabel": "ترقيق الراءات (لورش)",
-      "title": "ترقيق الراءات (لورش) — بِخَيْرٍۢ",
+      "title": "ترقيق الراءات (لورش) — بِخَيْرٍ",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -285,10 +285,10 @@ window.MUSHAF_PAGES[51] = {
       "id": "p51_u_1_3",
       "type": "usul",
       "usulGroupId": "p51_row_1",
-      "wordDisplay": "بَصِيرٌۢ",
+      "wordDisplay": "بَصِيرٌ",
       "ayah": "١٥",
       "categoryLabel": "ترقيق الراءات (لورش)",
-      "title": "ترقيق الراءات (لورش) — بَصِيرٌۢ",
+      "title": "ترقيق الراءات (لورش) — بَصِيرٌ",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -330,10 +330,10 @@ window.MUSHAF_PAGES[51] = {
       "id": "p51_u_2_3",
       "type": "usul",
       "usulGroupId": "p51_row_2",
-      "wordDisplay": "ءَايَةٌۭ",
+      "wordDisplay": "ءَايَةٌ",
       "ayah": "١٣",
       "categoryLabel": "مدّ البدل (لورش)",
-      "title": "مدّ البدل (لورش) — ءَايَةٌۭ",
+      "title": "مدّ البدل (لورش) — ءَايَةٌ",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -559,10 +559,10 @@ window.MUSHAF_PAGES[51] = {
       "id": "p51_u_6_5",
       "type": "usul",
       "usulGroupId": "p51_row_6",
-      "wordDisplay": "فِئَةٌۭ",
+      "wordDisplay": "فِئَةٌ",
       "ayah": "١٣",
       "categoryLabel": "تغيير الهمز",
-      "title": "تغيير الهمز — فِئَةٌۭ",
+      "title": "تغيير الهمز — فِئَةٌ",
       "readerBadge": "أبو جعفر",
       "qariIds": [
         "abu_jafar"
@@ -645,10 +645,10 @@ window.MUSHAF_PAGES[51] = {
       "id": "p51_u_9_2",
       "type": "usul",
       "usulGroupId": "p51_row_9",
-      "wordDisplay": "كَافِرَةٌۭ يَرَوْنَهُم",
+      "wordDisplay": "كَافِرَةٌ يَرَوْنَهُم",
       "ayah": "١٣",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — كَافِرَةٌۭ يَرَوْنَهُم",
+      "title": "ترك الغنة (لخلف) — كَافِرَةٌ يَرَوْنَهُم",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -660,10 +660,10 @@ window.MUSHAF_PAGES[51] = {
       "id": "p51_u_9_3",
       "type": "usul",
       "usulGroupId": "p51_row_9",
-      "wordDisplay": "مُّطَهَّرَةٌۭ وَرِضْوَٰنٌۭ",
+      "wordDisplay": "مُّطَهَّرَةٌ وَرِضْوَٰنٌ",
       "ayah": "١٥",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — مُّطَهَّرَةٌۭ وَرِضْوَٰنٌۭ",
+      "title": "ترك الغنة (لخلف) — مُّطَهَّرَةٌ وَرِضْوَٰنٌ",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -762,7 +762,7 @@ window.MUSHAF_PAGES[51] = {
     {
       "ruleId": "p51_waridwanun",
       "number": "١٥",
-      "word": "وَرِضْوَٰنٌۭ",
+      "word": "وَرِضْوَٰنٌ",
       "shahidRef": "4",
       "targetTokenId": "p51_w5"
     }
@@ -773,19 +773,19 @@ window.MUSHAF_PAGES[51] = {
       "category": "ترقيق الراءات (لورش)",
       "entries": [
         {
-          "label": "كَافِرَةٌۭ",
+          "label": "كَافِرَةٌ",
           "ruleId": "p51_u_1_1",
           "targetTokenId": "p51_w6",
           "suffix": " ، "
         },
         {
-          "label": "بِخَيْرٍۢ",
+          "label": "بِخَيْرٍ",
           "ruleId": "p51_u_1_2",
           "targetTokenId": "p51_w7",
           "suffix": " ، "
         },
         {
-          "label": "بَصِيرٌۢ",
+          "label": "بَصِيرٌ",
           "ruleId": "p51_u_1_3",
           "targetTokenId": "p51_w8",
           "suffix": "."
@@ -809,7 +809,7 @@ window.MUSHAF_PAGES[51] = {
           "suffix": " ، "
         },
         {
-          "label": "ءَايَةٌۭ",
+          "label": "ءَايَةٌ",
           "ruleId": "p51_u_2_3",
           "targetTokenId": "p51_w11",
           "suffix": " ، "
@@ -917,7 +917,7 @@ window.MUSHAF_PAGES[51] = {
           "suffix": " ، "
         },
         {
-          "label": "فِئَةٌۭ",
+          "label": "فِئَةٌ",
           "ruleId": "p51_u_6_5",
           "targetTokenId": "p51_w27",
           "suffix": " / "
@@ -965,13 +965,13 @@ window.MUSHAF_PAGES[51] = {
           "suffix": " ، "
         },
         {
-          "label": "كَافِرَةٌۭ يَرَوْنَهُم",
+          "label": "كَافِرَةٌ يَرَوْنَهُم",
           "ruleId": "p51_u_9_2",
           "targetTokenId": "p51_w6",
           "suffix": " ، "
         },
         {
-          "label": "مُّطَهَّرَةٌۭ وَرِضْوَٰنٌۭ",
+          "label": "مُّطَهَّرَةٌ وَرِضْوَٰنٌ",
           "ruleId": "p51_u_9_3",
           "targetTokenId": "p51_w32",
           "suffix": "."
@@ -1151,7 +1151,7 @@ window.MUSHAF_PAGES[51] = {
         "text": "ٱللَّهِ"
       },
       {
-        "text": "شَيْـًۭٔا",
+        "text": "شَيْـًٔا",
         "id": "p51_w13",
         "ruleIds": [
           "p51_u_3_1",
@@ -1324,7 +1324,7 @@ window.MUSHAF_PAGES[51] = {
         "text": "لَكُمْ"
       },
       {
-        "text": "ءَايَةٌۭ",
+        "text": "ءَايَةٌ",
         "id": "p51_w11",
         "ruleIds": [
           "p51_u_2_3"
@@ -1348,7 +1348,7 @@ window.MUSHAF_PAGES[51] = {
         "isStopMark": true
       },
       {
-        "text": "فِئَةٌۭ",
+        "text": "فِئَةٌ",
         "id": "p51_w27",
         "ruleIds": [
           "p51_u_6_5"
@@ -1376,7 +1376,7 @@ window.MUSHAF_PAGES[51] = {
         ]
       },
       {
-        "text": "كَافِرَةٌۭ",
+        "text": "كَافِرَةٌ",
         "id": "p51_w6",
         "ruleIds": [
           "p51_u_1_1",
@@ -1464,7 +1464,7 @@ window.MUSHAF_PAGES[51] = {
         "text": "ذَٰلِكَ"
       },
       {
-        "text": "لَعِبْرَةًۭ"
+        "text": "لَعِبْرَةً"
       },
       {
         "text": "لِّأُو۟لِى"
@@ -1620,7 +1620,7 @@ window.MUSHAF_PAGES[51] = {
         ]
       },
       {
-        "text": "بِخَيْرٍۢ",
+        "text": "بِخَيْرٍ",
         "id": "p51_w7",
         "ruleIds": [
           "p51_u_1_2"
@@ -1649,7 +1649,7 @@ window.MUSHAF_PAGES[51] = {
         "text": "رَبِّهِمْ"
       },
       {
-        "text": "جَنَّـٰتٌۭ"
+        "text": "جَنَّـٰتٌ"
       }
     ],
     [
@@ -1672,10 +1672,10 @@ window.MUSHAF_PAGES[51] = {
         "text": "فِيهَا"
       },
       {
-        "text": "وَأَزْوَٰجٌۭ"
+        "text": "وَأَزْوَٰجٌ"
       },
       {
-        "text": "مُّطَهَّرَةٌۭ",
+        "text": "مُّطَهَّرَةٌ",
         "id": "p51_w32",
         "ruleIds": [
           "p51_u_9_3"
@@ -1685,7 +1685,7 @@ window.MUSHAF_PAGES[51] = {
     ],
     [
       {
-        "text": "وَرِضْوَٰنٌۭ",
+        "text": "وَرِضْوَٰنٌ",
         "id": "p51_w5",
         "ruleIds": [
           "p51_waridwanun",
@@ -1725,7 +1725,7 @@ window.MUSHAF_PAGES[51] = {
   ],
   "quizQuestions": [
     {
-      "question": "كيف يقرأ شعبة كلمة (وَرِضْوَٰنٌۭ) في الآية ١٥ من آل عمران؟",
+      "question": "كيف يقرأ شعبة كلمة (وَرِضْوَٰنٌ) في الآية ١٥ من آل عمران؟",
       "options": [
         "وَرُضْوَٰنٌۭ بضم الراء",
         "وَرِضْوَٰنٌۭ بكسر الراء",
@@ -1733,7 +1733,7 @@ window.MUSHAF_PAGES[51] = {
         "بإسكان الضاد وفتحها"
       ],
       "correctIndex": 0,
-      "explanation": "ضم شعبة الراء في (وَرُضْوَٰنٌۭ) في سائر القرآن ما عدا الموضع الثاني في المائدة، وكسرها الباقون."
+      "explanation": "ضم شعبة الراء في (وَرُضْوَٰنٌ) في سائر القرآن ما عدا الموضع الثاني في المائدة، وكسرها الباقون."
     }
   ]
 };

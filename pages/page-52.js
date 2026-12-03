@@ -194,10 +194,10 @@ window.MUSHAF_PAGES[52] = {
       "id": "p52_u_1_1",
       "type": "usul",
       "usulGroupId": "p52_row_1",
-      "wordDisplay": "بَصِيرٌۢ",
+      "wordDisplay": "بَصِيرٌ",
       "ayah": "٢٠",
       "categoryLabel": "ترقيق الراءات (لورش)",
-      "title": "ترقيق الراءات (لورش) — بَصِيرٌۢ",
+      "title": "ترقيق الراءات (لورش) — بَصِيرٌ",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -469,10 +469,10 @@ window.MUSHAF_PAGES[52] = {
       "id": "p52_u_7_2",
       "type": "usul",
       "usulGroupId": "p52_row_7",
-      "wordDisplay": "حَقٍّۢ وَيَقْتُلُونَ",
+      "wordDisplay": "حَقٍّ وَيَقْتُلُونَ",
       "ayah": "٢١",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — حَقٍّۢ وَيَقْتُلُونَ",
+      "title": "ترك الغنة (لخلف) — حَقٍّ وَيَقْتُلُونَ",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -612,7 +612,7 @@ window.MUSHAF_PAGES[52] = {
       "category": "ترقيق الراءات (لورش)",
       "entries": [
         {
-          "label": "بَصِيرٌۢ",
+          "label": "بَصِيرٌ",
           "ruleId": "p52_u_1_1",
           "targetTokenId": "p52_w6",
           "suffix": " ، "
@@ -750,7 +750,7 @@ window.MUSHAF_PAGES[52] = {
           "suffix": " ، "
         },
         {
-          "label": "حَقٍّۢ وَيَقْتُلُونَ",
+          "label": "حَقٍّ وَيَقْتُلُونَ",
           "ruleId": "p52_u_7_2",
           "targetTokenId": "p52_w26",
           "suffix": "."
@@ -1348,7 +1348,7 @@ window.MUSHAF_PAGES[52] = {
         "text": "بِغَيْرِ"
       },
       {
-        "text": "حَقٍّۢ",
+        "text": "حَقٍّ",
         "id": "p52_w26",
         "ruleIds": [
           "p52_u_7_2"

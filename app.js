@@ -424,15 +424,6 @@
             if (state.studyMode) classes.push("study-hidden");
             if (isSelected) classes.push("is-selected");
 
-            let badgeHtml = "";
-            if (!isNonMatch) {
-              if (token.farshBadge && (state.typeFilter === "all" || state.typeFilter === "farsh")) {
-                badgeHtml = `<span class="word-badge">${escapeHtml(token.farshBadge)}</span>`;
-              } else if (activeRules.length > 1) {
-                badgeHtml = `<span class="word-badge">${activeRules.length}</span>`;
-              }
-            }
-
             const titleHint = !isNonMatch
               ? activeRules.map((r) => r.title).join(" • ")
               : "";
@@ -445,7 +436,7 @@
                 tabindex="${isNonMatch ? -1 : 0}"
                 ${titleHint ? `title="${escapeHtml(titleHint)}"` : ""}
                 aria-label="${escapeHtml(token.text + (titleHint ? " - " + titleHint : ""))}"
-              >${escapeHtml(token.text)}${badgeHtml}</span>
+              >${escapeHtml(token.text)}</span>
             `;
           })
           .join("");

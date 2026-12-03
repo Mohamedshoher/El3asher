@@ -144,14 +144,14 @@ window.MUSHAF_PAGES[3] = {
       id: "p3_usul_add_alim",
       type: "usul",
       usulGroupId: "p3_row_add",
-      wordDisplay: "عَذَابٌ أَلِيمٌۢ",
+      wordDisplay: "عَذَابٌ أَلِيمٌ",
       ayah: "١٠",
       categoryLabel: "عدّ الآي",
-      title: "عدّ الآي — عَذَابٌ أَلِيمٌۢ",
+      title: "عدّ الآي — عَذَابٌ أَلِيمٌ",
       readerBadge: "الشامي",
       qariIds: ["ibn_amir"],
       ruling: "عدّها رأس آية الشامي (ابن عامر) ولم يعدّ (مُصْلِحُونَ) بعدها.",
-      explanation: "اختلف الشامي عن غيره في موضع رأس الآية فعدّ (عَذَابٌ أَلِيمٌۢ) آيةً ووصل (مُصْلِحُونَ) بما بعدها في العدد."
+      explanation: "اختلف الشامي عن غيره في موضع رأس الآية فعدّ (عَذَابٌ أَلِيمٌ) آيةً ووصل (مُصْلِحُونَ) بما بعدها في العدد."
     },
 
     "p3_usul_add_muslihun": {
@@ -433,7 +433,7 @@ window.MUSHAF_PAGES[3] = {
       id: "p3_row_add",
       category: "عدّ الآي",
       entries: [
-        { label: "عَذَابٌ أَلِيمٌۢ", ruleId: "p3_usul_add_alim", targetTokenId: "p3_alim", suffix: " : عدّها الشامي / " },
+        { label: "عَذَابٌ أَلِيمٌ", ruleId: "p3_usul_add_alim", targetTokenId: "p3_alim", suffix: " : عدّها الشامي / " },
         { label: "مُصْلِحُونَ", ruleId: "p3_usul_add_muslihun", targetTokenId: "p3_muslihun", suffix: " : عدّها غير الشامي." }
       ]
     },

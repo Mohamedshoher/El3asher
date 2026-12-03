@@ -328,10 +328,10 @@ window.MUSHAF_PAGES[15] = {
       "id": "p15_u_2_2",
       "type": "usul",
       "usulGroupId": "p15_row_2",
-      "wordDisplay": "بَصِيرٌۢ",
+      "wordDisplay": "بَصِيرٌ",
       "ayah": "٩٦",
       "categoryLabel": "ترقيق الراءات (لورش)",
-      "title": "ترقيق الراءات (لورش) — بَصِيرٌۢ",
+      "title": "ترقيق الراءات (لورش) — بَصِيرٌ",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -358,10 +358,10 @@ window.MUSHAF_PAGES[15] = {
       "id": "p15_u_3_2",
       "type": "usul",
       "usulGroupId": "p15_row_3",
-      "wordDisplay": "ءَايَـٰتٍۭ",
+      "wordDisplay": "ءَايَـٰتٍ",
       "ayah": "٩٩",
       "categoryLabel": "مدّ البدل (لورش)",
-      "title": "مدّ البدل (لورش) — ءَايَـٰتٍۭ",
+      "title": "مدّ البدل (لورش) — ءَايَـٰتٍ",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -677,7 +677,7 @@ window.MUSHAF_PAGES[15] = {
           "suffix": " ، "
         },
         {
-          "label": "بَصِيرٌۢ",
+          "label": "بَصِيرٌ",
           "ruleId": "p15_u_2_2",
           "targetTokenId": "p15_w9",
           "suffix": "."
@@ -695,7 +695,7 @@ window.MUSHAF_PAGES[15] = {
           "suffix": " ، "
         },
         {
-          "label": "ءَايَـٰتٍۭ",
+          "label": "ءَايَـٰتٍ",
           "ruleId": "p15_u_3_2",
           "targetTokenId": "p15_w10",
           "suffix": " ، "
@@ -944,7 +944,7 @@ window.MUSHAF_PAGES[15] = {
         "text": "ٱللَّهِ"
       },
       {
-        "text": "خَالِصَةًۭ"
+        "text": "خَالِصَةً"
       },
       {
         "text": "مِّن"
@@ -1059,7 +1059,7 @@ window.MUSHAF_PAGES[15] = {
         "text": "عَلَىٰ"
       },
       {
-        "text": "حَيَوٰةٍۢ",
+        "text": "حَيَوٰةٍ",
         "id": "p15_w21",
         "ruleIds": [
           "p15_u_6_2"
@@ -1102,7 +1102,7 @@ window.MUSHAF_PAGES[15] = {
         "text": "أَلْفَ"
       },
       {
-        "text": "سَنَةٍۢ"
+        "text": "سَنَةٍ"
       },
       {
         "text": "وَمَا"
@@ -1185,7 +1185,7 @@ window.MUSHAF_PAGES[15] = {
         "text": "كَانَ"
       },
       {
-        "text": "عَدُوًّۭا"
+        "text": "عَدُوًّا"
       },
       {
         "text": "لِّجِبْرِيلَ",
@@ -1216,7 +1216,7 @@ window.MUSHAF_PAGES[15] = {
     ],
     [
       {
-        "text": "مُصَدِّقًۭا"
+        "text": "مُصَدِّقًا"
       },
       {
         "text": "لِّمَا"
@@ -1232,7 +1232,7 @@ window.MUSHAF_PAGES[15] = {
         ]
       },
       {
-        "text": "وَهُدًۭى",
+        "text": "وَهُدًى",
         "id": "p15_w14",
         "ruleIds": [
           "p15_u_4_2",
@@ -1270,7 +1270,7 @@ window.MUSHAF_PAGES[15] = {
         "text": "كَانَ"
       },
       {
-        "text": "عَدُوًّۭا"
+        "text": "عَدُوًّا"
       },
       {
         "text": "لِّلَّهِ"
@@ -1301,7 +1301,7 @@ window.MUSHAF_PAGES[15] = {
         "text": "ٱللَّهَ"
       },
       {
-        "text": "عَدُوٌّۭ"
+        "text": "عَدُوٌّ"
       },
       {
         "text": "لِّلْكَـٰفِرِينَ",
@@ -1333,7 +1333,7 @@ window.MUSHAF_PAGES[15] = {
         ]
       },
       {
-        "text": "بَيِّنَـٰتٍۢ"
+        "text": "بَيِّنَـٰتٍ"
       },
       {
         "text": "ۖ",
@@ -1367,13 +1367,13 @@ window.MUSHAF_PAGES[15] = {
         "text": "عَـٰهَدُوا۟"
       },
       {
-        "text": "عَهْدًۭا"
+        "text": "عَهْدًا"
       },
       {
         "text": "نَّبَذَهُۥ"
       },
       {
-        "text": "فَرِيقٌۭ"
+        "text": "فَرِيقٌ"
       },
       {
         "text": "مِّنْهُم"
@@ -1416,7 +1416,7 @@ window.MUSHAF_PAGES[15] = {
         ]
       },
       {
-        "text": "رَسُولٌۭ"
+        "text": "رَسُولٌ"
       },
       {
         "text": "مِّنْ"
@@ -1430,7 +1430,7 @@ window.MUSHAF_PAGES[15] = {
     ],
     [
       {
-        "text": "مُصَدِّقٌۭ"
+        "text": "مُصَدِّقٌ"
       },
       {
         "text": "لِّمَا"
@@ -1442,7 +1442,7 @@ window.MUSHAF_PAGES[15] = {
         "text": "نَبَذَ"
       },
       {
-        "text": "فَرِيقٌۭ"
+        "text": "فَرِيقٌ"
       },
       {
         "text": "مِّنَ"

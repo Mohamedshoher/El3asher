@@ -154,15 +154,15 @@ window.MUSHAF_PAGES[68] = {
       "id": "p68_nabiyyin_68",
       "type": "farsh",
       "farshNumber": "١٤٦",
-      "wordDisplay": "نَّبِىٍّۢ",
+      "wordDisplay": "نَّبِىٍّ",
       "ayah": "١٤٦",
       "categoryLabel": "فرش الحروف",
-      "title": "نَّبِىٍّۢ (فرش ١٤٦)",
+      "title": "نَّبِىٍّ (فرش ١٤٦)",
       "readingsCount": "فيها قراءتان",
       "readings": [
         {
           "num": "١",
-          "text": "نَّبِىٍّۢ",
+          "text": "نَّبِىٍّ",
           "colorClass": "reading-green",
           "readers": "جميع القراء عدا نافع",
           "qariIds": [
@@ -181,7 +181,7 @@ window.MUSHAF_PAGES[68] = {
         },
         {
           "num": "٢",
-          "text": "نَّبِىءٍۢ",
+          "text": "نَّبِىءٍ",
           "colorClass": "reading-blue",
           "readers": "نافع",
           "qariIds": [
@@ -208,7 +208,7 @@ window.MUSHAF_PAGES[68] = {
         "warsh",
         "yaqub"
       ],
-      "explanation": "همز نافع لفظ (نَّبِىءٍۢ)، وقرأه الباقون بالياء."
+      "explanation": "همز نافع لفظ (نَّبِىءٍ)، وقرأه الباقون بالياء."
     },
     "p68_qatala": {
       "id": "p68_qatala",
@@ -334,10 +334,10 @@ window.MUSHAF_PAGES[68] = {
       "id": "p68_u_2_2",
       "type": "usul",
       "usulGroupId": "p68_row_2",
-      "wordDisplay": "كَثِيرٌۭ",
+      "wordDisplay": "كَثِيرٌ",
       "ayah": "١٤٦",
       "categoryLabel": "ترقيق الراءات (لورش)",
-      "title": "ترقيق الراءات (لورش) — كَثِيرٌۭ",
+      "title": "ترقيق الراءات (لورش) — كَثِيرٌ",
       "readerBadge": "ورش",
       "qariIds": [
         "warsh"
@@ -624,10 +624,10 @@ window.MUSHAF_PAGES[68] = {
       "id": "p68_u_8_4",
       "type": "usul",
       "usulGroupId": "p68_row_8",
-      "wordDisplay": "مُّؤَجَّلًۭا وَمَن",
+      "wordDisplay": "مُّؤَجَّلًا وَمَن",
       "ayah": "١٤٥",
       "categoryLabel": "ترك الغنة (لخلف)",
-      "title": "ترك الغنة (لخلف) — مُّؤَجَّلًۭا وَمَن",
+      "title": "ترك الغنة (لخلف) — مُّؤَجَّلًا وَمَن",
       "readerBadge": "خلف عن حمزة",
       "qariIds": [
         "khalaf_hamza"
@@ -717,7 +717,7 @@ window.MUSHAF_PAGES[68] = {
     {
       "ruleId": "p68_nabiyyin_68",
       "number": "١٤٦",
-      "word": "نَّبِىٍّۢ",
+      "word": "نَّبِىٍّ",
       "shahidRef": "3",
       "targetTokenId": "p68_w4"
     },
@@ -765,7 +765,7 @@ window.MUSHAF_PAGES[68] = {
           "suffix": " (معًا) ، "
         },
         {
-          "label": "كَثِيرٌۭ",
+          "label": "كَثِيرٌ",
           "ruleId": "p68_u_2_2",
           "targetTokenId": "p68_w12",
           "suffix": " ، "
@@ -909,7 +909,7 @@ window.MUSHAF_PAGES[68] = {
           "suffix": " ، "
         },
         {
-          "label": "مُّؤَجَّلًۭا وَمَن",
+          "label": "مُّؤَجَّلًا وَمَن",
           "ruleId": "p68_u_8_4",
           "targetTokenId": "p68_w27",
           "suffix": " ، "
@@ -1199,7 +1199,7 @@ window.MUSHAF_PAGES[68] = {
         "text": "إِلَّا"
       },
       {
-        "text": "رَسُولٌۭ"
+        "text": "رَسُولٌ"
       },
       {
         "text": "قَدْ"
@@ -1300,7 +1300,7 @@ window.MUSHAF_PAGES[68] = {
         "text": "ٱللَّهَ"
       },
       {
-        "text": "شَيْـًۭٔا",
+        "text": "شَيْـًٔا",
         "id": "p68_w16",
         "ruleIds": [
           "p68_u_4_1",
@@ -1358,10 +1358,10 @@ window.MUSHAF_PAGES[68] = {
         "text": "ٱللَّهِ"
       },
       {
-        "text": "كِتَـٰبًۭا"
+        "text": "كِتَـٰبًا"
       },
       {
-        "text": "مُّؤَجَّلًۭا",
+        "text": "مُّؤَجَّلًا",
         "id": "p68_w27",
         "ruleIds": [
           "p68_u_7_1",
@@ -1496,7 +1496,7 @@ window.MUSHAF_PAGES[68] = {
         "text": "مِّن"
       },
       {
-        "text": "نَّبِىٍّۢ",
+        "text": "نَّبِىٍّ",
         "id": "p68_w4",
         "ruleIds": [
           "p68_nabiyyin_68"
@@ -1520,7 +1520,7 @@ window.MUSHAF_PAGES[68] = {
         "text": "رِبِّيُّونَ"
       },
       {
-        "text": "كَثِيرٌۭ",
+        "text": "كَثِيرٌ",
         "id": "p68_w12",
         "ruleIds": [
           "p68_u_2_2"
