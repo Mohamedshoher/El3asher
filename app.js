@@ -328,11 +328,117 @@
     }
   }
 
+  const KASHIDA_BASES = new Set("بتثجحخسشصضطظعغفقكمنهي".split(""));
+  const DIACRITIC_RE = /[\u064B-\u065F\u0670]/;
+  const KASHIDA_SKIP_NEXT = new Set("ةىءؤئ\u0670\u06E2\u06ED".split(""));
+
+  function findKashidaInsertPoints(word, allowExtend = false) {
+    const preferred = [];
+    const fallback = [];
+    for (let i = 0; i < word.length; i++) {
+      const ch = word[i];
+      if (!KASHIDA_BASES.has(ch)) continue;
+      let j = i + 1;
+      let hasShadda = false;
+      while (j < word.length && DIACRITIC_RE.test(word[j])) {
+        if (word[j] === "\u0651") hasShadda = true;
+        j++;
+      }
+      if (j >= word.length) continue;
+      let tatCount = 0;
+      let k = j;
+      while (k < word.length && word[k] === "\u0640") {
+        tatCount++;
+        k++;
+      }
+      if (tatCount > 0 && (!allowExtend || tatCount >= 3)) continue;
+      if (k >= word.length) continue;
+      const nxt = word[k];
+      if (KASHIDA_SKIP_NEXT.has(nxt) || DIACRITIC_RE.test(nxt)) continue;
+      if (hasShadda) fallback.push(j);
+      else preferred.push(j);
+    }
+    return preferred.concat(fallback);
+  }
+
+  function measureLineChildrenWidth(lineEl) {
+    let total = 0;
+    const children = lineEl.children;
+    for (let i = 0; i < children.length; i++) {
+      total += children[i].getBoundingClientRect().width;
+    }
+    return total;
+  }
+
+  function justifyLinesAsMushaf() {
+    if (!elLines) return;
+    const isOpening = elLines.classList.contains("is-opening-layout");
+    const isZoomed = elLines.classList.contains("is-mobile-zoomed");
+    const fontSize = parseFloat(window.getComputedStyle(elLines).fontSize) || 18;
+    const lineEls = elLines.querySelectorAll(".mushaf-line");
+
+    lineEls.forEach((lineEl) => {
+      const tokEls = lineEl.querySelectorAll(".q-token[data-base-text]");
+      tokEls.forEach((el) => {
+        if (el.textContent !== el.dataset.baseText) {
+          el.textContent = el.dataset.baseText;
+        }
+      });
+      lineEl.style.justifyContent = "";
+
+      if (isOpening || isZoomed) return;
+      const gapCount = lineEl.children.length - 1;
+      if (gapCount < 2) return;
+
+      const availW = lineEl.clientWidth;
+      if (!availW) return;
+
+      let childrenW = measureLineChildrenWidth(lineEl);
+      if (childrenW >= availW - 2) return;
+
+      const minGap = fontSize * 0.16;
+      const targetMaxGap = fontSize * 0.28;
+      let slack = availW - childrenW;
+
+      // Distribute balanced Mushaf kashidas in passes until word spacing is tight and edges align
+      if (slack > gapCount * targetMaxGap && tokEls.length > 0) {
+        const tokens = Array.from(tokEls);
+        for (let pass = 0; pass < 6 && slack > gapCount * targetMaxGap; pass++) {
+          let changed = false;
+          const allowExtend = pass >= 2;
+          for (let t = 0; t < tokens.length && slack > gapCount * targetMaxGap; t++) {
+            const el = tokens[t];
+            const prevText = el.textContent;
+            const pts = findKashidaInsertPoints(prevText, allowExtend);
+            if (!pts.length) continue;
+            const idx = pts[pass % pts.length];
+            el.textContent = prevText.slice(0, idx) + "\u0640" + prevText.slice(idx);
+
+            const nextW = measureLineChildrenWidth(lineEl);
+            if (nextW + gapCount * minGap > availW - 1) {
+              el.textContent = prevText;
+            } else {
+              childrenW = nextW;
+              slack = availW - childrenW;
+              changed = true;
+            }
+          }
+          if (!changed) break;
+        }
+      }
+
+      if (slack >= 0 && slack / gapCount <= fontSize * 0.68) {
+        lineEl.style.justifyContent = "space-between";
+      }
+    });
+  }
+
   function fitMobileMushaf() {
     if (window.innerWidth > 720) {
       elLines.style.fontSize = "";
       elLines.style.lineHeight = "";
       elLines.classList.remove("is-mobile-zoomed");
+      justifyLinesAsMushaf();
       return;
     }
 
@@ -340,6 +446,7 @@
       elLines.style.fontSize = "";
       elLines.style.lineHeight = "";
       elLines.classList.add("is-mobile-zoomed");
+      justifyLinesAsMushaf();
       return;
     }
 
@@ -347,9 +454,18 @@
     const lineEls = elLines.querySelectorAll(".mushaf-line");
     if (!lineEls.length) return;
 
-    // Reset font before measuring so wide initial lines never inflate clientWidth
+    // Reset base text and font before measuring so wide initial lines never inflate clientWidth
+    elLines.querySelectorAll(".q-token[data-base-text]").forEach((el) => {
+      if (el.textContent !== el.dataset.baseText) {
+        el.textContent = el.dataset.baseText;
+      }
+    });
+    lineEls.forEach((lineEl) => {
+      lineEl.style.justifyContent = "";
+    });
+
     elLines.style.fontSize = "10px";
-    elLines.style.lineHeight = "1.55";
+    elLines.style.lineHeight = "1.42";
 
     const availW = elLines.clientWidth;
     const availH = elLines.clientHeight;
@@ -358,7 +474,7 @@
     const perLineH = availH / lineEls.length;
 
     let lo = 9.5;
-    let hi = Math.min(24.0, Math.max(12.0, perLineH * 0.62));
+    let hi = Math.min(25.0, Math.max(12.0, perLineH * 0.66));
     let best = lo;
 
     for (let i = 0; i < 12; i++) {
@@ -382,6 +498,7 @@
     }
 
     elLines.style.fontSize = `${best.toFixed(2)}px`;
+    justifyLinesAsMushaf();
   }
 
   function renderMushaf() {
@@ -390,61 +507,119 @@
 
     const selectedToken = state.selectedTokenId ? tokenMap.get(state.selectedTokenId) : null;
     const pairId = selectedToken ? selectedToken.pairWith : null;
+    const modalOpen = !elWordModal.classList.contains("hidden");
+
+    const buildEntry = (token) => {
+      if (token.isAyahEnd) {
+        return { kind: "mark", html: `<span class="ayah-end">${escapeHtml(token.text)}</span>` };
+      }
+      if (token.isStopMark) {
+        return { kind: "stop", html: `<span class="stop-mark">${escapeHtml(token.text)}</span>` };
+      }
+      if (token.isHizbMark) {
+        return { kind: "mark", html: `<span class="hizb-mark" title="علامة الربع">${escapeHtml(token.text)}</span>` };
+      }
+      if (!token.id || !token.ruleIds) {
+        return { kind: "plain", html: `<span class="q-token is-plain" data-base-text="${escapeHtml(token.text)}">${escapeHtml(token.text)}</span>` };
+      }
+
+      const activeRules = getFilteredRulesForToken(token);
+      const allRules = token.ruleIds.map((id) => DATA.rules[id]).filter(Boolean);
+      const isNonMatch = activeRules.length === 0;
+      const visualCat = getTokenVisualCategory(isNonMatch ? allRules : activeRules);
+      const isSelected = modalOpen && (state.selectedTokenId === token.id || (pairId && pairId === token.id));
+
+      const classes = ["q-token"];
+      if (!isNonMatch) {
+        classes.push("is-interactive");
+        if (visualCat) classes.push(`type-${visualCat}`);
+      } else {
+        classes.push("is-nonmatch");
+      }
+      if (state.studyMode) classes.push("study-hidden");
+      if (isSelected) classes.push("is-selected");
+
+      const titleHint = !isNonMatch ? activeRules.map((r) => r.title).join(" • ") : "";
+      const html = `
+        <span
+          class="${classes.join(" ")}"
+          data-token-id="${token.id}"
+          data-base-text="${escapeHtml(token.text)}"
+          role="button"
+          tabindex="${isNonMatch ? -1 : 0}"
+          ${titleHint ? `title="${escapeHtml(titleHint)}"` : ""}
+          aria-label="${escapeHtml(token.text + (titleHint ? " - " + titleHint : ""))}"
+        >${escapeHtml(token.text)}</span>
+      `;
+      return {
+        kind: isNonMatch ? "plain" : "active",
+        html,
+        activeRules,
+        activeRuleIds: activeRules.map((r) => r.id),
+        visualCat,
+        isSelected
+      };
+    };
+
+    const sharesActiveRule = (a, b) =>
+      a && b && a.kind === "active" && b.kind === "active" &&
+      a.activeRuleIds.some((id) => b.activeRuleIds.includes(id));
 
     elLines.innerHTML = DATA.lines
       .map((line) => {
-        const tokensHtml = line
-          .map((token) => {
-            if (token.isAyahEnd) {
-              return `<span class="ayah-end">${escapeHtml(token.text)}</span>`;
-            }
-            if (token.isStopMark) {
-              return `<span class="stop-mark">${escapeHtml(token.text)}</span>`;
-            }
-            if (token.isHizbMark) {
-              return `<span class="hizb-mark" title="علامة الربع">${escapeHtml(token.text)}</span>`;
-            }
+        const entries = line.map(buildEntry);
+        const partsHtml = [];
+        let i = 0;
+        while (i < entries.length) {
+          const cur = entries[i];
+          if (cur.kind !== "active") {
+            partsHtml.push(cur.html);
+            i++;
+            continue;
+          }
 
-            if (!token.id || !token.ruleIds) {
-              return `<span class="q-token is-plain">${escapeHtml(token.text)}</span>`;
-            }
-
-            const activeRules = getFilteredRulesForToken(token);
-            const allRules = token.ruleIds.map((id) => DATA.rules[id]).filter(Boolean);
-            const isNonMatch = activeRules.length === 0;
-            const visualCat = getTokenVisualCategory(isNonMatch ? allRules : activeRules);
-            const isSelected =
-              !elWordModal.classList.contains("hidden") &&
-              (state.selectedTokenId === token.id || (pairId && pairId === token.id));
-
-            const classes = ["q-token"];
-            if (!isNonMatch) {
-              classes.push("is-interactive");
-              if (visualCat) classes.push(`type-${visualCat}`);
+          const run = [cur];
+          let j = i + 1;
+          while (j < entries.length) {
+            const nxt = entries[j];
+            if (sharesActiveRule(run[run.length - 1], nxt)) {
+              run.push(nxt);
+              j++;
+            } else if (
+              nxt.kind === "stop" &&
+              j + 1 < entries.length &&
+              sharesActiveRule(run[run.length - 1], entries[j + 1])
+            ) {
+              run.push(nxt);
+              run.push(entries[j + 1]);
+              j += 2;
             } else {
-              classes.push("is-nonmatch");
+              break;
             }
-            if (state.studyMode) classes.push("study-hidden");
-            if (isSelected) classes.push("is-selected");
+          }
 
-            const titleHint = !isNonMatch
-              ? activeRules.map((r) => r.title).join(" • ")
-              : "";
+          const activeMembers = run.filter((item) => item.kind === "active");
+          if (activeMembers.length > 1) {
+            const sharedIds = activeMembers[0].activeRuleIds.filter((id) =>
+              activeMembers.every((m) => m.activeRuleIds.includes(id))
+            );
+            const sharedRules = sharedIds.map((id) => DATA.rules[id]).filter(Boolean);
+            const allRunRules = activeMembers.flatMap((m) => m.activeRules);
+            const groupCat = getTokenVisualCategory(sharedRules.length ? sharedRules : allRunRules) || activeMembers[0].visualCat;
+            const groupSelected = activeMembers.some((m) => m.isSelected);
+            const groupClasses = ["q-rule-group"];
+            if (groupCat) groupClasses.push(`type-${groupCat}`);
+            if (state.studyMode) groupClasses.push("study-hidden");
+            if (groupSelected) groupClasses.push("is-selected");
 
-            return `
-              <span
-                class="${classes.join(" ")}"
-                data-token-id="${token.id}"
-                role="button"
-                tabindex="${isNonMatch ? -1 : 0}"
-                ${titleHint ? `title="${escapeHtml(titleHint)}"` : ""}
-                aria-label="${escapeHtml(token.text + (titleHint ? " - " + titleHint : ""))}"
-              >${escapeHtml(token.text)}</span>
-            `;
-          })
-          .join("");
+            partsHtml.push(`<span class="${groupClasses.join(" ")}">${run.map((r) => r.html).join("")}</span>`);
+          } else {
+            partsHtml.push(cur.html);
+          }
+          i = j;
+        }
 
-        return `<div class="mushaf-line">${tokensHtml}</div>`;
+        return `<div class="mushaf-line">${partsHtml.join("")}</div>`;
       })
       .join("");
 

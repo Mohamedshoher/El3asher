@@ -23,7 +23,7 @@
   --surface: #ffffff;
   --border: #e2d8c3;
   --shadow: 0 18px 45px rgba(55, 36, 16, 0.14);
-  --mushaf-font-size: 1.65rem;
+  --mushaf-font-size: 1.55rem;
 }
 
 * {
@@ -385,18 +385,18 @@ body {
 }
 
 .swatch-farsh {
-  background: var(--farsh-bg);
-  border-bottom: 3px solid var(--farsh-color);
+  background: rgba(185, 28, 28, 0.16);
+  border: 1px solid rgba(185, 28, 28, 0.35);
 }
 
 .swatch-usul {
-  background: var(--usul-bg);
-  border-bottom: 3px solid var(--usul-color);
+  background: rgba(14, 116, 144, 0.14);
+  border: 1px solid rgba(14, 116, 144, 0.35);
 }
 
 .swatch-multi {
-  background: var(--multi-bg);
-  border-bottom: 3px solid var(--multi-color);
+  background: rgba(109, 40, 217, 0.14);
+  border: 1px solid rgba(109, 40, 217, 0.35);
 }
 
 /* مساحة المصحف بكامل الشاشة */
@@ -418,19 +418,19 @@ body {
 
 /* إطار صفحة المصحف */
 .mushaf-frame {
-  width: min(880px, 100%);
+  width: min(720px, 100%);
   background: linear-gradient(145deg, #862c2c, #5b1818);
-  padding: 14px;
+  padding: 10px;
   border-radius: 16px;
   box-shadow: var(--shadow);
   border: 2px solid var(--gold);
 }
 
 .mushaf-frame-inner {
-  background: radial-gradient(circle at top center, #fffdf7 0%, var(--parchment) 65%, var(--parchment-deep) 100%);
+  background: radial-gradient(circle at top center, #fffdf7 0%, var(--parchment) 70%, var(--parchment-deep) 100%);
   border: 2px solid var(--gold);
   border-radius: 10px;
-  padding: 16px 24px 18px;
+  padding: 14px 20px 16px;
   position: relative;
 }
 
@@ -554,19 +554,18 @@ body {
 
 .mushaf-line {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   justify-content: center;
   align-items: baseline;
-  gap: 2px 0.24em;
+  gap: 2px 0.22em;
   padding: 2px 2px;
-  border-bottom: 1px solid rgba(184, 138, 54, 0.13);
 }
 
 .mushaf-line:last-child {
-  border-bottom: 0;
+  padding-bottom: 0;
 }
 
-/* الكلمات التفاعلية داخل المصحف */
+/* الكلمات التفاعلية داخل المصحف — بدون خطوط سفلية حتى لا تتداخل مع التشكيل */
 .q-token {
   display: inline-flex;
   align-items: baseline;
@@ -577,56 +576,87 @@ body {
   transition: background 0.16s, box-shadow 0.16s;
 }
 
+.q-rule-group {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.2em;
+  padding: 0 3px;
+  border-radius: 6px;
+  transition: background 0.16s, box-shadow 0.16s;
+}
+
+.q-rule-group .q-token {
+  padding: 0;
+  background: transparent !important;
+  border-radius: 0;
+}
+
+.q-rule-group .stop-mark {
+  padding: 0 1px;
+}
+
 .q-token.is-interactive {
   cursor: pointer;
 }
 
-.q-token.is-interactive:hover {
-  box-shadow: 0 2px 8px rgba(110, 34, 34, 0.14);
+.q-token.is-interactive:hover,
+.q-rule-group:hover {
+  box-shadow: 0 2px 8px rgba(110, 34, 34, 0.12);
 }
 
-.q-token.type-farsh {
-  color: var(--farsh-color);
-  background: var(--farsh-bg);
-  border-bottom: 2px solid var(--farsh-color);
+.q-token.type-farsh,
+.q-rule-group.type-farsh {
+  color: #9b1c1c;
+  background: rgba(185, 28, 28, 0.11);
 }
 
-.q-token.type-usul {
-  color: #0e476d;
-  background: var(--usul-bg);
-  border-bottom: 2px solid var(--usul-color);
+.q-token.type-usul,
+.q-rule-group.type-usul {
+  color: #0c4a6e;
+  background: rgba(14, 116, 144, 0.10);
 }
 
-.q-token.type-multi {
-  color: #4c1d95;
-  background: var(--multi-bg);
-  border-bottom: 2px dashed var(--multi-color);
+.q-token.type-multi,
+.q-rule-group.type-multi {
+  color: #5b21b6;
+  background: rgba(109, 40, 217, 0.10);
+}
+
+.q-rule-group .q-token.type-farsh {
+  color: #9b1c1c;
+}
+
+.q-rule-group .q-token.type-usul {
+  color: #0c4a6e;
+}
+
+.q-rule-group .q-token.type-multi {
+  color: #5b21b6;
 }
 
 /* عند تصفية قارئ معين: تبقى بقية الكلمات بالخط الأسمر/الأسود الواضح تمامًا دون بهتان */
 .q-token.is-nonmatch {
   color: var(--ink) !important;
   background: transparent !important;
-  border-bottom-color: transparent !important;
   opacity: 1 !important;
   cursor: pointer;
 }
 
-.q-token.study-hidden {
+.q-token.study-hidden,
+.q-rule-group.study-hidden {
   color: var(--ink) !important;
   background: transparent !important;
-  border-bottom-color: transparent !important;
 }
 
 .q-token.study-hidden .word-badge {
   display: none;
 }
 
-.q-token.is-selected {
-  background: #fde68a !important;
+.q-token.is-selected,
+.q-rule-group.is-selected {
+  background: rgba(245, 158, 11, 0.28) !important;
   color: #451a03 !important;
-  border-bottom: 2.5px solid #b45309 !important;
-  box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.28);
+  box-shadow: 0 0 0 2px rgba(217, 119, 6, 0.34);
 }
 
 .word-badge {
@@ -1545,8 +1575,8 @@ body {
     max-width: 100%;
     min-width: 0;
     height: 100%;
-    padding: 4px;
-    border-radius: 11px;
+    padding: 3px;
+    border-radius: 10px;
     display: flex;
     flex-direction: column;
     overflow: hidden;
@@ -1671,6 +1701,7 @@ body {
     gap: 0 0.19em;
     padding: 0 1px;
     white-space: nowrap;
+    overflow: hidden;
   }
 
   .mushaf-lines.is-opening-layout .mushaf-line {
@@ -1693,14 +1724,18 @@ body {
   }
 
   .q-token {
-    padding: 0 0.5px;
-    border-radius: 3px;
+    padding: 0 1px;
+    border-radius: 4px;
   }
 
-  .q-token.type-farsh,
-  .q-token.type-usul,
-  .q-token.type-multi {
-    border-bottom-width: 1.5px;
+  .q-rule-group {
+    padding: 0 2px;
+    border-radius: 4px;
+    gap: 0.16em;
+  }
+
+  .q-rule-group .q-token {
+    padding: 0;
   }
 
   .word-badge {
