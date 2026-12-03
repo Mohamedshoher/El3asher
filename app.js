@@ -155,8 +155,6 @@
   function getTokenVisualCategory(rules) {
     const hasFarsh = rules.some((r) => r.type === "farsh");
     const hasUsul = rules.some((r) => r.type === "usul");
-    if (hasFarsh && hasUsul) return "multi";
-    if (rules.length > 1) return "multi";
     if (hasFarsh) return "farsh";
     if (hasUsul) return "usul";
     return null;
@@ -330,7 +328,7 @@
 
   const KASHIDA_BASES = new Set("بتثجحخسشصضطظعغفقكمنهي".split(""));
   const DIACRITIC_RE = /[\u064B-\u065F\u0670]/;
-  const KASHIDA_SKIP_NEXT = new Set("ةىءؤئ\u0670\u06E2\u06ED".split(""));
+  const KASHIDA_SKIP_NEXT = new Set("ةىءؤئاأإآ\u0670\u06E2\u06ED".split(""));
 
   function findKashidaInsertPoints(word, allowExtend = false) {
     const preferred = [];
@@ -351,7 +349,7 @@
         tatCount++;
         k++;
       }
-      if (tatCount > 0 && (!allowExtend || tatCount >= 3)) continue;
+      if (tatCount > 0 && (!allowExtend || tatCount >= 4)) continue;
       if (k >= word.length) continue;
       const nxt = word[k];
       if (KASHIDA_SKIP_NEXT.has(nxt) || DIACRITIC_RE.test(nxt)) continue;
@@ -403,9 +401,9 @@
       // Distribute balanced Mushaf kashidas in passes until word spacing is tight and edges align
       if (slack > gapCount * targetMaxGap && tokEls.length > 0) {
         const tokens = Array.from(tokEls);
-        for (let pass = 0; pass < 6 && slack > gapCount * targetMaxGap; pass++) {
+        for (let pass = 0; pass < 8 && slack > gapCount * targetMaxGap; pass++) {
           let changed = false;
-          const allowExtend = pass >= 2;
+          const allowExtend = pass >= 1;
           for (let t = 0; t < tokens.length && slack > gapCount * targetMaxGap; t++) {
             const el = tokens[t];
             const prevText = el.textContent;
@@ -415,7 +413,7 @@
             el.textContent = prevText.slice(0, idx) + "\u0640" + prevText.slice(idx);
 
             const nextW = measureLineChildrenWidth(lineEl);
-            if (nextW + gapCount * minGap > availW - 1) {
+            if (nextW + gapCount * minGap > availW - 3) {
               el.textContent = prevText;
             } else {
               childrenW = nextW;
@@ -427,7 +425,7 @@
         }
       }
 
-      if (slack >= 0 && slack / gapCount <= fontSize * 0.68) {
+      if (childrenW + gapCount * (fontSize * 0.14) <= availW - 2 && slack >= 0 && slack / gapCount <= fontSize * 0.95) {
         lineEl.style.justifyContent = "space-between";
       }
     });
@@ -465,7 +463,7 @@
     });
 
     elLines.style.fontSize = "10px";
-    elLines.style.lineHeight = "1.42";
+    elLines.style.lineHeight = "1.50";
 
     const availW = elLines.clientWidth;
     const availH = elLines.clientHeight;
@@ -474,7 +472,7 @@
     const perLineH = availH / lineEls.length;
 
     let lo = 9.5;
-    let hi = Math.min(25.0, Math.max(12.0, perLineH * 0.66));
+    let hi = Math.min(25.0, Math.max(12.0, perLineH * 0.64));
     let best = lo;
 
     for (let i = 0; i < 12; i++) {
@@ -483,7 +481,9 @@
       let fits = elLines.scrollHeight <= availH + 1;
       if (fits) {
         for (let j = 0; j < lineEls.length; j++) {
-          if (lineEls[j].scrollWidth > availW + 1) {
+          const childrenW = measureLineChildrenWidth(lineEls[j]);
+          const gaps = Math.max(0, lineEls[j].children.length - 1);
+          if (lineEls[j].scrollWidth > availW || childrenW + gaps * (mid * 0.19) > availW - 3) {
             fits = false;
             break;
           }
