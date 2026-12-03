@@ -347,21 +347,24 @@
     const lineEls = elLines.querySelectorAll(".mushaf-line");
     if (!lineEls.length) return;
 
+    // Reset font before measuring so wide initial lines never inflate clientWidth
+    elLines.style.fontSize = "10px";
+    elLines.style.lineHeight = "1.55";
+
     const availW = elLines.clientWidth;
     const availH = elLines.clientHeight;
     if (!availW || !availH) return;
 
     const perLineH = availH / lineEls.length;
-    elLines.style.lineHeight = "1.55";
 
-    let lo = 9.0;
-    let hi = Math.min(22.0, Math.max(11.0, perLineH * 0.56));
+    let lo = 9.5;
+    let hi = Math.min(24.0, Math.max(12.0, perLineH * 0.62));
     let best = lo;
 
-    for (let i = 0; i < 10; i++) {
+    for (let i = 0; i < 12; i++) {
       const mid = (lo + hi) / 2;
       elLines.style.fontSize = `${mid.toFixed(2)}px`;
-      let fits = elLines.scrollHeight <= availH + 2;
+      let fits = elLines.scrollHeight <= availH + 1;
       if (fits) {
         for (let j = 0; j < lineEls.length; j++) {
           if (lineEls[j].scrollWidth > availW + 1) {
